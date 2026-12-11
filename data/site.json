@@ -21,8 +21,7 @@
     },
     "sketches": {
       "label": "Sketches",
-      "visible": true,
-      "wip": true
+      "visible": true
     },
     "about": {
       "label": "About",
