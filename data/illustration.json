@@ -104,9 +104,9 @@
       "col": 2
     },
     {
-      "image": "/media/autumn-rest.jpg",
-      "title": "Autumn Rest",
-      "client": "Arcaniste",
+      "image": "/media/nyxurion-army.jpg",
+      "title": "Nyxurion Army",
+      "client": "Chronicles of Arcane TCG",
       "visible": true,
       "col": 2
     },
@@ -118,13 +118,6 @@
       "col": 1
     },
     {
-      "image": "/media/nyxurion-army.jpg",
-      "title": "Nyxurion Army",
-      "client": "Chronicles of Arcane TCG",
-      "visible": true,
-      "col": 2
-    },
-    {
       "image": "/media/frozen-grasp.jpg",
       "title": "Frozen Grasp",
       "client": "Seekers: Shards of Imriel TCG",
@@ -132,6 +125,12 @@
       "col": 2,
       "focus": "60.1% 60.1%",
       "zoom": 1.26
+    },
+    {
+      "image": "/media/autumn-rest.jpg",
+      "title": "Autumn Rest",
+      "client": "Arcaniste",
+      "visible": false
     },
     {
       "image": "/media/jak-and-daxter-zine.jpg",
