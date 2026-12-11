@@ -19,7 +19,9 @@
       "title": "DRAGONLANCE",
       "client": "",
       "visible": true,
-      "col": 2
+      "col": 2,
+      "focus": "50% 100%",
+      "shape": 1.003
     },
     {
       "image": "/media/cover-art-mxhy5xcy1.jpg",
@@ -27,13 +29,23 @@
       "client": "",
       "visible": true,
       "col": 1,
-      "focus": "100% 13.8%",
-      "zoom": 1.73
+      "focus": "96.5% 59.4%",
+      "zoom": 1.14,
+      "shape": 0.722
     },
     {
       "image": "/media/dragon-and-tabaxi.jpg",
       "title": "The Dragon and the Tabaxi",
       "client": "D&D commission",
+      "visible": true,
+      "col": 2,
+      "focus": "0% 0%",
+      "zoom": 1.04
+    },
+    {
+      "image": "/media/cover-kick-gok-mxioiuga1.jpg",
+      "title": "COVER KICK GOK",
+      "client": "",
       "visible": true,
       "col": 2
     },
@@ -80,13 +92,6 @@
       "col": 2
     },
     {
-      "image": "/media/watch-out-for-skiing.jpg",
-      "title": "Watch Out for Skiing!",
-      "client": "Arcaniste",
-      "visible": true,
-      "col": 1
-    },
-    {
       "image": "/media/autumn-rest.jpg",
       "title": "Autumn Rest",
       "client": "Arcaniste",
@@ -94,25 +99,52 @@
       "col": 2
     },
     {
+      "image": "/media/watch-out-for-skiing.jpg",
+      "title": "Watch Out for Skiing!",
+      "client": "Arcaniste",
+      "visible": true,
+      "col": 1,
+      "focus": "100% 19.4%",
+      "zoom": 1.13
+    },
+    {
       "image": "/media/coral-golem.jpg",
       "title": "Coral Golem",
       "client": "Arcaniste",
       "visible": true,
-      "col": 1
+      "col": 1,
+      "focus": "49.2% 20.3%",
+      "zoom": 1.15,
+      "shape": 1.213
     },
     {
       "image": "/media/frozen-grasp.jpg",
       "title": "Frozen Grasp",
       "client": "Seekers: Shards of Imriel TCG",
       "visible": true,
-      "col": 2
+      "col": 2,
+      "focus": "60.1% 60.1%",
+      "zoom": 1.26
     },
     {
       "image": "/media/jak-and-daxter-zine.jpg",
       "title": "Jak and Daxter Zine",
       "client": "15th anniversary zine cover",
       "visible": true,
-      "col": 1
+      "col": 1,
+      "focus": "94.8% 64.4%",
+      "zoom": 1.73,
+      "shape": 1.079
+    },
+    {
+      "image": "/media/apothecary.jpg",
+      "title": "Apothecary",
+      "client": "Arcaniste",
+      "visible": true,
+      "col": 2,
+      "focus": "78.4% 0%",
+      "zoom": 1.08,
+      "shape": 1.611
     },
     {
       "image": "/media/dave.jpg",
@@ -122,37 +154,27 @@
       "col": 1
     },
     {
-      "image": "/media/apothecary.jpg",
-      "title": "Apothecary",
-      "client": "Arcaniste",
-      "visible": true,
-      "col": 2
-    },
-    {
       "image": "/media/crimson-dwarf.jpg",
       "title": "The Crimson Dwarf",
       "client": "Personal work",
       "visible": true,
-      "col": 2
-    },
-    {
-      "image": "/media/divine-dreamer.jpg",
-      "title": "Divine Dreamer",
-      "client": "Eidorian World Building",
-      "visible": true,
-      "col": 1
+      "col": 2,
+      "focus": "50.9% 14.5%",
+      "zoom": 1.37
     },
     {
       "image": "/media/lazav.jpg",
       "title": "Lazav, Father of Jackals",
       "client": "Magic: The Gathering fan art",
       "visible": true,
-      "col": 2
+      "col": 2,
+      "focus": "50% 50%",
+      "shape": 0.866
     },
     {
-      "image": "/media/eternity-awaits.jpg",
-      "title": "Eternity Awaits",
-      "client": "Storylace",
+      "image": "/media/divine-dreamer.jpg",
+      "title": "Divine Dreamer",
+      "client": "Eidorian World Building",
       "visible": true,
       "col": 1
     },
@@ -164,27 +186,6 @@
       "col": 1
     },
     {
-      "image": "/media/knight-and-fire-friend.jpg",
-      "title": "Knight and Fire Friend",
-      "client": "Arcaniste",
-      "visible": true,
-      "col": 2
-    },
-    {
-      "image": "/media/vanilla-vine.jpg",
-      "title": "Vanilla Vine",
-      "client": "Arcaniste",
-      "visible": true,
-      "col": 1
-    },
-    {
-      "image": "/media/jessica.jpg",
-      "title": "Jessica",
-      "client": "Just Survive",
-      "visible": true,
-      "col": 2
-    },
-    {
       "image": "/media/mouse-and-amber.jpg",
       "title": "The Mouse and the Amber",
       "client": "Arcaniste",
@@ -192,11 +193,43 @@
       "col": 2
     },
     {
+      "image": "/media/agujero-negro-mxioi5q80.jpg",
+      "title": "Reset",
+      "client": "",
+      "visible": true,
+      "col": 2
+    },
+    {
+      "image": "/media/eternity-awaits.jpg",
+      "title": "Eternity Awaits",
+      "client": "Storylace",
+      "visible": false,
+      "focus": "0% 0%",
+      "zoom": 1.24
+    },
+    {
+      "image": "/media/jessica.jpg",
+      "title": "Jessica",
+      "client": "Just Survive",
+      "visible": false
+    },
+    {
       "image": "/media/ignatius.jpg",
       "title": "Ignatius Flamestrider",
       "client": "Chronicles of Arcane TCG",
-      "visible": true,
-      "col": 2
+      "visible": false
+    },
+    {
+      "image": "/media/vanilla-vine.jpg",
+      "title": "Vanilla Vine",
+      "client": "Arcaniste",
+      "visible": false
+    },
+    {
+      "image": "/media/knight-and-fire-friend.jpg",
+      "title": "Knight and Fire Friend",
+      "client": "Arcaniste",
+      "visible": false
     },
     {
       "image": "/media/black-fish.jpg",
