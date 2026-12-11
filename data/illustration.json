@@ -1,11 +1,14 @@
 {
   "items": [
     {
-      "image": "/media/christmas-dinner.jpg",
-      "title": "Christmas Dinner",
+      "image": "/media/cover-art-mxhy5xcy1.jpg",
+      "title": "COVER ART",
       "client": "",
       "visible": true,
-      "col": 1
+      "col": 1,
+      "focus": "96.5% 59.4%",
+      "zoom": 1.14,
+      "shape": 0.722
     },
     {
       "image": "/media/marca-del-este.jpg",
@@ -24,14 +27,11 @@
       "shape": 1.003
     },
     {
-      "image": "/media/cover-art-mxhy5xcy1.jpg",
-      "title": "COVER ART",
-      "client": "",
+      "image": "/media/slime-dungeon.jpg",
+      "title": "The Slime Dungeon",
+      "client": "Arcaniste",
       "visible": true,
-      "col": 1,
-      "focus": "96.5% 59.4%",
-      "zoom": 1.14,
-      "shape": 0.722
+      "col": 1
     },
     {
       "image": "/media/dragon-and-tabaxi.jpg",
@@ -43,6 +43,13 @@
       "zoom": 1.04
     },
     {
+      "image": "/media/red-moon.jpg",
+      "title": "Red Moon",
+      "client": "Bloomburrow fan art",
+      "visible": true,
+      "col": 1
+    },
+    {
       "image": "/media/cover-kick-gok-mxioiuga1.jpg",
       "title": "COVER KICK GOK",
       "client": "",
@@ -50,9 +57,9 @@
       "col": 2
     },
     {
-      "image": "/media/slime-dungeon.jpg",
-      "title": "The Slime Dungeon",
-      "client": "Arcaniste",
+      "image": "/media/sow-discord.jpg",
+      "title": "Sow Discord",
+      "client": "Chronicles of Arcane TCG",
       "visible": true,
       "col": 1
     },
@@ -64,11 +71,13 @@
       "col": 2
     },
     {
-      "image": "/media/red-moon.jpg",
-      "title": "Red Moon",
-      "client": "Bloomburrow fan art",
+      "image": "/media/watch-out-for-skiing.jpg",
+      "title": "Watch Out for Skiing!",
+      "client": "Arcaniste",
       "visible": true,
-      "col": 1
+      "col": 1,
+      "focus": "100% 19.4%",
+      "zoom": 1.13
     },
     {
       "image": "/media/bookwyrm.jpg",
@@ -78,11 +87,14 @@
       "col": 2
     },
     {
-      "image": "/media/sow-discord.jpg",
-      "title": "Sow Discord",
-      "client": "Chronicles of Arcane TCG",
+      "image": "/media/coral-golem.jpg",
+      "title": "Coral Golem",
+      "client": "Arcaniste",
       "visible": true,
-      "col": 1
+      "col": 1,
+      "focus": "49.2% 20.3%",
+      "zoom": 1.15,
+      "shape": 1.213
     },
     {
       "image": "/media/last-keepers-chamber.jpg",
@@ -99,23 +111,14 @@
       "col": 2
     },
     {
-      "image": "/media/watch-out-for-skiing.jpg",
-      "title": "Watch Out for Skiing!",
-      "client": "Arcaniste",
+      "image": "/media/jak-and-daxter-zine.jpg",
+      "title": "Jak and Daxter Zine",
+      "client": "15th anniversary zine cover",
       "visible": true,
       "col": 1,
-      "focus": "100% 19.4%",
-      "zoom": 1.13
-    },
-    {
-      "image": "/media/coral-golem.jpg",
-      "title": "Coral Golem",
-      "client": "Arcaniste",
-      "visible": true,
-      "col": 1,
-      "focus": "49.2% 20.3%",
-      "zoom": 1.15,
-      "shape": 1.213
+      "focus": "94.8% 64.4%",
+      "zoom": 1.73,
+      "shape": 1.079
     },
     {
       "image": "/media/frozen-grasp.jpg",
@@ -127,14 +130,11 @@
       "zoom": 1.26
     },
     {
-      "image": "/media/jak-and-daxter-zine.jpg",
-      "title": "Jak and Daxter Zine",
-      "client": "15th anniversary zine cover",
+      "image": "/media/dave.jpg",
+      "title": "Dave",
+      "client": "Just Survive",
       "visible": true,
-      "col": 1,
-      "focus": "94.8% 64.4%",
-      "zoom": 1.73,
-      "shape": 1.079
+      "col": 1
     },
     {
       "image": "/media/apothecary.jpg",
@@ -147,9 +147,9 @@
       "shape": 1.611
     },
     {
-      "image": "/media/dave.jpg",
-      "title": "Dave",
-      "client": "Just Survive",
+      "image": "/media/divine-dreamer.jpg",
+      "title": "Divine Dreamer",
+      "client": "Eidorian World Building",
       "visible": true,
       "col": 1
     },
@@ -163,6 +163,13 @@
       "zoom": 1.37
     },
     {
+      "image": "/media/nyxurion-army.jpg",
+      "title": "Nyxurion Army",
+      "client": "Chronicles of Arcane TCG",
+      "visible": true,
+      "col": 1
+    },
+    {
       "image": "/media/lazav.jpg",
       "title": "Lazav, Father of Jackals",
       "client": "Magic: The Gathering fan art",
@@ -172,25 +179,17 @@
       "shape": 0.866
     },
     {
-      "image": "/media/divine-dreamer.jpg",
-      "title": "Divine Dreamer",
-      "client": "Eidorian World Building",
-      "visible": true,
-      "col": 1
-    },
-    {
-      "image": "/media/nyxurion-army.jpg",
-      "title": "Nyxurion Army",
-      "client": "Chronicles of Arcane TCG",
-      "visible": true,
-      "col": 1
-    },
-    {
       "image": "/media/mouse-and-amber.jpg",
       "title": "The Mouse and the Amber",
       "client": "Arcaniste",
       "visible": true,
       "col": 2
+    },
+    {
+      "image": "/media/christmas-dinner.jpg",
+      "title": "Christmas Dinner",
+      "client": "",
+      "visible": false
     },
     {
       "image": "/media/agujero-negro-mxioi5q80.jpg",
