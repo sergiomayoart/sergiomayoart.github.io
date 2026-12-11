@@ -9,19 +9,50 @@
       "image": "/media/marca-del-este.jpg",
       "title": "La Marca del Este",
       "focus": "50% 45%",
-      "visible": true
+      "visible": true,
+      "col": 1
     },
     {
       "image": "/media/dragon-and-tabaxi.jpg",
       "title": "The Dragon and the Tabaxi",
       "focus": "50% 45%",
-      "visible": true
+      "visible": true,
+      "col": 1
+    },
+    {
+      "image": "/media/dragonlance-mxivojk83.jpg",
+      "title": "DRAGONLANCE",
+      "visible": true,
+      "col": 1,
+      "focus": "37% 75%"
+    },
+    {
+      "image": "/media/cover-art-mxivob4y1.jpg",
+      "title": "COVER ART",
+      "visible": true,
+      "col": 1,
+      "focus": "92% 63%"
+    },
+    {
+      "image": "/media/dungeon-scene-mxivog9b2.jpg",
+      "title": "DUNGEON SCENE",
+      "visible": true,
+      "col": 1,
+      "focus": "34% 44%"
+    },
+    {
+      "image": "/media/cover-kick-gok-mxivo5g00.jpg",
+      "title": "COVER KICK GOK",
+      "visible": true,
+      "col": 1,
+      "focus": "21% 85%"
     },
     {
       "image": "/media/red-moon.jpg",
       "title": "Red Moon",
       "focus": "50% 45%",
-      "visible": true
+      "visible": true,
+      "col": 1
     }
   ]
 }
