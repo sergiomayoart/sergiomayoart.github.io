@@ -13,6 +13,13 @@
       "col": 1
     },
     {
+      "image": "/media/horse-rider-mxivq1in4.jpg",
+      "title": "Horse rider",
+      "visible": true,
+      "col": 1,
+      "focus": "79% 40%"
+    },
+    {
       "image": "/media/dragon-and-tabaxi.jpg",
       "title": "The Dragon and the Tabaxi",
       "focus": "50% 45%",
