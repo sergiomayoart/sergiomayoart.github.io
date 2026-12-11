@@ -196,8 +196,7 @@
       "image": "/media/agujero-negro-mxioi5q80.jpg",
       "title": "Reset",
       "client": "",
-      "visible": true,
-      "col": 2
+      "visible": false
     },
     {
       "image": "/media/eternity-awaits.jpg",
