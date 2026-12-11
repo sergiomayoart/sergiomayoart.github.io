@@ -1,4 +1,4 @@
 User-agent: *
 Disallow: /admin/
 
-Sitemap: https://sergiomayoart.github.io/sitemap.xml
+Sitemap: https://sergiomayo.art/sitemap.xml

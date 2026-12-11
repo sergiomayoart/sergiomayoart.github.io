@@ -1,7 +1,7 @@
 {
   "greeting": "Hi, I'm Sergio!",
   "body": "I am an illustrator and 2D artist based in Galicia, Spain. While studying communication I started to dedicate myself to my passion: art, concept art for video games, and illustration for trading card games and tabletop RPGs.\n\nMost of my work is semi-realistic fantasy: characters, creatures, covers and key art. I also enjoy adapting to other styles and ways of working.\n\nI work with Photoshop, Procreate, Blender and ZBrush.\n\nFor commissions and projects, write to me at [sergiomayoart@gmail.com](mailto:sergiomayoart@gmail.com).",
-  "portrait": "/media/about-portrait.jpg",
+  "portrait": "/media/1796979202208-mxir8lfh0.jpg",
   "portrait_alt": "Painted fantasy portrait by Sergio Mayo",
   "clients_title": "Clients & Projects",
   "clients": [
@@ -19,10 +19,30 @@
   ],
   "experience_title": "My journey so far",
   "experience": [
-    { "role": "2D Game Artist & Concept Artist", "company": "Soulcraft Games", "dates": "2024 to 2026" },
-    { "role": "Main Illustrator & 2D Artist", "company": "White Dragon Studio", "dates": "2023 to present" },
-    { "role": "Freelance Illustrator", "company": "TransPerfect Gaming", "dates": "2023 to 2024" },
-    { "role": "2D Artist", "company": "Isoforce Games, Mouse Haunt", "dates": "2022 to 2023" },
-    { "role": "2D Artist & Concept Artist", "company": "White Dragon Studio", "dates": "2021 to 2023" }
+    {
+      "role": "2D Game Artist & Concept Artist",
+      "company": "Soulcraft Games",
+      "dates": "2024 to 2026"
+    },
+    {
+      "role": "Main Illustrator & 2D Artist",
+      "company": "White Dragon Studio",
+      "dates": "2023 to present"
+    },
+    {
+      "role": "Freelance Illustrator",
+      "company": "TransPerfect Gaming",
+      "dates": "2023 to 2024"
+    },
+    {
+      "role": "2D Artist",
+      "company": "Isoforce Games, Mouse Haunt",
+      "dates": "2022 to 2023"
+    },
+    {
+      "role": "2D Artist & Concept Artist",
+      "company": "White Dragon Studio",
+      "dates": "2021 to 2023"
+    }
   ]
 }
