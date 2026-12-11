@@ -20,19 +20,6 @@
           "zoom": 1.52
         },
         {
-          "image": "/media/ow-human.jpg",
-          "title": "Human",
-          "visible": false,
-          "focus": "84.6% 0%"
-        },
-        {
-          "image": "/media/ow-tolei.jpg",
-          "title": "Tolei",
-          "visible": false,
-          "focus": "99% 53.3%",
-          "zoom": 1.18
-        },
-        {
           "image": "/media/ow-talen-staff.jpg",
           "title": "Talen, second pose",
           "visible": true,
@@ -56,12 +43,6 @@
           "image": "/media/dp-villain-portrait.jpg",
           "title": "Owl 2",
           "visible": true
-        },
-        {
-          "image": "/media/chicomuerte-mxion41f4.jpg",
-          "title": "CHICOMUERTE",
-          "visible": true,
-          "focus": "69% 25%"
         },
         {
           "image": "/media/ow-env-5.jpg",
@@ -91,12 +72,6 @@
           ]
         },
         {
-          "image": "/media/ow-env-8.jpg",
-          "title": "Bell Knight",
-          "focus": "33% 50%",
-          "visible": false
-        },
-        {
           "image": "/media/lf2-desdemona.jpg",
           "title": "Desdemona",
           "visible": true,
@@ -109,16 +84,6 @@
           "visible": true,
           "focus": "52.4% 15.9%",
           "zoom": 1.43
-        },
-        {
-          "image": "/media/lf2-rogue.jpg",
-          "title": "Rogue",
-          "visible": true,
-          "focus": "50% 50%",
-          "zoom": 1.1,
-          "tags": [
-            "Loot and Fire - Character Potrait"
-          ]
         },
         {
           "image": "/media/lf2-ranger.jpg",
@@ -149,6 +114,41 @@
           "tags": [
             "Loot and Fire - Character Potrait"
           ]
+        },
+        {
+          "image": "/media/lf2-rogue.jpg",
+          "title": "Rogue",
+          "visible": true,
+          "focus": "50% 50%",
+          "zoom": 1.1,
+          "tags": [
+            "Loot and Fire - Character Potrait"
+          ]
+        },
+        {
+          "image": "/media/ow-human.jpg",
+          "title": "Human",
+          "visible": false,
+          "focus": "84.6% 0%"
+        },
+        {
+          "image": "/media/ow-tolei.jpg",
+          "title": "Tolei",
+          "visible": false,
+          "focus": "99% 53.3%",
+          "zoom": 1.18
+        },
+        {
+          "image": "/media/chicomuerte-mxion41f4.jpg",
+          "title": "CHICOMUERTE",
+          "visible": false,
+          "focus": "69% 25%"
+        },
+        {
+          "image": "/media/ow-env-8.jpg",
+          "title": "Bell Knight",
+          "focus": "33% 50%",
+          "visible": false
         },
         {
           "image": "/media/chicomuerte-mxionh7h5.jpg",
