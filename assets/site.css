@@ -51,6 +51,7 @@ main { flex: 1; width: 100%; padding: calc(var(--wave) + 20px) var(--edge) 70px;
 
 .dust { position: fixed; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; }
 /* Las de dentro de la miniatura: sobre el oscurecido y bajo el título; solo se ven al pasar el ratón */
+.draft-note { position: fixed; left: 50%; bottom: 14px; z-index: 100; transform: translateX(-50%); padding: 8px 16px; border-radius: 4px; background: #8fd0ca; color: #111; font: 600 13px/1.3 Poppins, sans-serif; box-shadow: 0 6px 20px rgba(0, 0, 0, .5); pointer-events: none; }
 .dust-in { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; pointer-events: none; opacity: 0; transition: opacity .3s; }
 .tile:hover .dust-in { opacity: 1; }
 

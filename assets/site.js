@@ -11,13 +11,26 @@ const el = (tag, props = {}, ...kids) => {
   n.append(...kids.filter((x) => x != null && x !== ''));
   return n;
 };
+// Vista previa del borrador (desde el editor online): ?borrador=<commit> lee datos e imágenes de ese guardado, sin publicar
+const DRAFT = new URLSearchParams(location.search).get('borrador');
+const DATA = /^[0-9a-f]{40}$/.test(DRAFT || '') ? `https://raw.githubusercontent.com/sergiomayoart/sergiomayoart.github.io/${DRAFT}/` : ROOT;
+if (DATA !== ROOT) {
+  // Los enlaces de la web siguen en la vista previa
+  addEventListener('click', (e) => {
+    const a = e.target.closest?.('a[href]');
+    if (!a || a.target || new URL(a.href).origin !== location.origin) return;
+    const u = new URL(a.href); u.searchParams.set('borrador', DRAFT); a.href = u.href;
+  }, true);
+  const note = () => document.body.append(Object.assign(document.createElement('div'), { className: 'draft-note', textContent: 'Vista previa del borrador: así quedará cuando publiques' }));
+  document.readyState === 'loading' ? addEventListener('DOMContentLoaded', note) : note();
+}
 const load = async (name) => {
-  const r = await fetch(`${ROOT}data/${name}.json`, { cache: 'no-cache' });
+  const r = await fetch(`${DATA}data/${name}.json`, { cache: 'no-cache' });
   if (!r.ok) throw new Error(`${name}: ${r.status}`);
   return r.json();
 };
 // "/media/x.jpg" -> URL real, funcione la web en la raíz o en una subcarpeta
-const url = (p) => (!p ? '' : /^(https?:|mailto:)/i.test(p) ? p : ROOT + encodeURI(p.replace(/^\//, '')));
+const url = (p) => (!p ? '' : /^(https?:|mailto:)/i.test(p) ? p : (/^\/?media\//.test(p) ? DATA : ROOT) + encodeURI(p.replace(/^\//, '')));
 // Los enlaces a otras webs (redes, cursos…) se abren en una pestaña nueva y el portfolio sigue abierto
 const away = (u) => /^https?:/i.test(u) && new URL(u, location.href).origin !== location.origin;
 const out = (u) => (away(u) ? ' target="_blank" rel="noopener"' : '');
