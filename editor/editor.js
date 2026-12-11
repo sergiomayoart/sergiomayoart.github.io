@@ -46,7 +46,7 @@ const FORMS = {
     fields: [['title', 'text', 'Título'], ['date', 'date', 'Fecha'], VISIBLE, ['body', 'area', 'Texto (deja una línea en blanco entre párrafos)'],
       ['images', 'list', 'Imágenes (la primera sale a todo el ancho)', { one: 'imagen', pick: true, fields: [['image', 'img', 'Imagen'], ['title', 'text', 'Pie de foto']] }]],
   }]],
-  about: [['greeting', 'text', 'Saludo'], ['body', 'area', 'Texto'], ['portrait', 'img', 'Retrato'], ['portrait_alt', 'text', 'Descripción del retrato'],
+  about: [['greeting', 'text', 'Titular'], ['body', 'area', 'Texto'], ['portrait', 'img', 'Retrato'], ['portrait_alt', 'text', 'Descripción del retrato'],
     ['clients_title', 'text', 'Título de clientes'], ['clients', 'lines', 'Clientes (uno por línea)'], ['experience_title', 'text', 'Título de experiencia'],
     ['experience', 'list', 'Experiencia', { one: 'puesto', make: () => ({ role: 'New role', company: '', dates: '' }), fields: [['role', 'text', 'Puesto'], ['company', 'text', 'Empresa'], ['dates', 'text', 'Fechas']] }]],
   class: [['title', 'text', 'Título de la página'], ['items', 'list', 'Cursos y recursos', {
@@ -179,12 +179,15 @@ async function prepare(file, logo) { // los logos se guardan en PNG para conserv
     const c = el('canvas', { width: Math.round(bmp.width * k), height: Math.round(bmp.height * k) }), g = c.getContext('2d');
     if (!logo) { g.fillStyle = '#141414'; g.fillRect(0, 0, c.width, c.height); }
     g.imageSmoothingQuality = 'high'; g.drawImage(bmp, 0, 0, c.width, c.height);
-    c.toBlob((b) => (b ? ok({ b, w: c.width, h: c.height }) : no(new Error('toBlob'))), logo ? 'image/png' : 'image/jpeg', q);
+    // Las imágenes se guardan en WebP (si alguien la descarga, se lleva un .webp); si el navegador no sabe, en JPG
+    const done = (b) => (b ? ok({ b, w: c.width, h: c.height }) : no(new Error('toBlob')));
+    if (logo) return c.toBlob(done, 'image/png');
+    c.toBlob((b) => (b?.type === 'image/webp' ? done(b) : c.toBlob(done, 'image/jpeg', q)), 'image/webp', q);
   });
   const full = await shrink(logo ? 560 : 2000, false, 0.9), small = logo ? full : await shrink(1000, true, 0.85);
   bmp.close();
   const base = file.name.replace(/\.[^.]+$/, '');
-  const path = `/media/${slug(base)}-${Date.now().toString(36)}${(counter++).toString(36)}.${logo ? 'png' : 'jpg'}`;
+  const path = `/media/${slug(base)}-${Date.now().toString(36)}${(counter++).toString(36)}.${logo ? 'png' : full.b.type === 'image/webp' ? 'webp' : 'jpg'}`;
   blobs[path] = { full: full.b, thumb: logo ? null : small.b, url: URL.createObjectURL(small.b), w: full.w, h: full.h };
   return { path, title: base.replace(/[_-]+/g, ' ').trim() };
 }

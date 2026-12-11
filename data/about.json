@@ -1,9 +1,9 @@
 {
-  "greeting": "Hi, I'm Sergio!",
-  "body": "I am an illustrator and 2D artist based in Galicia, Spain. While studying communication I started to dedicate myself to my passion: art, concept art for video games, and illustration for trading card games and tabletop RPGs.\n\nMost of my work is semi-realistic fantasy: characters, creatures, covers and key art. I also enjoy adapting to other styles and ways of working.\n\nI work with Photoshop, Procreate, Blender and ZBrush.\n\nFor commissions and projects, write to me at [sergiomayoart@gmail.com](mailto:sergiomayoart@gmail.com).",
+  "greeting": "Fantasy worlds, one character at a time.",
+  "body": "I'm Sergio Mayo, a fantasy illustrator and 2D artist from Galicia, in the north-west of Spain. I studied communication, and along the way art took over: concept art for video games, trading card illustration and tabletop RPG art.\n\nToday I paint semi-realistic fantasy: heroes, monsters, book and RPG covers, card art and key art for games. I like projects with a strong story behind them, and I'm happy to shift my style when a world asks for it.\n\nMy everyday tools are Photoshop and Procreate, with Blender and ZBrush when a scene needs solid 3D foundations.\n\nGot a project in mind? Write to me at [sergiomayoart@gmail.com](mailto:sergiomayoart@gmail.com).",
   "portrait": "/media/about-photo.jpg",
   "portrait_alt": "Sergio Mayo drawing on a pen display, black and white photo",
-  "clients_title": "Clients & Projects",
+  "clients_title": "Worked with",
   "clients": [
     "Soulcraft Games",
     "White Dragon Studio",
@@ -17,7 +17,7 @@
     "Mouse Haunt",
     "TransPerfect Gaming"
   ],
-  "experience_title": "My journey so far",
+  "experience_title": "Path",
   "experience": [
     {
       "role": "2D Game Artist & Concept Artist",

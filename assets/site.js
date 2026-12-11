@@ -285,14 +285,22 @@ const pages = {
     if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
   },
   async about() {
-    const a = await load('about');
-    main.append(el('div', { className: 'about' },
-      el('div', {}, el('h1', {}, a.greeting), el('div', { className: 'prose', innerHTML: md(a.body) })),
-      el('div', { className: 'arch' }, el('img', { src: url(a.portrait), alt: a.portrait_alt || 'Sergio Mayo' })),
-      el('div', {},
-        el('h2', {}, a.clients_title), el('ul', { className: 'clients' }, ...(a.clients || []).map((c) => el('li', {}, c))),
-        (a.experience || []).length ? el('h2', {}, a.experience_title) : null,
-        el('ul', { className: 'jobs' }, ...(a.experience || []).map((j) => el('li', {}, j.role, el('span', {}, [j.company, j.dates].filter(Boolean).join(', '))))))));
+    // Presentación con foto enmarcada a la izquierda; debajo, clientes y trayectoria en dos columnas
+    const [a, s] = await Promise.all([load('about'), load('site').catch(() => ({}))]);
+    const jobs = a.experience || [], clients = a.clients || [];
+    main.append(el('div', { className: 'bio' },
+      el('section', { className: 'bio-hero' },
+        a.portrait ? el('figure', { className: 'bio-photo' }, el('img', { src: url(a.portrait), alt: a.portrait_alt || 'Sergio Mayo' })) : null,
+        el('div', { className: 'bio-text' },
+          el('p', { className: 'bio-kicker' }, 'About'),
+          el('h1', {}, a.greeting),
+          el('div', { className: 'prose', innerHTML: md(a.body) }),
+          s.email ? el('a', { className: 'btn', href: `mailto:${s.email}` }, 'Start a project') : null)),
+      clients.length || jobs.length ? el('div', { className: 'bio-more' },
+        clients.length ? el('section', {}, el('h2', { className: 'bio-label' }, a.clients_title || 'Clients'),
+          el('ul', { className: 'bio-clients' }, ...clients.map((c) => el('li', {}, c)))) : null,
+        jobs.length ? el('section', {}, el('h2', { className: 'bio-label' }, a.experience_title || 'Experience'),
+          el('ol', { className: 'bio-path' }, ...jobs.map((j) => el('li', {}, el('span', { className: 'bio-dates' }, j.dates || ''), el('div', {}, el('b', {}, j.role), el('span', {}, j.company || '')))))) : null) : null));
   },
   async class() {
     const c = await load('class');
@@ -382,6 +390,12 @@ function chrome(s) {
   addEventListener('resize', wake);
   wake();
 })();
+
+// Protección de las imágenes: sin menú de «Guardar imagen», sin arrastrarlas y sin Ctrl+S
+const guarded = (t) => t?.closest?.('img, video, .tile, .lb, .intro, .arch');
+addEventListener('contextmenu', (e) => { if (guarded(e.target)) e.preventDefault(); });
+addEventListener('dragstart', (e) => { if (guarded(e.target)) e.preventDefault(); });
+addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') e.preventDefault(); });
 
 const burger = $('.burger'), nav = $('.nav');
 burger.onclick = () => burger.setAttribute('aria-expanded', nav.classList.toggle('open'));
