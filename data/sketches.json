@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "image": "/media/ow-soldier.jpg",
+      "title": "Soldier",
+      "visible": true,
+      "focus": "70.8% 28.6%",
+      "zoom": 1.01
+    },
+    {
+      "image": "/media/sk-oni-1.jpg",
+      "title": "Oni Mask - Design Sketches",
+      "focus": "50% 30%",
+      "visible": true,
+      "tags": [
+        "Oni Mask"
+      ]
+    },
+    {
+      "image": "/media/oni-mask.jpg",
+      "title": "Oni Mask",
+      "focus": "50% 45%",
+      "visible": true,
+      "tags": [
+        "Oni Mask"
+      ]
+    },
+    {
       "image": "/media/sk-dreamer.jpg",
       "title": "Divine Dreamer",
       "visible": false

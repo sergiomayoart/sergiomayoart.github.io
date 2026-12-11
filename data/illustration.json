@@ -111,14 +111,18 @@
       "col": 2
     },
     {
-      "image": "/media/jak-and-daxter-zine.jpg",
-      "title": "Jak and Daxter Zine",
-      "client": "15th anniversary zine cover",
+      "image": "/media/dave.jpg",
+      "title": "Dave",
+      "client": "Just Survive",
       "visible": true,
-      "col": 1,
-      "focus": "94.8% 64.4%",
-      "zoom": 1.73,
-      "shape": 1.079
+      "col": 1
+    },
+    {
+      "image": "/media/nyxurion-army.jpg",
+      "title": "Nyxurion Army",
+      "client": "Chronicles of Arcane TCG",
+      "visible": true,
+      "col": 2
     },
     {
       "image": "/media/frozen-grasp.jpg",
@@ -130,60 +134,50 @@
       "zoom": 1.26
     },
     {
-      "image": "/media/dave.jpg",
-      "title": "Dave",
-      "client": "Just Survive",
-      "visible": true,
-      "col": 1
-    },
-    {
-      "image": "/media/apothecary.jpg",
-      "title": "Apothecary",
-      "client": "Arcaniste",
-      "visible": true,
-      "col": 2,
-      "focus": "78.4% 0%",
-      "zoom": 1.08,
-      "shape": 1.611
+      "image": "/media/jak-and-daxter-zine.jpg",
+      "title": "Jak and Daxter Zine",
+      "client": "15th anniversary zine cover",
+      "visible": false,
+      "focus": "94.8% 64.4%",
+      "zoom": 1.73,
+      "shape": 1.079
     },
     {
       "image": "/media/divine-dreamer.jpg",
       "title": "Divine Dreamer",
       "client": "Eidorian World Building",
-      "visible": true,
-      "col": 1
+      "visible": false
+    },
+    {
+      "image": "/media/apothecary.jpg",
+      "title": "Apothecary",
+      "client": "Arcaniste",
+      "visible": false,
+      "focus": "78.4% 0%",
+      "zoom": 1.08,
+      "shape": 1.611
     },
     {
       "image": "/media/crimson-dwarf.jpg",
       "title": "The Crimson Dwarf",
       "client": "Personal work",
-      "visible": true,
-      "col": 2,
+      "visible": false,
       "focus": "50.9% 14.5%",
       "zoom": 1.37
-    },
-    {
-      "image": "/media/nyxurion-army.jpg",
-      "title": "Nyxurion Army",
-      "client": "Chronicles of Arcane TCG",
-      "visible": true,
-      "col": 1
-    },
-    {
-      "image": "/media/lazav.jpg",
-      "title": "Lazav, Father of Jackals",
-      "client": "Magic: The Gathering fan art",
-      "visible": true,
-      "col": 2,
-      "focus": "50% 50%",
-      "shape": 0.866
     },
     {
       "image": "/media/mouse-and-amber.jpg",
       "title": "The Mouse and the Amber",
       "client": "Arcaniste",
-      "visible": true,
-      "col": 2
+      "visible": false
+    },
+    {
+      "image": "/media/lazav.jpg",
+      "title": "Lazav, Father of Jackals",
+      "client": "Magic: The Gathering fan art",
+      "visible": false,
+      "focus": "50% 50%",
+      "shape": 0.866
     },
     {
       "image": "/media/christmas-dinner.jpg",

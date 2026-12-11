@@ -22,13 +22,13 @@
         {
           "image": "/media/ow-human.jpg",
           "title": "Human",
-          "visible": true,
+          "visible": false,
           "focus": "84.6% 0%"
         },
         {
           "image": "/media/ow-tolei.jpg",
           "title": "Tolei",
-          "visible": true,
+          "visible": false,
           "focus": "99% 53.3%",
           "zoom": 1.18
         },
@@ -91,17 +91,10 @@
           ]
         },
         {
-          "image": "/media/ow-soldier.jpg",
-          "title": "Soldier",
-          "visible": true,
-          "focus": "70.8% 28.6%",
-          "zoom": 1.01
-        },
-        {
           "image": "/media/ow-env-8.jpg",
           "title": "Bell Knight",
           "focus": "33% 50%",
-          "visible": true
+          "visible": false
         },
         {
           "image": "/media/lf2-desdemona.jpg",
@@ -280,7 +273,7 @@
           "image": "/media/gk-fire-turnaround.jpg",
           "title": "Fire God Turnaround",
           "focus": "31% 50%",
-          "visible": true,
+          "visible": false,
           "more": [
             {
               "image": "/media/sk-armors.jpg",
@@ -293,18 +286,18 @@
           "image": "/media/gk-kelsergoth.jpg",
           "title": "Kelsergoth Turnaround",
           "focus": "16% 50%",
-          "visible": true
+          "visible": false
         },
         {
           "image": "/media/gk-bard.jpg",
           "title": "Bard Set",
           "focus": "65% 50%",
-          "visible": true
+          "visible": false
         },
         {
           "image": "/media/taberna-7-mxioszvy6.jpg",
           "title": "taberna 7",
-          "visible": true
+          "visible": false
         },
         {
           "image": "/media/gkk-cover.jpg",
@@ -538,44 +531,6 @@
         }
       ],
       "cover": "/media/mhb-cover-square.jpg"
-    },
-    {
-      "title": "Oni Mask",
-      "visible": true,
-      "images": [
-        {
-          "image": "/media/oni-mask.jpg",
-          "title": "Oni Mask",
-          "focus": "50% 45%",
-          "visible": true,
-          "tags": [
-            "Oni Mask"
-          ]
-        },
-        {
-          "image": "/media/sk-oni-1.jpg",
-          "title": "Oni Mask - Design Sketches",
-          "focus": "50% 30%",
-          "visible": true,
-          "tags": [
-            "Oni Mask"
-          ]
-        },
-        {
-          "image": "/media/sk-oni-2.jpg",
-          "title": "Oni Mask - Shape Options",
-          "focus": "50% 40%",
-          "visible": true,
-          "tags": [
-            "Oni Mask"
-          ]
-        },
-        {
-          "image": "/media/chicomuerte-mxiomqam2.jpg",
-          "title": "CHICOMUERTE",
-          "visible": false
-        }
-      ]
     }
   ]
 }
