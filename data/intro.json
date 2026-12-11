@@ -31,14 +31,14 @@
       "title": "DRAGONLANCE",
       "visible": true,
       "col": 1,
-      "focus": "37% 75%"
+      "focus": "47% 62%"
     },
     {
       "image": "/media/cover-art-mxivob4y1.jpg",
       "title": "COVER ART",
       "visible": true,
       "col": 1,
-      "focus": "92% 63%"
+      "focus": "94% 17%"
     },
     {
       "image": "/media/dungeon-scene-mxivog9b2.jpg",
@@ -46,13 +46,6 @@
       "visible": true,
       "col": 1,
       "focus": "34% 44%"
-    },
-    {
-      "image": "/media/cover-kick-gok-mxivo5g00.jpg",
-      "title": "COVER KICK GOK",
-      "visible": true,
-      "col": 1,
-      "focus": "21% 85%"
     },
     {
       "image": "/media/red-moon.jpg",
