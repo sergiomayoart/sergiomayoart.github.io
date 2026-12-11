@@ -1,0 +1,84 @@
+{
+  "items": [
+    {
+      "image": "/media/sk-dreamer.jpg",
+      "title": "Divine Dreamer",
+      "visible": false
+    },
+    {
+      "image": "/media/sk-autumn.jpg",
+      "title": "Autumn Rest",
+      "visible": false
+    },
+    {
+      "image": "/media/sk-gorlok.jpg",
+      "title": "Gorlok",
+      "visible": false
+    },
+    {
+      "image": "/media/sk-enrage.jpg",
+      "title": "Enrage",
+      "visible": false
+    },
+    {
+      "image": "/media/sk-mimic.jpg",
+      "title": "The Mimic Rodeo",
+      "visible": false
+    },
+    {
+      "image": "/media/sk-argos.jpg",
+      "title": "Argos",
+      "visible": false
+    },
+    {
+      "image": "/media/sk-vulture.jpg",
+      "title": "Vulture",
+      "visible": false
+    },
+    {
+      "image": "/media/sk-nyxurion.jpg",
+      "title": "Nyxurion Army",
+      "visible": false
+    },
+    {
+      "image": "/media/sk-beholder.jpg",
+      "title": "Beholder",
+      "visible": false
+    },
+    {
+      "image": "/media/sk-jak.jpg",
+      "title": "Jak and Daxter Zine",
+      "visible": false
+    },
+    {
+      "image": "/media/sk-arlax.jpg",
+      "title": "Arlax vs Kelsergoth",
+      "visible": false
+    },
+    {
+      "image": "/media/sk-discord.jpg",
+      "title": "Sow Discord",
+      "visible": false
+    },
+    {
+      "image": "/media/sk-eternity.jpg",
+      "title": "Eternity Awaits",
+      "visible": false
+    },
+    {
+      "image": "/media/sk-snowfight.jpg",
+      "title": "Snowfight",
+      "visible": false
+    },
+    {
+      "image": "/media/sk-frozen.jpg",
+      "title": "Frozen Grasp",
+      "visible": false
+    },
+    {
+      "image": "/media/sk-red-moon.jpg",
+      "title": "Red Moon",
+      "visible": false
+    }
+  ]
+}

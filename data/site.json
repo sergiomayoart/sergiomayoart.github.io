@@ -1,0 +1,35 @@
+{
+  "name": "Sergio Mayo",
+  "email": "sergiomayoart@gmail.com",
+  "instagram": "https://www.instagram.com/sergiomayoart",
+  "artstation": "https://www.artstation.com/sergiomayo",
+  "linkedin": "https://www.linkedin.com/in/sergio-mayo-973916240/",
+  "footer": "All rights reserved.",
+  "accent": "#8fd0ca",
+  "menu": {
+    "illustration": {
+      "label": "Illustration",
+      "visible": true
+    },
+    "design": {
+      "label": "Design",
+      "visible": true
+    },
+    "blog": {
+      "label": "Blog",
+      "visible": true
+    },
+    "sketches": {
+      "label": "Sketches",
+      "visible": true
+    },
+    "about": {
+      "label": "About",
+      "visible": true
+    },
+    "class": {
+      "label": "Class",
+      "visible": true
+    }
+  }
+}

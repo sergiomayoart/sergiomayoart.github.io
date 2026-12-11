@@ -1,0 +1,602 @@
+{
+  "projects": [
+    {
+      "title": "Ordenwen",
+      "logo": "/media/logo-ordenwen.png",
+      "visible": true,
+      "images": [
+        {
+          "image": "/media/ow-third-lord.jpg",
+          "title": "The Third Lord",
+          "visible": true,
+          "focus": "92% 44.6%",
+          "zoom": 1.89
+        },
+        {
+          "image": "/media/ow-void-merchant.jpg",
+          "title": "Void Merchant",
+          "visible": true,
+          "focus": "57.1% 20.3%",
+          "zoom": 1.52
+        },
+        {
+          "image": "/media/ow-human.jpg",
+          "title": "Human",
+          "visible": true,
+          "focus": "84.6% 0%"
+        },
+        {
+          "image": "/media/ow-tolei.jpg",
+          "title": "Tolei",
+          "visible": true,
+          "focus": "99% 53.3%",
+          "zoom": 1.18
+        },
+        {
+          "image": "/media/ow-talen-staff.jpg",
+          "title": "Talen, second pose",
+          "visible": true,
+          "focus": "51.5% 9.6%",
+          "zoom": 1.65
+        },
+        {
+          "image": "/media/ow-desnarigado-full.jpg",
+          "title": "Desnarigado",
+          "visible": true,
+          "focus": "92% 50%"
+        },
+        {
+          "image": "/media/ow-soldier.jpg",
+          "title": "Soldier",
+          "visible": true
+        },
+        {
+          "image": "/media/ow-env-9.jpg",
+          "title": "Cover Art",
+          "focus": "93% 50%",
+          "visible": false
+        },
+        {
+          "image": "/media/ow-env-8.jpg",
+          "title": "Bell Knight",
+          "focus": "33% 50%",
+          "visible": true
+        },
+        {
+          "image": "/media/ow-env-7.jpg",
+          "title": "Ruins, the Monster",
+          "focus": "47% 50%",
+          "visible": true
+        },
+        {
+          "image": "/media/ow-env-3.jpg",
+          "title": "El Dorado",
+          "focus": "35% 50%",
+          "visible": true
+        },
+        {
+          "image": "/media/ow-env-4.jpg",
+          "title": "Heartbeat",
+          "focus": "50% 50%",
+          "visible": true
+        },
+        {
+          "image": "/media/ow-env-1.jpg",
+          "title": "Forest",
+          "focus": "50% 50%",
+          "visible": true
+        },
+        {
+          "image": "/media/ow-env-2.jpg",
+          "title": "Sap Fields",
+          "focus": "55% 50%",
+          "visible": true
+        },
+        {
+          "image": "/media/ow-env-5.jpg",
+          "title": "Ruins, Exterior",
+          "focus": "82% 50%",
+          "visible": true
+        },
+        {
+          "image": "/media/ow-env-6.jpg",
+          "title": "Ruins, Interior",
+          "focus": "45% 50%",
+          "visible": true
+        },
+        {
+          "image": "/media/ow-wooden-sword.jpg",
+          "title": "Wooden Sword",
+          "visible": false
+        },
+        {
+          "image": "/media/ow-cultist.jpg",
+          "title": "Cultist",
+          "visible": false,
+          "focus": "52% 0%",
+          "zoom": 2.2
+        },
+        {
+          "image": "/media/ow-giant.jpg",
+          "title": "Giant",
+          "visible": false,
+          "focus": "62% 2%",
+          "zoom": 2.2
+        }
+      ]
+    },
+    {
+      "title": "Loot & Fire",
+      "logo": "/media/logo-loot-fire.png",
+      "visible": true,
+      "images": [
+        {
+          "image": "/media/lf2-raven.jpg",
+          "title": "Raven",
+          "visible": false
+        },
+        {
+          "image": "/media/lf2-seer.jpg",
+          "title": "Seer",
+          "visible": false
+        },
+        {
+          "image": "/media/lf2-gladiator.jpg",
+          "title": "Gladiator",
+          "visible": false
+        },
+        {
+          "image": "/media/lf2-fey.jpg",
+          "title": "Fey",
+          "visible": false
+        },
+        {
+          "image": "/media/lf2-elf.jpg",
+          "title": "Elf",
+          "visible": false
+        },
+        {
+          "image": "/media/lf2-sariel.jpg",
+          "title": "Sariel",
+          "visible": true,
+          "focus": "45.1% 19%",
+          "zoom": 1.34
+        },
+        {
+          "image": "/media/lf2-glok.jpg",
+          "title": "Glok",
+          "visible": true,
+          "focus": "51.4% 31.6%",
+          "zoom": 1.65
+        },
+        {
+          "image": "/media/lf2-desdemona.jpg",
+          "title": "Desdemona",
+          "visible": true,
+          "focus": "96.1% 56.9%",
+          "zoom": 1.31
+        },
+        {
+          "image": "/media/lf2-ranger.jpg",
+          "title": "Ranger",
+          "visible": true,
+          "focus": "50% 50%",
+          "zoom": 1.12
+        },
+        {
+          "image": "/media/lf2-tiefling.jpg",
+          "title": "Tiefling",
+          "visible": false
+        },
+        {
+          "image": "/media/lf2-horned.jpg",
+          "title": "Horned Wanderer",
+          "visible": false
+        },
+        {
+          "image": "/media/lf2-traveller.jpg",
+          "title": "Traveller",
+          "visible": false
+        },
+        {
+          "image": "/media/lf2-rogue.jpg",
+          "title": "Rogue",
+          "visible": true,
+          "focus": "50% 50%",
+          "zoom": 1.1
+        },
+        {
+          "image": "/media/lf2-elf-noble.jpg",
+          "title": "Elf Noble",
+          "visible": false,
+          "focus": "22.1% 44.7%",
+          "zoom": 1.15
+        },
+        {
+          "image": "/media/lf2-sea-elf.jpg",
+          "title": "Sea Elf",
+          "visible": true,
+          "focus": "48.7% 0%",
+          "zoom": 1.12
+        },
+        {
+          "image": "/media/lf2-dark-elf.jpg",
+          "title": "Dark Elf",
+          "visible": true,
+          "focus": "64.9% 13.4%",
+          "zoom": 1.37
+        }
+      ]
+    },
+    {
+      "title": "Dragoncillos de Polvo",
+      "logo": "/media/logo-dragoncillos.png",
+      "visible": true,
+      "images": [
+        {
+          "image": "/media/dp-villain.jpg",
+          "title": "Villain",
+          "visible": true,
+          "focus": "64.4% 5.5%",
+          "zoom": 2.2
+        },
+        {
+          "image": "/media/dp-villain-portrait.jpg",
+          "title": "Villain, cover art",
+          "visible": true
+        },
+        {
+          "image": "/media/dp-heroes.jpg",
+          "title": "The Heroes",
+          "focus": "60% 50%",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "title": "Gods of Khorya",
+      "logo": "/media/logo-gods-of-khorya.png",
+      "visible": true,
+      "images": [
+        {
+          "image": "/media/gkk-cover.jpg",
+          "title": "Kickstarter Cover",
+          "visible": true,
+          "focus": "27% 50%"
+        },
+        {
+          "image": "/media/gkk-fire.jpg",
+          "title": "Goddess of Fire",
+          "visible": true,
+          "focus": "22% 50%"
+        },
+        {
+          "image": "/media/gkk-water.jpg",
+          "title": "God of Water",
+          "visible": true,
+          "focus": "10% 50%"
+        },
+        {
+          "image": "/media/gkk-forest.jpg",
+          "title": "God of the Forest",
+          "visible": true,
+          "focus": "95% 50%"
+        },
+        {
+          "image": "/media/gkk-wind.jpg",
+          "title": "Goddess of Wind",
+          "visible": true,
+          "focus": "93% 50%"
+        },
+        {
+          "image": "/media/gkk-light.jpg",
+          "title": "Goddess of Light",
+          "visible": true,
+          "focus": "88% 50%"
+        },
+        {
+          "image": "/media/gkk-chaos.jpg",
+          "title": "God of Chaos",
+          "visible": true,
+          "focus": "22% 50%"
+        },
+        {
+          "image": "/media/gkk-damey.jpg",
+          "title": "Goddess Damey",
+          "visible": true,
+          "focus": "88% 50%",
+          "more": [
+            {
+              "image": "/media/sk-damey.jpg",
+              "title": "Damey, Sketch",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "image": "/media/gk-arlax.jpg",
+          "title": "Arlax",
+          "visible": true,
+          "more": [
+            {
+              "image": "/media/gkk-arlax-turnaround.jpg",
+              "title": "Arlax Turnaround",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "image": "/media/gk-fire-turnaround.jpg",
+          "title": "Fire God Turnaround",
+          "focus": "31% 50%",
+          "visible": true,
+          "more": [
+            {
+              "image": "/media/sk-armors.jpg",
+              "title": "Armour Sketches",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "image": "/media/gk-kelsergoth.jpg",
+          "title": "Kelsergoth Turnaround",
+          "focus": "16% 50%",
+          "visible": true
+        },
+        {
+          "image": "/media/gk-bard.jpg",
+          "title": "Bard Set",
+          "focus": "65% 50%",
+          "visible": true
+        },
+        {
+          "image": "/media/gk-tavern.jpg",
+          "title": "Baran Village Tavern",
+          "focus": "50% 50%",
+          "visible": true,
+          "more": [
+            {
+              "image": "/media/gk-tavern-sketches.jpg",
+              "title": "Tavern Sketches",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "image": "/media/gk-tavern-back.jpg",
+          "title": "Tavern, back view",
+          "focus": "50% 50%",
+          "visible": true
+        },
+        {
+          "image": "/media/gk-tavern-light.jpg",
+          "title": "Tavern Lighting",
+          "focus": "50% 50%",
+          "visible": true
+        },
+        {
+          "image": "/media/gk-tavern-interior.jpg",
+          "title": "Tavern Interior",
+          "focus": "84% 50%",
+          "visible": true,
+          "more": [
+            {
+              "image": "/media/sk-tavern-1.jpg",
+              "title": "Interior Sketch",
+              "visible": true
+            },
+            {
+              "image": "/media/sk-tavern-2.jpg",
+              "title": "Interior, Line Art",
+              "visible": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lo and Behold",
+      "logo": "/media/logo-lo-and-behold.png",
+      "visible": true,
+      "images": [
+        {
+          "image": "/media/lbb-key.jpg",
+          "title": "Key Art",
+          "visible": true,
+          "focus": "46% 20%",
+          "zoom": 1.12
+        },
+        {
+          "image": "/media/lbb-capsules.jpg",
+          "title": "Steam Capsules",
+          "visible": true,
+          "focus": "61.5% 70.9%",
+          "zoom": 1.91
+        },
+        {
+          "image": "/media/lbb-icons.jpg",
+          "title": "Icons",
+          "visible": true,
+          "focus": "3% 8%",
+          "zoom": 1.6
+        },
+        {
+          "image": "/media/lbb-artbook.jpg",
+          "title": "Artbook Cover",
+          "visible": true,
+          "focus": "36.2% 50.0%"
+        },
+        {
+          "image": "/media/lbb-opening.jpg",
+          "title": "Animatic Art",
+          "visible": true,
+          "focus": "50% 8%"
+        },
+        {
+          "image": "/media/lbb-storyboard.jpg",
+          "title": "Animatic Sketch",
+          "visible": true,
+          "focus": "15.5% 50.0%"
+        },
+        {
+          "image": "/media/lbb-compositions.jpg",
+          "title": "Complex Composition 2.5D",
+          "visible": true,
+          "focus": "93.6% 39.6%",
+          "zoom": 1.4
+        },
+        {
+          "image": "/media/lbb-stickers.jpg",
+          "title": "Stickers",
+          "visible": true,
+          "focus": "12.5% 15.5%",
+          "zoom": 1.17
+        },
+        {
+          "image": "/media/lbb-camp.jpg",
+          "title": "Lofi Illustration",
+          "visible": true,
+          "focus": "50.0% 100.0%",
+          "zoom": 1.29
+        },
+        {
+          "image": "/media/lbb-characters.jpg",
+          "title": "Characters",
+          "visible": true,
+          "focus": "89% 60%",
+          "zoom": 2
+        },
+        {
+          "image": "/media/lbb-creatures.jpg",
+          "title": "Creatures and Wagon",
+          "visible": true,
+          "focus": "23% 88%",
+          "zoom": 1.75
+        },
+        {
+          "image": "/media/lb2-characters.jpg",
+          "title": "Villagers",
+          "visible": false
+        },
+        {
+          "image": "/media/lb2-tree.jpg",
+          "title": "Environment",
+          "visible": false,
+          "more": [
+            {
+              "image": "/media/lb2-wagon.jpg",
+              "title": "Wagon",
+              "visible": true
+            }
+          ]
+        }
+      ],
+      "cover": "/media/lbb-cover-square.jpg"
+    },
+    {
+      "title": "Mouse Haunt",
+      "logo": "/media/logo-mouse-haunt.png",
+      "visible": true,
+      "images": [
+        {
+          "image": "/media/mhb-icons.jpg",
+          "title": "In-Game Icons",
+          "visible": true,
+          "focus": "3% 12%",
+          "zoom": 1.9
+        },
+        {
+          "image": "/media/mhb-props.jpg",
+          "title": "Props Design",
+          "visible": true,
+          "focus": "19% 86%",
+          "zoom": 2.1
+        },
+        {
+          "image": "/media/mhb-select.jpg",
+          "title": "Level Selector",
+          "visible": true,
+          "more": [
+            {
+              "image": "/media/mhb-levels.jpg",
+              "title": "Level Selector Illustrations",
+              "visible": true
+            }
+          ],
+          "focus": "92.1% 30.6%",
+          "zoom": 1.12
+        },
+        {
+          "image": "/media/mhb-tutorial.jpg",
+          "title": "Loading Screen Tutorial",
+          "visible": true,
+          "focus": "64.9% 100.0%",
+          "zoom": 1.32
+        },
+        {
+          "image": "/media/mhb-environment.jpg",
+          "title": "Environment and Weapons",
+          "visible": true,
+          "focus": "68% 12%",
+          "zoom": 2.6
+        },
+        {
+          "image": "/media/mhb-cover.jpg",
+          "title": "Steam Cover",
+          "visible": true,
+          "focus": "53% 80%",
+          "zoom": 1.75
+        },
+        {
+          "image": "/media/mhb-halloween.jpg",
+          "title": "Halloween Media Asset",
+          "visible": true,
+          "focus": "42% 45%",
+          "zoom": 1.2
+        },
+        {
+          "image": "/media/mhb-halloween-animated.jpg",
+          "title": "Halloween Animation",
+          "visible": true,
+          "video": "/media/mhb-halloween-animated.mp4",
+          "focus": "58.6% 50.0%"
+        }
+      ],
+      "cover": "/media/mhb-cover-square.jpg"
+    },
+    {
+      "title": "Oni Mask",
+      "visible": true,
+      "images": [
+        {
+          "image": "/media/oni-mask.jpg",
+          "title": "Oni Mask",
+          "focus": "50% 45%",
+          "visible": true,
+          "tags": [
+            "Oni Mask"
+          ]
+        },
+        {
+          "image": "/media/sk-oni-1.jpg",
+          "title": "Oni Mask - Design Sketches",
+          "focus": "50% 30%",
+          "visible": true,
+          "tags": [
+            "Oni Mask"
+          ]
+        },
+        {
+          "image": "/media/sk-oni-2.jpg",
+          "title": "Oni Mask - Shape Options",
+          "focus": "50% 40%",
+          "visible": true,
+          "tags": [
+            "Oni Mask"
+          ]
+        }
+      ]
+    }
+  ]
+}

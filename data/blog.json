@@ -1,0 +1,84 @@
+{
+  "posts": [
+    {
+      "title": "Watch Out for Skiing!",
+      "date": "2025-07-24",
+      "visible": true,
+      "body": "Another piece from the fantasy-themed candle collection. This time, the scent \"Snowstorm\" is represented by a reckless beholder taking on the slopes. Nothing like some fresh mountain air and utter chaos.\n\nBelow are the four design options for the creature, the greyscale sketch and the colour pass.",
+      "images": [
+        {
+          "image": "/media/watch-out-for-skiing.jpg",
+          "title": "Final illustration"
+        },
+        {
+          "image": "/media/beholder-design.jpg",
+          "title": "Creature design"
+        }
+      ]
+    },
+    {
+      "title": "Lazav, Father of Jackals",
+      "date": "2024-12-06",
+      "visible": true,
+      "body": "Fan art inspired by Magic: The Gathering and its Outlaws of Thunder Junction expansion. Lazav, the cunning leader of the jackals, commands his pack from the shadows, blending power, guile and menace.\n\nThis piece is part of my journey toward becoming an official artist for Magic: The Gathering.",
+      "images": [
+        {
+          "image": "/media/lazav.jpg",
+          "title": "Final illustration"
+        },
+        {
+          "image": "/media/lazav-detail-1.jpg",
+          "title": "Detail"
+        },
+        {
+          "image": "/media/lazav-detail-2.jpg",
+          "title": "Detail"
+        },
+        {
+          "image": "/media/lazav-card.jpg",
+          "title": "Fan-made card mockup"
+        }
+      ]
+    },
+    {
+      "title": "Jak and Daxter Zine",
+      "date": "2024-09-13",
+      "visible": true,
+      "body": "Cover for the anniversary zine of the Jak and Daxter video game saga, a project made by the community of players and fans.",
+      "images": [
+        {
+          "image": "/media/jak-and-daxter-zine.jpg",
+          "title": "Full wraparound cover"
+        },
+        {
+          "image": "/media/sk-jak.jpg",
+          "title": "Sketch"
+        },
+        {
+          "image": "/media/jak-mockup.jpg",
+          "title": "Cover mockup"
+        }
+      ]
+    },
+    {
+      "title": "Red Moon",
+      "date": "2024-07-29",
+      "visible": true,
+      "body": "I adore Bloomburrow and all things related to adorable animals going on adventures, so I had fun creating this fan art for the Magic expansion.\n\nA fearless young mouse named Red Moon uses her moon sword to enter the decaying trees. The film *Nausicaä of the Valley of the Wind* inspired this woodland, and the blade is an homage to the moon sword from the Souls saga. A tribute to some of my favourite things.",
+      "images": [
+        {
+          "image": "/media/red-moon.jpg",
+          "title": "Final illustration"
+        },
+        {
+          "image": "/media/sk-red-moon.jpg",
+          "title": "The thumbnail I started with"
+        },
+        {
+          "image": "/media/red-moon-card.jpg",
+          "title": "Fan-made card mockup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+# Panel de edición. "repo" es el único dato que depende de la cuenta de GitHub.
+backend:
+  name: github
+  repo: sergiomayoart/sergiomayoart.github.io
+  branch: main
+
+media_folder: /media
+public_folder: /media
+
+# Las imágenes que subas se reducen y convierten solas a un formato ligero
+media_libraries:
+  default:
+    config:
+      slugify_filename: true
+      transformations:
+        raster_image: { format: webp, quality: 86, width: 2000, height: 2000 }
+
+collections:
+  - name: galerias
+    label: Galerías
+    files:
+      - name: illustration
+        label: Illustration
+        file: data/illustration.json
+        fields:
+          - name: items
+            label: Ilustraciones
+            label_singular: Ilustración
+            hint: Arrastra para cambiar el orden.
+            widget: list
+            collapsed: true
+            add_to_top: true
+            summary: "{{title}}"
+            thumbnail: image
+            fields:
+              - { name: image, label: Imagen, widget: image }
+              - { name: title, label: Título, widget: string, required: false }
+              - { name: client, label: Cliente o proyecto, widget: string, required: false }
+              - { name: col, label: Columna (vacío = automática), widget: number, value_type: int, min: 1, max: 2, required: false }
+              - { name: focus, label: "Encuadre, por ejemplo 50% 25%", widget: string, required: false }
+              - { name: zoom, label: "Ampliación de la miniatura, de 1 a 5", widget: number, value_type: float, min: 1, max: 5, step: 0.01, required: false }
+              - { name: shape, label: "Proporción de la miniatura, ancho entre alto (vacío = la normal)", widget: number, value_type: float, min: 0.3, max: 4, step: 0.001, required: false }
+              - { name: tags, label: "Etiquetas (las que comparten alguna se abren juntas)", label_singular: Etiqueta, widget: list, required: false }
+              - { name: tagHidden, label: "No sale con las demás de su etiqueta", widget: boolean, default: false, required: false }
+              - { name: visible, label: Mostrar en la web, widget: boolean, default: true, required: false }
+
+      - name: design
+        label: Design
+        file: data/design.json
+        fields:
+          - name: projects
+            label: Proyectos
+            label_singular: Proyecto
+            widget: list
+            collapsed: true
+            summary: "{{title}}"
+            fields:
+              - { name: title, label: Nombre del proyecto, widget: string }
+              - { name: logo, label: Logo (PNG transparente), widget: image, required: false }
+              - { name: align, label: Posición del título, widget: select, required: false, options: [left, center, right] }
+              - { name: visible, label: Mostrar en la web, widget: boolean, default: true, required: false }
+              - name: images
+                label: Imágenes
+                label_singular: Imagen
+                widget: list
+                collapsed: true
+                summary: "{{title}}"
+                thumbnail: image
+                fields:
+                  - { name: image, label: Imagen, widget: image }
+                  - { name: title, label: Título, widget: string, required: false }
+                  - { name: focus, label: "Encuadre, por ejemplo 50% 25%", widget: string, required: false }
+                  - { name: zoom, label: "Ampliación de la miniatura, de 1 a 5", widget: number, value_type: float, min: 1, max: 5, step: 0.01, required: false }
+                  - { name: shape, label: "Proporción de la miniatura, ancho entre alto (vacío = la normal)", widget: number, value_type: float, min: 0.3, max: 4, step: 0.001, required: false }
+                  - { name: tags, label: "Etiquetas (las que comparten alguna se abren juntas)", label_singular: Etiqueta, widget: list, required: false }
+                  - { name: tagHidden, label: "No sale con las demás de su etiqueta", widget: boolean, default: false, required: false }
+                  - { name: video, label: Vídeo MP4 (la imagen sirve de portada), widget: file, required: false }
+                  - name: more
+                    label: Imágenes dentro de esta portada
+                    label_singular: Imagen
+                    widget: list
+                    collapsed: true
+                    required: false
+                    summary: "{{title}}"
+                    thumbnail: image
+                    fields:
+                      - { name: image, label: Imagen, widget: image }
+                      - { name: title, label: Título, widget: string, required: false }
+                      - { name: visible, label: Mostrar en la web, widget: boolean, default: true, required: false }
+                  - { name: visible, label: Mostrar en la web, widget: boolean, default: true, required: false }
+
+      - name: sketches
+        label: Sketches
+        file: data/sketches.json
+        fields:
+          - name: items
+            label: Bocetos
+            label_singular: Boceto
+            widget: list
+            collapsed: true
+            add_to_top: true
+            summary: "{{title}}"
+            thumbnail: image
+            fields:
+              - { name: image, label: Imagen, widget: image }
+              - { name: title, label: Título, widget: string, required: false }
+              - { name: col, label: Columna (vacío = automática), widget: number, value_type: int, min: 1, max: 3, required: false }
+              - { name: focus, label: "Encuadre, por ejemplo 50% 25%", widget: string, required: false }
+              - { name: zoom, label: "Ampliación de la miniatura, de 1 a 5", widget: number, value_type: float, min: 1, max: 5, step: 0.01, required: false }
+              - { name: shape, label: "Proporción de la miniatura, ancho entre alto (vacío = la normal)", widget: number, value_type: float, min: 0.3, max: 4, step: 0.001, required: false }
+              - { name: tags, label: "Etiquetas (las que comparten alguna se abren juntas)", label_singular: Etiqueta, widget: list, required: false }
+              - { name: tagHidden, label: "No sale con las demás de su etiqueta", widget: boolean, default: false, required: false }
+              - { name: visible, label: Mostrar en la web, widget: boolean, default: true, required: false }
+
+  - name: paginas
+    label: Páginas
+    files:
+      - name: blog
+        label: Blog
+        file: data/blog.json
+        fields:
+          - name: posts
+            label: Entradas
+            label_singular: Entrada
+            hint: En la web se ordenan solas por fecha, la más reciente primero.
+            widget: list
+            collapsed: true
+            add_to_top: true
+            summary: "{{title}}"
+            fields:
+              - { name: title, label: Título, widget: string }
+              - { name: date, label: Fecha, widget: datetime, type: date, format: YYYY-MM-DD }
+              - { name: visible, label: Mostrar en la web, widget: boolean, default: true, required: false }
+              - { name: body, label: Texto, widget: markdown }
+              - name: images
+                label: Imágenes
+                label_singular: Imagen
+                hint: La primera sale a todo el ancho.
+                widget: list
+                collapsed: true
+                required: false
+                summary: "{{title}}"
+                thumbnail: image
+                fields:
+                  - { name: image, label: Imagen, widget: image }
+                  - { name: title, label: Pie de foto, widget: string, required: false }
+
+      - name: about
+        label: About
+        file: data/about.json
+        fields:
+          - { name: greeting, label: Saludo, widget: string }
+          - { name: body, label: Texto, widget: markdown }
+          - { name: portrait, label: Retrato, widget: image }
+          - { name: portrait_alt, label: Descripción del retrato, widget: string, required: false }
+          - { name: clients_title, label: Título de clientes, widget: string }
+          - { name: clients, label: Clientes, label_singular: Cliente, widget: list, required: false }
+          - { name: experience_title, label: Título de experiencia, widget: string }
+          - name: experience
+            label: Experiencia
+            label_singular: Puesto
+            widget: list
+            collapsed: true
+            required: false
+            summary: "{{role}}, {{company}}"
+            fields:
+              - { name: role, label: Puesto, widget: string }
+              - { name: company, label: Empresa, widget: string, required: false }
+              - { name: dates, label: Fechas, widget: string, required: false }
+
+      - name: class
+        label: Class
+        file: data/class.json
+        fields:
+          - { name: title, label: Título de la página, widget: string }
+          - name: items
+            label: Cursos y recursos
+            label_singular: Curso o recurso
+            widget: list
+            collapsed: true
+            summary: "{{title}}"
+            thumbnail: image
+            fields:
+              - { name: title, label: Título, widget: string }
+              - { name: image, label: Imagen (cuadrada), widget: image, required: false }
+              - { name: text, label: Descripción, widget: markdown }
+              - { name: info, label: Duración o precio, widget: string, required: false }
+              - { name: button, label: Texto del botón, widget: string, required: false }
+              - { name: link, label: Enlace del botón, hint: "Una dirección https://… o mailto:tu@correo", widget: string, required: false }
+              - { name: visible, label: Mostrar en la web, widget: boolean, default: true, required: false }
+
+  - name: ajustes
+    label: Ajustes
+    files:
+      - name: site
+        label: Menú, contacto y redes
+        file: data/site.json
+        fields:
+          - { name: name, label: Nombre, widget: string }
+          - { name: email, label: Email, widget: string }
+          - { name: instagram, label: Instagram, widget: string, required: false }
+          - { name: artstation, label: ArtStation, widget: string, required: false }
+          - { name: linkedin, label: LinkedIn, widget: string, required: false }
+          - { name: footer, label: Texto del pie, widget: string, required: false }
+          - { name: accent, label: Color de acento, widget: color }
+          - { name: dust, label: Partículas negras flotantes, widget: boolean, default: true, required: false }
+          - name: menu
+            label: Menú
+            widget: object
+            fields:
+              - { name: illustration, label: Illustration, widget: object, collapsed: true, fields: &m [ { name: label, label: Texto, widget: string }, { name: visible, label: Mostrar en el menú, widget: boolean, default: true, required: false } ] }
+              - { name: design, label: Design, widget: object, collapsed: true, fields: *m }
+              - { name: blog, label: Blog, widget: object, collapsed: true, fields: *m }
+              - { name: sketches, label: Sketches, widget: object, collapsed: true, fields: *m }
+              - { name: about, label: About, widget: object, collapsed: true, fields: *m }
+              - { name: class, label: Class, widget: object, collapsed: true, fields: *m }

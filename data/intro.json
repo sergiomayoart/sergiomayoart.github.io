@@ -1,0 +1,15 @@
+{
+  "show": true,
+  "logo": true,
+  "seconds": 5,
+  "motion": "zoom",
+  "captions": true,
+  "items": [
+    { "image": "/media/marca-del-este.jpg", "title": "La Marca del Este", "focus": "50% 45%", "visible": true },
+    { "image": "/media/dragon-and-tabaxi.jpg", "title": "The Dragon and the Tabaxi", "focus": "50% 45%", "visible": true },
+    { "image": "/media/eternity-awaits.jpg", "title": "Eternity Awaits", "focus": "50% 45%", "visible": true },
+    { "image": "/media/red-moon.jpg", "title": "Red Moon", "focus": "50% 45%", "visible": true },
+    { "image": "/media/nyxurion-army.jpg", "title": "Nyxurion Army", "focus": "50% 45%", "visible": true },
+    { "image": "/media/apothecary.jpg", "title": "Apothecary", "focus": "50% 45%", "visible": true }
+  ]
+}

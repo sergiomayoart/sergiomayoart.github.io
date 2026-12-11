@@ -1,0 +1,23 @@
+{
+  "title": "Class",
+  "items": [
+    {
+      "title": "15 Brush Pack",
+      "image": "/media/brush-pack.jpg",
+      "text": "A pack of 15 digital painting brushes.",
+      "info": "",
+      "button": "Ask about it",
+      "link": "mailto:sergiomayoart@gmail.com",
+      "visible": true
+    },
+    {
+      "title": "1-on-1 Mentorship",
+      "image": "/media/reorx.jpg",
+      "text": "Describe here what your mentorship includes.",
+      "info": "Duration: to be decided",
+      "button": "Write to me",
+      "link": "mailto:sergiomayoart@gmail.com",
+      "visible": false
+    }
+  ]
+}
