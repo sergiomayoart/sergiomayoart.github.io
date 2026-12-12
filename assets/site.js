@@ -391,6 +391,10 @@ function chrome(s) {
   wake();
 })();
 
+// Estadísticas de visitas (Cloudflare Web Analytics, sin cookies). Solo en la web publicada, no en vistas previas
+if (location.hostname === 'sergiomayo.art' && DATA === ROOT) {
+  document.head.append(el('script', { defer: true, src: 'https://static.cloudflareinsights.com/beacon.min.js', 'data-cf-beacon': '{"token": "56123da549c7427c9908be82b6e12427"}' }));
+}
 // Protección de las imágenes: sin menú de «Guardar imagen», sin arrastrarlas y sin Ctrl+S
 const guarded = (t) => t?.closest?.('img, video, .tile, .lb, .intro, .arch');
 addEventListener('contextmenu', (e) => { if (guarded(e.target)) e.preventDefault(); });
