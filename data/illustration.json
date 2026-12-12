@@ -1,11 +1,14 @@
 {
   "items": [
     {
-      "image": "/media/christmas-dinner.jpg",
-      "title": "Christmas Dinner",
+      "image": "/media/cover-art-mxhy5xcy1.jpg",
+      "title": "COVER ART",
       "client": "",
       "visible": true,
-      "col": 1
+      "col": 1,
+      "focus": "96.5% 59.4%",
+      "zoom": 1.14,
+      "shape": 0.722
     },
     {
       "image": "/media/marca-del-este.jpg",
@@ -24,14 +27,11 @@
       "shape": 1.003
     },
     {
-      "image": "/media/cover-art-mxhy5xcy1.jpg",
-      "title": "COVER ART",
-      "client": "",
+      "image": "/media/slime-dungeon.jpg",
+      "title": "The Slime Dungeon",
+      "client": "Arcaniste",
       "visible": true,
-      "col": 1,
-      "focus": "96.5% 59.4%",
-      "zoom": 1.14,
-      "shape": 0.722
+      "col": 1
     },
     {
       "image": "/media/dragon-and-tabaxi.jpg",
@@ -43,27 +43,6 @@
       "zoom": 1.04
     },
     {
-      "image": "/media/cover-kick-gok-mxioiuga1.jpg",
-      "title": "COVER KICK GOK",
-      "client": "",
-      "visible": true,
-      "col": 2
-    },
-    {
-      "image": "/media/slime-dungeon.jpg",
-      "title": "The Slime Dungeon",
-      "client": "Arcaniste",
-      "visible": true,
-      "col": 1
-    },
-    {
-      "image": "/media/mimic-rodeo.jpg",
-      "title": "The Mimic Rodeo",
-      "client": "Arcaniste",
-      "visible": true,
-      "col": 2
-    },
-    {
       "image": "/media/red-moon.jpg",
       "title": "Red Moon",
       "client": "Bloomburrow fan art",
@@ -71,9 +50,9 @@
       "col": 1
     },
     {
-      "image": "/media/bookwyrm.jpg",
-      "title": "Bookwyrm",
-      "client": "Arcaniste",
+      "image": "/media/cover-kick-gok-mxioiuga1.jpg",
+      "title": "COVER KICK GOK",
+      "client": "",
       "visible": true,
       "col": 2
     },
@@ -85,15 +64,8 @@
       "col": 1
     },
     {
-      "image": "/media/last-keepers-chamber.jpg",
-      "title": "The Last Keeper's Chamber",
-      "client": "Arcaniste",
-      "visible": true,
-      "col": 2
-    },
-    {
-      "image": "/media/autumn-rest.jpg",
-      "title": "Autumn Rest",
+      "image": "/media/mimic-rodeo.jpg",
+      "title": "The Mimic Rodeo",
       "client": "Arcaniste",
       "visible": true,
       "col": 2
@@ -108,6 +80,13 @@
       "zoom": 1.13
     },
     {
+      "image": "/media/bookwyrm.jpg",
+      "title": "Bookwyrm",
+      "client": "Arcaniste",
+      "visible": true,
+      "col": 2
+    },
+    {
       "image": "/media/coral-golem.jpg",
       "title": "Coral Golem",
       "client": "Arcaniste",
@@ -116,6 +95,27 @@
       "focus": "49.2% 20.3%",
       "zoom": 1.15,
       "shape": 1.213
+    },
+    {
+      "image": "/media/last-keepers-chamber.jpg",
+      "title": "The Last Keeper's Chamber",
+      "client": "Arcaniste",
+      "visible": true,
+      "col": 2
+    },
+    {
+      "image": "/media/nyxurion-army.jpg",
+      "title": "Nyxurion Army",
+      "client": "Chronicles of Arcane TCG",
+      "visible": true,
+      "col": 2
+    },
+    {
+      "image": "/media/dave.jpg",
+      "title": "Dave",
+      "client": "Just Survive",
+      "visible": true,
+      "col": 1
     },
     {
       "image": "/media/frozen-grasp.jpg",
@@ -127,77 +127,68 @@
       "zoom": 1.26
     },
     {
+      "image": "/media/autumn-rest.jpg",
+      "title": "Autumn Rest",
+      "client": "Arcaniste",
+      "visible": false
+    },
+    {
       "image": "/media/jak-and-daxter-zine.jpg",
       "title": "Jak and Daxter Zine",
       "client": "15th anniversary zine cover",
-      "visible": true,
-      "col": 1,
+      "visible": false,
       "focus": "94.8% 64.4%",
       "zoom": 1.73,
       "shape": 1.079
     },
     {
+      "image": "/media/divine-dreamer.jpg",
+      "title": "Divine Dreamer",
+      "client": "Eidorian World Building",
+      "visible": false
+    },
+    {
       "image": "/media/apothecary.jpg",
       "title": "Apothecary",
       "client": "Arcaniste",
-      "visible": true,
-      "col": 2,
+      "visible": false,
       "focus": "78.4% 0%",
       "zoom": 1.08,
       "shape": 1.611
     },
     {
-      "image": "/media/dave.jpg",
-      "title": "Dave",
-      "client": "Just Survive",
-      "visible": true,
-      "col": 1
-    },
-    {
       "image": "/media/crimson-dwarf.jpg",
       "title": "The Crimson Dwarf",
       "client": "Personal work",
-      "visible": true,
-      "col": 2,
+      "visible": false,
       "focus": "50.9% 14.5%",
       "zoom": 1.37
-    },
-    {
-      "image": "/media/lazav.jpg",
-      "title": "Lazav, Father of Jackals",
-      "client": "Magic: The Gathering fan art",
-      "visible": true,
-      "col": 2,
-      "focus": "50% 50%",
-      "shape": 0.866
-    },
-    {
-      "image": "/media/divine-dreamer.jpg",
-      "title": "Divine Dreamer",
-      "client": "Eidorian World Building",
-      "visible": true,
-      "col": 1
-    },
-    {
-      "image": "/media/nyxurion-army.jpg",
-      "title": "Nyxurion Army",
-      "client": "Chronicles of Arcane TCG",
-      "visible": true,
-      "col": 1
     },
     {
       "image": "/media/mouse-and-amber.jpg",
       "title": "The Mouse and the Amber",
       "client": "Arcaniste",
-      "visible": true,
-      "col": 2
+      "visible": false
+    },
+    {
+      "image": "/media/lazav.jpg",
+      "title": "Lazav, Father of Jackals",
+      "client": "Magic: The Gathering fan art",
+      "visible": false,
+      "focus": "50% 50%",
+      "shape": 0.866
+    },
+    {
+      "image": "/media/christmas-dinner.jpg",
+      "title": "Christmas Dinner",
+      "client": "",
+      "visible": false
     },
     {
       "image": "/media/agujero-negro-mxioi5q80.jpg",
       "title": "Reset",
       "client": "",
-      "visible": true,
-      "col": 2
+      "visible": false
     },
     {
       "image": "/media/eternity-awaits.jpg",
