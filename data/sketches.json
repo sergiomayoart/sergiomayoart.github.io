@@ -1,13 +1,13 @@
 {
   "items": [
     {
-      "image": "/media/polifemo-mxjg0koy0.jpg",
+      "image": "/media/polifemo-mxjg0koy0.webp",
       "title": "POLIFEMO",
       "visible": true,
       "col": 1
     },
     {
-      "image": "/media/ow-soldier.jpg",
+      "image": "/media/ow-soldier.webp",
       "title": "Soldier",
       "visible": true,
       "focus": "70.8% 28.6%",
@@ -15,7 +15,7 @@
       "col": 2
     },
     {
-      "image": "/media/sk-oni-1.jpg",
+      "image": "/media/sk-oni-1.webp",
       "title": "Oni Mask - Design Sketches",
       "focus": "50% 30%",
       "visible": false,
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "image": "/media/oni-mask.jpg",
+      "image": "/media/oni-mask.webp",
       "title": "Oni Mask",
       "focus": "50% 45%",
       "visible": false,
@@ -33,82 +33,82 @@
       ]
     },
     {
-      "image": "/media/sk-dreamer.jpg",
+      "image": "/media/sk-dreamer.webp",
       "title": "Divine Dreamer",
       "visible": false
     },
     {
-      "image": "/media/sk-autumn.jpg",
+      "image": "/media/sk-autumn.webp",
       "title": "Autumn Rest",
       "visible": false
     },
     {
-      "image": "/media/sk-gorlok.jpg",
+      "image": "/media/sk-gorlok.webp",
       "title": "Gorlok",
       "visible": false
     },
     {
-      "image": "/media/sk-enrage.jpg",
+      "image": "/media/sk-enrage.webp",
       "title": "Enrage",
       "visible": false
     },
     {
-      "image": "/media/sk-mimic.jpg",
+      "image": "/media/sk-mimic.webp",
       "title": "The Mimic Rodeo",
       "visible": false
     },
     {
-      "image": "/media/sk-argos.jpg",
+      "image": "/media/sk-argos.webp",
       "title": "Argos",
       "visible": false
     },
     {
-      "image": "/media/sk-vulture.jpg",
+      "image": "/media/sk-vulture.webp",
       "title": "Vulture",
       "visible": false
     },
     {
-      "image": "/media/sk-nyxurion.jpg",
+      "image": "/media/sk-nyxurion.webp",
       "title": "Nyxurion Army",
       "visible": false
     },
     {
-      "image": "/media/sk-beholder.jpg",
+      "image": "/media/sk-beholder.webp",
       "title": "Beholder",
       "visible": false
     },
     {
-      "image": "/media/sk-jak.jpg",
+      "image": "/media/sk-jak.webp",
       "title": "Jak and Daxter Zine",
       "visible": false
     },
     {
-      "image": "/media/sk-arlax.jpg",
+      "image": "/media/sk-arlax.webp",
       "title": "Arlax vs Kelsergoth",
       "visible": false
     },
     {
-      "image": "/media/sk-discord.jpg",
+      "image": "/media/sk-discord.webp",
       "title": "Sow Discord",
       "visible": false
     },
     {
-      "image": "/media/sk-eternity.jpg",
+      "image": "/media/sk-eternity.webp",
       "title": "Eternity Awaits",
       "visible": false
     },
     {
-      "image": "/media/sk-snowfight.jpg",
+      "image": "/media/sk-snowfight.webp",
       "title": "Snowfight",
       "visible": false
     },
     {
-      "image": "/media/sk-frozen.jpg",
+      "image": "/media/sk-frozen.webp",
       "title": "Frozen Grasp",
       "visible": false
     },
     {
-      "image": "/media/sk-red-moon.jpg",
+      "image": "/media/sk-red-moon.webp",
       "title": "Red Moon",
       "visible": false
     }

@@ -3,7 +3,7 @@
   "items": [
     {
       "title": "15 Brush Pack",
-      "image": "/media/brush-pack.jpg",
+      "image": "/media/brush-pack.webp",
       "text": "A pack of 15 digital painting brushes.",
       "info": "",
       "button": "Ask about it",
@@ -12,7 +12,7 @@
     },
     {
       "title": "1-on-1 Mentorship",
-      "image": "/media/reorx.jpg",
+      "image": "/media/reorx.webp",
       "text": "Describe here what your mentorship includes.",
       "info": "Duration: to be decided",
       "button": "Write to me",

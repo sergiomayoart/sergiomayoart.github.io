@@ -6,46 +6,46 @@
       "visible": true,
       "images": [
         {
-          "image": "/media/ow-third-lord.jpg",
+          "image": "/media/ow-third-lord.webp",
           "title": "The Third Lord",
           "visible": true,
           "focus": "92% 44.6%",
           "zoom": 1.89
         },
         {
-          "image": "/media/ow-void-merchant.jpg",
+          "image": "/media/ow-void-merchant.webp",
           "title": "Void Merchant",
           "visible": true,
           "focus": "57.1% 20.3%",
           "zoom": 1.52
         },
         {
-          "image": "/media/ow-talen-staff.jpg",
+          "image": "/media/ow-talen-staff.webp",
           "title": "Talen, second pose",
           "visible": true,
           "focus": "51.5% 9.6%",
           "zoom": 1.65
         },
         {
-          "image": "/media/ow-desnarigado-full.jpg",
+          "image": "/media/ow-desnarigado-full.webp",
           "title": "Desnarigado",
           "visible": true,
           "focus": "92% 50%"
         },
         {
-          "image": "/media/dp-villain.jpg",
+          "image": "/media/dp-villain.webp",
           "title": "Villain",
           "visible": true,
           "focus": "60.7% 5.5%",
           "zoom": 2.2
         },
         {
-          "image": "/media/dp-villain-portrait.jpg",
+          "image": "/media/dp-villain-portrait.webp",
           "title": "Owl 2",
           "visible": true
         },
         {
-          "image": "/media/ow-env-5.jpg",
+          "image": "/media/ow-env-5.webp",
           "title": "Ruins, Exterior",
           "focus": "82% 50%",
           "visible": true,
@@ -54,7 +54,7 @@
           ]
         },
         {
-          "image": "/media/ow-env-3.jpg",
+          "image": "/media/ow-env-3.webp",
           "title": "El Dorado",
           "focus": "35% 50%",
           "visible": true,
@@ -63,7 +63,7 @@
           ]
         },
         {
-          "image": "/media/ow-env-4.jpg",
+          "image": "/media/ow-env-4.webp",
           "title": "Heartbeat",
           "focus": "50% 50%",
           "visible": true,
@@ -72,21 +72,21 @@
           ]
         },
         {
-          "image": "/media/lf2-desdemona.jpg",
+          "image": "/media/lf2-desdemona.webp",
           "title": "Desdemona",
           "visible": true,
           "focus": "91.2% 44.1%",
           "zoom": 1.36
         },
         {
-          "image": "/media/lf2-sariel.jpg",
+          "image": "/media/lf2-sariel.webp",
           "title": "Sariel",
           "visible": true,
           "focus": "52.4% 15.9%",
           "zoom": 1.43
         },
         {
-          "image": "/media/lf2-ranger.jpg",
+          "image": "/media/lf2-ranger.webp",
           "title": "Ranger",
           "visible": true,
           "focus": "50% 50%",
@@ -96,7 +96,7 @@
           ]
         },
         {
-          "image": "/media/lf2-sea-elf.jpg",
+          "image": "/media/lf2-sea-elf.webp",
           "title": "Sea Elf",
           "visible": true,
           "focus": "48.7% 0%",
@@ -106,7 +106,7 @@
           ]
         },
         {
-          "image": "/media/lf2-dark-elf.jpg",
+          "image": "/media/lf2-dark-elf.webp",
           "title": "Dark Elf",
           "visible": true,
           "focus": "64.9% 13.4%",
@@ -116,7 +116,7 @@
           ]
         },
         {
-          "image": "/media/lf2-rogue.jpg",
+          "image": "/media/lf2-rogue.webp",
           "title": "Rogue",
           "visible": true,
           "focus": "50% 50%",
@@ -126,37 +126,37 @@
           ]
         },
         {
-          "image": "/media/ow-human.jpg",
+          "image": "/media/ow-human.webp",
           "title": "Human",
           "visible": false,
           "focus": "84.6% 0%"
         },
         {
-          "image": "/media/ow-tolei.jpg",
+          "image": "/media/ow-tolei.webp",
           "title": "Tolei",
           "visible": false,
           "focus": "99% 53.3%",
           "zoom": 1.18
         },
         {
-          "image": "/media/chicomuerte-mxion41f4.jpg",
+          "image": "/media/chicomuerte-mxion41f4.webp",
           "title": "CHICOMUERTE",
           "visible": false,
           "focus": "69% 25%"
         },
         {
-          "image": "/media/ow-env-8.jpg",
+          "image": "/media/ow-env-8.webp",
           "title": "Bell Knight",
           "focus": "33% 50%",
           "visible": false
         },
         {
-          "image": "/media/chicomuerte-mxionh7h5.jpg",
+          "image": "/media/chicomuerte-mxionh7h5.webp",
           "title": "CHICOMUERTE",
           "visible": false
         },
         {
-          "image": "/media/ow-env-7.jpg",
+          "image": "/media/ow-env-7.webp",
           "title": "Ruins, the Monster",
           "focus": "47% 50%",
           "visible": false,
@@ -165,7 +165,7 @@
           ]
         },
         {
-          "image": "/media/ow-env-1.jpg",
+          "image": "/media/ow-env-1.webp",
           "title": "Forest",
           "focus": "50% 50%",
           "visible": false,
@@ -174,13 +174,13 @@
           ]
         },
         {
-          "image": "/media/ow-env-2.jpg",
+          "image": "/media/ow-env-2.webp",
           "title": "Sap Fields",
           "focus": "55% 50%",
           "visible": false
         },
         {
-          "image": "/media/ow-env-6.jpg",
+          "image": "/media/ow-env-6.webp",
           "title": "Ruins, Interior",
           "focus": "45% 50%",
           "visible": false,
@@ -189,25 +189,25 @@
           ]
         },
         {
-          "image": "/media/ow-env-9.jpg",
+          "image": "/media/ow-env-9.webp",
           "title": "Cover Art",
           "focus": "93% 50%",
           "visible": false
         },
         {
-          "image": "/media/ow-wooden-sword.jpg",
+          "image": "/media/ow-wooden-sword.webp",
           "title": "Wooden Sword",
           "visible": false
         },
         {
-          "image": "/media/ow-cultist.jpg",
+          "image": "/media/ow-cultist.webp",
           "title": "Cultist",
           "visible": false,
           "focus": "52% 0%",
           "zoom": 2.2
         },
         {
-          "image": "/media/ow-giant.jpg",
+          "image": "/media/ow-giant.webp",
           "title": "Giant",
           "visible": false,
           "focus": "62% 2%",
@@ -221,140 +221,140 @@
       "visible": true,
       "images": [
         {
-          "image": "/media/dios-agua-copia-mxiot9zg7.jpg",
+          "image": "/media/dios-agua-copia-mxiot9zg7.webp",
           "title": "Dios agua copia",
           "visible": true,
           "focus": "5.4% 0%",
           "zoom": 1.05
         },
         {
-          "image": "/media/dios-bosque-mxiota2o8.jpg",
+          "image": "/media/dios-bosque-mxiota2o8.webp",
           "title": "Dios BOSQUE",
           "visible": true,
           "focus": "88.3% 0%",
           "zoom": 1.11
         },
         {
-          "image": "/media/diosa-damey-mxiota5e9.jpg",
+          "image": "/media/diosa-damey-mxiota5e9.webp",
           "title": "DIOSA DAMEY",
           "visible": true,
           "focus": "85.4% 39.3%",
           "zoom": 1.26
         },
         {
-          "image": "/media/diosa-fuego-mxiota87a.jpg",
+          "image": "/media/diosa-fuego-mxiota87a.webp",
           "title": "Diosa fuego",
           "visible": true,
           "focus": "12.7% 0%",
           "zoom": 1.03
         },
         {
-          "image": "/media/diosa-luz-mxiotaahb.jpg",
+          "image": "/media/diosa-luz-mxiotaahb.webp",
           "title": "DIOSA luz",
           "visible": true,
           "focus": "91.2% 0%",
           "zoom": 1.04
         },
         {
-          "image": "/media/diosa-viento-maquetado-mxiotah6c.jpg",
+          "image": "/media/diosa-viento-maquetado-mxiotah6c.webp",
           "title": "DIOSA VIENTO MAQUETADO",
           "visible": true,
           "focus": "84.6% 0%",
           "zoom": 1.05
         },
         {
-          "image": "/media/dioscaos-copia-mxiotawed.jpg",
+          "image": "/media/dioscaos-copia-mxiotawed.webp",
           "title": "DiosCAOS copia",
           "visible": true,
           "focus": "14.3% 0%",
           "zoom": 1.04
         },
         {
-          "image": "/media/gk-fire-turnaround.jpg",
+          "image": "/media/gk-fire-turnaround.webp",
           "title": "Fire God Turnaround",
           "focus": "31% 50%",
           "visible": false,
           "more": [
             {
-              "image": "/media/sk-armors.jpg",
+              "image": "/media/sk-armors.webp",
               "title": "Armour Sketches",
               "visible": true
             }
           ]
         },
         {
-          "image": "/media/gk-kelsergoth.jpg",
+          "image": "/media/gk-kelsergoth.webp",
           "title": "Kelsergoth Turnaround",
           "focus": "16% 50%",
           "visible": false
         },
         {
-          "image": "/media/gk-bard.jpg",
+          "image": "/media/gk-bard.webp",
           "title": "Bard Set",
           "focus": "65% 50%",
           "visible": false
         },
         {
-          "image": "/media/taberna-7-mxioszvy6.jpg",
+          "image": "/media/taberna-7-mxioszvy6.webp",
           "title": "taberna 7",
           "visible": false
         },
         {
-          "image": "/media/gkk-cover.jpg",
+          "image": "/media/gkk-cover.webp",
           "title": "Kickstarter Cover",
           "visible": false,
           "focus": "27% 50%"
         },
         {
-          "image": "/media/gk-arlax.jpg",
+          "image": "/media/gk-arlax.webp",
           "title": "Arlax",
           "visible": false,
           "more": [
             {
-              "image": "/media/gkk-arlax-turnaround.jpg",
+              "image": "/media/gkk-arlax-turnaround.webp",
               "title": "Arlax Turnaround",
               "visible": true
             }
           ]
         },
         {
-          "image": "/media/gk-tavern.jpg",
+          "image": "/media/gk-tavern.webp",
           "title": "Baran Village Tavern",
           "focus": "50% 50%",
           "visible": false,
           "more": [
             {
-              "image": "/media/gk-tavern-sketches.jpg",
+              "image": "/media/gk-tavern-sketches.webp",
               "title": "Tavern Sketches",
               "visible": true
             }
           ]
         },
         {
-          "image": "/media/gk-tavern-back.jpg",
+          "image": "/media/gk-tavern-back.webp",
           "title": "Tavern, back view",
           "focus": "50% 50%",
           "visible": false
         },
         {
-          "image": "/media/gk-tavern-light.jpg",
+          "image": "/media/gk-tavern-light.webp",
           "title": "Tavern Lighting",
           "focus": "50% 50%",
           "visible": false
         },
         {
-          "image": "/media/gk-tavern-interior.jpg",
+          "image": "/media/gk-tavern-interior.webp",
           "title": "Tavern Interior",
           "focus": "84% 50%",
           "visible": false,
           "more": [
             {
-              "image": "/media/sk-tavern-1.jpg",
+              "image": "/media/sk-tavern-1.webp",
               "title": "Interior Sketch",
               "visible": true
             },
             {
-              "image": "/media/sk-tavern-2.jpg",
+              "image": "/media/sk-tavern-2.webp",
               "title": "Interior, Line Art",
               "visible": true
             }
@@ -368,98 +368,98 @@
       "visible": true,
       "images": [
         {
-          "image": "/media/lbb-key.jpg",
+          "image": "/media/lbb-key.webp",
           "title": "Key Art",
           "visible": true,
           "focus": "46% 20%",
           "zoom": 1.12
         },
         {
-          "image": "/media/lbb-capsules.jpg",
+          "image": "/media/lbb-capsules.webp",
           "title": "Steam Capsules",
           "visible": true,
           "focus": "61.5% 70.9%",
           "zoom": 1.91
         },
         {
-          "image": "/media/lbb-icons.jpg",
+          "image": "/media/lbb-icons.webp",
           "title": "Icons",
           "visible": true,
           "focus": "3% 8%",
           "zoom": 1.6
         },
         {
-          "image": "/media/lbb-artbook.jpg",
+          "image": "/media/lbb-artbook.webp",
           "title": "Artbook Cover",
           "visible": true,
           "focus": "36.2% 50.0%"
         },
         {
-          "image": "/media/lbb-opening.jpg",
+          "image": "/media/lbb-opening.webp",
           "title": "Animatic Art",
           "visible": true,
           "focus": "50% 8%"
         },
         {
-          "image": "/media/lbb-storyboard.jpg",
+          "image": "/media/lbb-storyboard.webp",
           "title": "Animatic Sketch",
           "visible": true,
           "focus": "15.5% 50.0%"
         },
         {
-          "image": "/media/lbb-compositions.jpg",
+          "image": "/media/lbb-compositions.webp",
           "title": "Complex Composition 2.5D",
           "visible": true,
           "focus": "93.6% 39.6%",
           "zoom": 1.4
         },
         {
-          "image": "/media/lbb-stickers.jpg",
+          "image": "/media/lbb-stickers.webp",
           "title": "Stickers",
           "visible": true,
           "focus": "12.5% 15.5%",
           "zoom": 1.17
         },
         {
-          "image": "/media/lbb-camp.jpg",
+          "image": "/media/lbb-camp.webp",
           "title": "Lofi Illustration",
           "visible": true,
           "focus": "50.0% 100.0%",
           "zoom": 1.29
         },
         {
-          "image": "/media/lbb-characters.jpg",
+          "image": "/media/lbb-characters.webp",
           "title": "Characters",
           "visible": true,
           "focus": "89% 60%",
           "zoom": 2
         },
         {
-          "image": "/media/lbb-creatures.jpg",
+          "image": "/media/lbb-creatures.webp",
           "title": "Creatures and Wagon",
           "visible": true,
           "focus": "23% 88%",
           "zoom": 1.75
         },
         {
-          "image": "/media/lb2-characters.jpg",
+          "image": "/media/lb2-characters.webp",
           "title": "Villagers",
           "visible": false
         },
         {
-          "image": "/media/lb2-tree.jpg",
+          "image": "/media/lb2-tree.webp",
           "title": "Environment",
           "visible": false,
           "more": [
             {
-              "image": "/media/lb2-wagon.jpg",
+              "image": "/media/lb2-wagon.webp",
               "title": "Wagon",
               "visible": true
             }
           ]
         }
       ],
-      "cover": "/media/lbb-cover-square.jpg"
+      "cover": "/media/lbb-cover-square.webp"
     },
     {
       "title": "Mouse Haunt",
@@ -467,26 +467,26 @@
       "visible": true,
       "images": [
         {
-          "image": "/media/mhb-icons.jpg",
+          "image": "/media/mhb-icons.webp",
           "title": "In-Game Icons",
           "visible": true,
           "focus": "3% 12%",
           "zoom": 1.9
         },
         {
-          "image": "/media/mhb-props.jpg",
+          "image": "/media/mhb-props.webp",
           "title": "Props Design",
           "visible": true,
           "focus": "19% 86%",
           "zoom": 2.1
         },
         {
-          "image": "/media/mhb-select.jpg",
+          "image": "/media/mhb-select.webp",
           "title": "Level Selector",
           "visible": true,
           "more": [
             {
-              "image": "/media/mhb-levels.jpg",
+              "image": "/media/mhb-levels.webp",
               "title": "Level Selector Illustrations",
               "visible": true
             }
@@ -495,42 +495,42 @@
           "zoom": 1.12
         },
         {
-          "image": "/media/mhb-tutorial.jpg",
+          "image": "/media/mhb-tutorial.webp",
           "title": "Loading Screen Tutorial",
           "visible": true,
           "focus": "64.9% 100.0%",
           "zoom": 1.32
         },
         {
-          "image": "/media/mhb-environment.jpg",
+          "image": "/media/mhb-environment.webp",
           "title": "Environment and Weapons",
           "visible": true,
           "focus": "68% 12%",
           "zoom": 2.6
         },
         {
-          "image": "/media/mhb-cover.jpg",
+          "image": "/media/mhb-cover.webp",
           "title": "Steam Cover",
           "visible": true,
           "focus": "53% 80%",
           "zoom": 1.75
         },
         {
-          "image": "/media/mhb-halloween.jpg",
+          "image": "/media/mhb-halloween.webp",
           "title": "Halloween Media Asset",
           "visible": true,
           "focus": "42% 45%",
           "zoom": 1.2
         },
         {
-          "image": "/media/mhb-halloween-animated.jpg",
+          "image": "/media/mhb-halloween-animated.webp",
           "title": "Halloween Animation",
           "visible": true,
           "video": "/media/mhb-halloween-animated.mp4",
           "focus": "58.6% 50.0%"
         }
       ],
-      "cover": "/media/mhb-cover-square.jpg"
+      "cover": "/media/mhb-cover-square.webp"
     }
   ]
 }

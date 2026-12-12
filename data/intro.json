@@ -6,49 +6,49 @@
   "captions": true,
   "items": [
     {
-      "image": "/media/marca-del-este.jpg",
+      "image": "/media/marca-del-este.webp",
       "title": "La Marca del Este",
       "focus": "50% 45%",
       "visible": true,
       "col": 1
     },
     {
-      "image": "/media/cover-art-mxivob4y1.jpg",
+      "image": "/media/cover-art-mxivob4y1.webp",
       "title": "COVER ART",
       "visible": true,
       "col": 1,
       "focus": "94% 17%"
     },
     {
-      "image": "/media/dragon-and-tabaxi.jpg",
+      "image": "/media/dragon-and-tabaxi.webp",
       "title": "The Dragon and the Tabaxi",
       "focus": "50% 45%",
       "visible": true,
       "col": 1
     },
     {
-      "image": "/media/dragonlance-mxivojk83.jpg",
+      "image": "/media/dragonlance-mxivojk83.webp",
       "title": "DRAGONLANCE",
       "visible": true,
       "col": 1,
       "focus": "47% 62%"
     },
     {
-      "image": "/media/horse-rider-rgb-4k-mxivwvdw6.jpg",
+      "image": "/media/horse-rider-rgb-4k-mxivwvdw6.webp",
       "title": "Horse rider RGB 4K",
       "visible": true,
       "col": 1,
       "focus": "78% 53%"
     },
     {
-      "image": "/media/dungeon-scene-mxivog9b2.jpg",
+      "image": "/media/dungeon-scene-mxivog9b2.webp",
       "title": "DUNGEON SCENE",
       "visible": true,
       "col": 1,
       "focus": "34% 44%"
     },
     {
-      "image": "/media/red-moon.jpg",
+      "image": "/media/red-moon.webp",
       "title": "Red Moon",
       "focus": "50% 45%",
       "visible": true,

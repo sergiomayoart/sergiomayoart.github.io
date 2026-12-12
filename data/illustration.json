@@ -1,7 +1,7 @@
 {
   "items": [
     {
-      "image": "/media/cover-art-mxhy5xcy1.jpg",
+      "image": "/media/cover-art-mxhy5xcy1.webp",
       "title": "COVER ART",
       "client": "",
       "visible": true,
@@ -11,14 +11,14 @@
       "shape": 0.722
     },
     {
-      "image": "/media/marca-del-este.jpg",
+      "image": "/media/marca-del-este.webp",
       "title": "La Marca del Este",
       "client": "Cover art",
       "visible": true,
       "col": 2
     },
     {
-      "image": "/media/dragonlance-mxhy21450.jpg",
+      "image": "/media/dragonlance-mxhy21450.webp",
       "title": "DRAGONLANCE",
       "client": "",
       "visible": true,
@@ -27,14 +27,14 @@
       "shape": 1.003
     },
     {
-      "image": "/media/slime-dungeon.jpg",
+      "image": "/media/slime-dungeon.webp",
       "title": "The Slime Dungeon",
       "client": "Arcaniste",
       "visible": true,
       "col": 1
     },
     {
-      "image": "/media/dragon-and-tabaxi.jpg",
+      "image": "/media/dragon-and-tabaxi.webp",
       "title": "The Dragon and the Tabaxi",
       "client": "D&D commission",
       "visible": true,
@@ -43,35 +43,35 @@
       "zoom": 1.04
     },
     {
-      "image": "/media/red-moon.jpg",
+      "image": "/media/red-moon.webp",
       "title": "Red Moon",
       "client": "Bloomburrow fan art",
       "visible": true,
       "col": 1
     },
     {
-      "image": "/media/cover-kick-gok-mxioiuga1.jpg",
+      "image": "/media/cover-kick-gok-mxioiuga1.webp",
       "title": "COVER KICK GOK",
       "client": "",
       "visible": true,
       "col": 2
     },
     {
-      "image": "/media/sow-discord.jpg",
+      "image": "/media/sow-discord.webp",
       "title": "Sow Discord",
       "client": "Chronicles of Arcane TCG",
       "visible": true,
       "col": 1
     },
     {
-      "image": "/media/mimic-rodeo.jpg",
+      "image": "/media/mimic-rodeo.webp",
       "title": "The Mimic Rodeo",
       "client": "Arcaniste",
       "visible": true,
       "col": 2
     },
     {
-      "image": "/media/watch-out-for-skiing.jpg",
+      "image": "/media/watch-out-for-skiing.webp",
       "title": "Watch Out for Skiing!",
       "client": "Arcaniste",
       "visible": true,
@@ -80,14 +80,14 @@
       "zoom": 1.13
     },
     {
-      "image": "/media/bookwyrm.jpg",
+      "image": "/media/bookwyrm.webp",
       "title": "Bookwyrm",
       "client": "Arcaniste",
       "visible": true,
       "col": 2
     },
     {
-      "image": "/media/coral-golem.jpg",
+      "image": "/media/coral-golem.webp",
       "title": "Coral Golem",
       "client": "Arcaniste",
       "visible": true,
@@ -97,28 +97,28 @@
       "shape": 1.213
     },
     {
-      "image": "/media/last-keepers-chamber.jpg",
+      "image": "/media/last-keepers-chamber.webp",
       "title": "The Last Keeper's Chamber",
       "client": "Arcaniste",
       "visible": true,
       "col": 2
     },
     {
-      "image": "/media/nyxurion-army.jpg",
+      "image": "/media/nyxurion-army.webp",
       "title": "Nyxurion Army",
       "client": "Chronicles of Arcane TCG",
       "visible": true,
       "col": 2
     },
     {
-      "image": "/media/dave.jpg",
+      "image": "/media/dave.webp",
       "title": "Dave",
       "client": "Just Survive",
       "visible": true,
       "col": 1
     },
     {
-      "image": "/media/frozen-grasp.jpg",
+      "image": "/media/frozen-grasp.webp",
       "title": "Frozen Grasp",
       "client": "Seekers: Shards of Imriel TCG",
       "visible": true,
@@ -127,13 +127,13 @@
       "zoom": 1.26
     },
     {
-      "image": "/media/autumn-rest.jpg",
+      "image": "/media/autumn-rest.webp",
       "title": "Autumn Rest",
       "client": "Arcaniste",
       "visible": false
     },
     {
-      "image": "/media/jak-and-daxter-zine.jpg",
+      "image": "/media/jak-and-daxter-zine.webp",
       "title": "Jak and Daxter Zine",
       "client": "15th anniversary zine cover",
       "visible": false,
@@ -142,13 +142,13 @@
       "shape": 1.079
     },
     {
-      "image": "/media/divine-dreamer.jpg",
+      "image": "/media/divine-dreamer.webp",
       "title": "Divine Dreamer",
       "client": "Eidorian World Building",
       "visible": false
     },
     {
-      "image": "/media/apothecary.jpg",
+      "image": "/media/apothecary.webp",
       "title": "Apothecary",
       "client": "Arcaniste",
       "visible": false,
@@ -157,7 +157,7 @@
       "shape": 1.611
     },
     {
-      "image": "/media/crimson-dwarf.jpg",
+      "image": "/media/crimson-dwarf.webp",
       "title": "The Crimson Dwarf",
       "client": "Personal work",
       "visible": false,
@@ -165,13 +165,13 @@
       "zoom": 1.37
     },
     {
-      "image": "/media/mouse-and-amber.jpg",
+      "image": "/media/mouse-and-amber.webp",
       "title": "The Mouse and the Amber",
       "client": "Arcaniste",
       "visible": false
     },
     {
-      "image": "/media/lazav.jpg",
+      "image": "/media/lazav.webp",
       "title": "Lazav, Father of Jackals",
       "client": "Magic: The Gathering fan art",
       "visible": false,
@@ -179,19 +179,19 @@
       "shape": 0.866
     },
     {
-      "image": "/media/christmas-dinner.jpg",
+      "image": "/media/christmas-dinner.webp",
       "title": "Christmas Dinner",
       "client": "",
       "visible": false
     },
     {
-      "image": "/media/agujero-negro-mxioi5q80.jpg",
+      "image": "/media/agujero-negro-mxioi5q80.webp",
       "title": "Reset",
       "client": "",
       "visible": false
     },
     {
-      "image": "/media/eternity-awaits.jpg",
+      "image": "/media/eternity-awaits.webp",
       "title": "Eternity Awaits",
       "client": "Storylace",
       "visible": false,
@@ -199,253 +199,253 @@
       "zoom": 1.24
     },
     {
-      "image": "/media/jessica.jpg",
+      "image": "/media/jessica.webp",
       "title": "Jessica",
       "client": "Just Survive",
       "visible": false
     },
     {
-      "image": "/media/ignatius.jpg",
+      "image": "/media/ignatius.webp",
       "title": "Ignatius Flamestrider",
       "client": "Chronicles of Arcane TCG",
       "visible": false
     },
     {
-      "image": "/media/vanilla-vine.jpg",
+      "image": "/media/vanilla-vine.webp",
       "title": "Vanilla Vine",
       "client": "Arcaniste",
       "visible": false
     },
     {
-      "image": "/media/knight-and-fire-friend.jpg",
+      "image": "/media/knight-and-fire-friend.webp",
       "title": "Knight and Fire Friend",
       "client": "Arcaniste",
       "visible": false
     },
     {
-      "image": "/media/black-fish.jpg",
+      "image": "/media/black-fish.webp",
       "title": "Black Fish",
       "client": "",
       "visible": false
     },
     {
-      "image": "/media/flame-cloak-vagrant.jpg",
+      "image": "/media/flame-cloak-vagrant.webp",
       "title": "Flame-Cloak Vagrant",
       "client": "",
       "visible": false
     },
     {
-      "image": "/media/its-a-new-day.jpg",
+      "image": "/media/its-a-new-day.webp",
       "title": "It's a New Day",
       "client": "Storylace",
       "visible": false
     },
     {
-      "image": "/media/arlax-vs-kelsergoth.jpg",
+      "image": "/media/arlax-vs-kelsergoth.webp",
       "title": "Arlax vs Kelsergoth",
       "client": "White Dragon Studio",
       "visible": false
     },
     {
-      "image": "/media/inn-of-the-dead.jpg",
+      "image": "/media/inn-of-the-dead.webp",
       "title": "Inn of the Dead",
       "client": "",
       "visible": false
     },
     {
-      "image": "/media/barovia.jpg",
+      "image": "/media/barovia.webp",
       "title": "Barovia",
       "client": "",
       "visible": false
     },
     {
-      "image": "/media/iridescent-sword.jpg",
+      "image": "/media/iridescent-sword.webp",
       "title": "The Iridescent Sword",
       "client": "Eidorian World Building",
       "visible": false
     },
     {
-      "image": "/media/halloween-2025.jpg",
+      "image": "/media/halloween-2025.webp",
       "title": "Halloween 2025",
       "client": "Personal work",
       "visible": false
     },
     {
-      "image": "/media/submerged.jpg",
+      "image": "/media/submerged.webp",
       "title": "Submerged",
       "client": "",
       "visible": false
     },
     {
-      "image": "/media/snowfight.jpg",
+      "image": "/media/snowfight.webp",
       "title": "Snowfight",
       "client": "Storylace",
       "visible": false
     },
     {
-      "image": "/media/relic.jpg",
+      "image": "/media/relic.webp",
       "title": "Relic",
       "client": "Personal work",
       "visible": false
     },
     {
-      "image": "/media/el-apogeo-del-mal.jpg",
+      "image": "/media/el-apogeo-del-mal.webp",
       "title": "El Apogeo del Mal",
       "client": "Loot & Fire",
       "visible": false
     },
     {
-      "image": "/media/lo-and-behold.jpg",
+      "image": "/media/lo-and-behold.webp",
       "title": "Lo and Behold",
       "client": "Soulcraft Games",
       "visible": false
     },
     {
-      "image": "/media/blasphemous-rex.jpg",
+      "image": "/media/blasphemous-rex.webp",
       "title": "Blasphemous Rex",
       "client": "Chronicles of Arcane TCG",
       "visible": false
     },
     {
-      "image": "/media/dragoncillos-cover.jpg",
+      "image": "/media/dragoncillos-cover.webp",
       "title": "Dragoncillos de Polvo",
       "client": "Dragoncillos de Polvo",
       "visible": false
     },
     {
-      "image": "/media/arcane-dragon.jpg",
+      "image": "/media/arcane-dragon.webp",
       "title": "Arcane Dragon",
       "client": "Arcaniste",
       "visible": false
     },
     {
-      "image": "/media/reorx.jpg",
+      "image": "/media/reorx.webp",
       "title": "Reorx, the Tavern Warrior",
       "client": "D&D commission",
       "visible": false
     },
     {
-      "image": "/media/space-marine-vs-alien.jpg",
+      "image": "/media/space-marine-vs-alien.webp",
       "title": "Space Marine vs Alien",
       "client": "Warhammer 40,000 fan art",
       "visible": false
     },
     {
-      "image": "/media/white-cloak.jpg",
+      "image": "/media/white-cloak.webp",
       "title": "Cover Art",
       "client": "",
       "visible": false
     },
     {
-      "image": "/media/scythe.jpg",
+      "image": "/media/scythe.webp",
       "title": "Scythe",
       "client": "",
       "visible": false
     },
     {
-      "image": "/media/vampire-bats.jpg",
+      "image": "/media/vampire-bats.webp",
       "title": "Vampire Bats",
       "client": "Chronicles of Arcane TCG",
       "visible": false
     },
     {
-      "image": "/media/inferno.jpg",
+      "image": "/media/inferno.webp",
       "title": "Inferno",
       "client": "",
       "visible": false
     },
     {
-      "image": "/media/black-hole.jpg",
+      "image": "/media/black-hole.webp",
       "title": "Black Hole",
       "client": "",
       "visible": false
     },
     {
-      "image": "/media/black-hole-2.jpg",
+      "image": "/media/black-hole-2.webp",
       "title": "Black Hole II",
       "client": "",
       "visible": false
     },
     {
-      "image": "/media/avenging-golem.jpg",
+      "image": "/media/avenging-golem.webp",
       "title": "Avenging Golem",
       "client": "Chronicles of Arcane TCG",
       "visible": false
     },
     {
-      "image": "/media/argos.jpg",
+      "image": "/media/argos.webp",
       "title": "Argos, Arcane Seeker",
       "client": "Chronicles of Arcane TCG",
       "visible": false
     },
     {
-      "image": "/media/ashfyrion-statue.jpg",
+      "image": "/media/ashfyrion-statue.webp",
       "title": "Ashfyrion Statue",
       "client": "Chronicles of Arcane TCG",
       "visible": false
     },
     {
-      "image": "/media/turbid-sea-stone.jpg",
+      "image": "/media/turbid-sea-stone.webp",
       "title": "Turbid Sea Stone",
       "client": "Chronicles of Arcane TCG",
       "visible": false
     },
     {
-      "image": "/media/duel-for-justice.jpg",
+      "image": "/media/duel-for-justice.webp",
       "title": "Duel for Justice",
       "client": "Storylace",
       "visible": false
     },
     {
-      "image": "/media/glorious-death.jpg",
+      "image": "/media/glorious-death.webp",
       "title": "Glorious Death",
       "client": "",
       "visible": false
     },
     {
-      "image": "/media/gods-of-khorya-cover.jpg",
+      "image": "/media/gods-of-khorya-cover.webp",
       "title": "Gods of Khorya",
       "client": "White Dragon Studio",
       "visible": false
     },
     {
-      "image": "/media/harker.jpg",
+      "image": "/media/harker.webp",
       "title": "Harker, the New Blood Master",
       "client": "Personal work",
       "visible": false
     },
     {
-      "image": "/media/rightful-king.jpg",
+      "image": "/media/rightful-king.webp",
       "title": "The Rightful King",
       "client": "Zelda fan art",
       "visible": false
     },
     {
-      "image": "/media/fierani-explorer.jpg",
+      "image": "/media/fierani-explorer.webp",
       "title": "Explorer of the Fierani Ruins",
       "client": "",
       "visible": false
     },
     {
-      "image": "/media/squishy-michi.jpg",
+      "image": "/media/squishy-michi.webp",
       "title": "Squishy Michi",
       "client": "",
       "visible": false
     },
     {
-      "image": "/media/ponderosa-1.jpg",
+      "image": "/media/ponderosa-1.webp",
       "title": "Ponderosa Pistons",
       "client": "Book series promo",
       "visible": false
     },
     {
-      "image": "/media/ponderosa-2.jpg",
+      "image": "/media/ponderosa-2.webp",
       "title": "Ponderosa Pistons II",
       "client": "Book series promo",
       "visible": false
     },
     {
-      "image": "/media/jak-cover-vertical.jpg",
+      "image": "/media/jak-cover-vertical.webp",
       "title": "Jak and Daxter Zine (cover)",
       "client": "15th anniversary zine cover",
       "visible": false
