@@ -19,17 +19,21 @@
           ]
         },
         {
-          "image": "/media/third-lord-2jpg-mxn5nsjdi.webp",
+          "image": "/media/third-lord-2jpg-mxnajqsa2.webp",
           "title": "THIRD LORD 2jpg",
           "visible": true,
-          "focus": "100% 25%",
           "more": [
             {
-              "image": "/media/third-lord-1-mxn6g9hd1.webp",
+              "image": "/media/third-lord-1-mxnak6wu3.webp",
               "title": "THIRD LORD 1",
               "visible": true
             }
           ]
+        },
+        {
+          "image": "/media/third-lord-1-mxn6g9hd1.webp",
+          "title": "THIRD LORD 1",
+          "visible": true
         },
         {
           "image": "/media/korvo-mxn5nrlwe.webp",
