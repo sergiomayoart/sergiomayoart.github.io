@@ -12,11 +12,10 @@
           "focus": "49.1% 25%"
         },
         {
-          "image": "/media/explorer-mxn5nr2fc.webp",
-          "title": "Explorer",
+          "image": "/media/third-lord-2jpg-mxn5nsjdi.webp",
+          "title": "THIRD LORD 2jpg",
           "visible": true,
-          "focus": "47.6% 12.9%",
-          "zoom": 1.19
+          "focus": "100% 25%"
         },
         {
           "image": "/media/korvo-mxn5nrlwe.webp",
@@ -45,16 +44,17 @@
           "zoom": 1.21
         },
         {
-          "image": "/media/third-lord-2jpg-mxn5nsjdi.webp",
-          "title": "THIRD LORD 2jpg",
-          "visible": true,
-          "focus": "100% 25%"
-        },
-        {
           "image": "/media/tolei-1-mxn5nsqej.webp",
           "title": "TOLEI 1",
           "visible": true,
           "focus": "43.4% 9.4%",
+          "zoom": 1.19
+        },
+        {
+          "image": "/media/explorer-mxn5nr2fc.webp",
+          "title": "Explorer",
+          "visible": true,
+          "focus": "47.6% 12.9%",
           "zoom": 1.19
         },
         {
@@ -112,18 +112,18 @@
           ]
         },
         {
-          "image": "/media/ow-env-4.webp",
-          "title": "Heartbeat",
-          "focus": "50% 50%",
+          "image": "/media/ow-env-3.webp",
+          "title": "El Dorado",
+          "focus": "35% 50%",
           "visible": true,
           "tags": [
             "ORDENWEN KEYART"
           ]
         },
         {
-          "image": "/media/ow-env-3.webp",
-          "title": "El Dorado",
-          "focus": "35% 50%",
+          "image": "/media/ow-env-4.webp",
+          "title": "Heartbeat",
+          "focus": "50% 50%",
           "visible": true,
           "tags": [
             "ORDENWEN KEYART"
