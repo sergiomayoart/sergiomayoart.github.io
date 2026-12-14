@@ -9,13 +9,27 @@
           "image": "/media/desanrigado-2-mxn5nqnma.webp",
           "title": "DESANRIGADO 2",
           "visible": true,
-          "focus": "49.1% 25%"
+          "focus": "49.1% 25%",
+          "more": [
+            {
+              "image": "/media/desanrigado-mxn6fzhy0.webp",
+              "title": "DESANRIGADO",
+              "visible": true
+            }
+          ]
         },
         {
           "image": "/media/third-lord-2jpg-mxn5nsjdi.webp",
           "title": "THIRD LORD 2jpg",
           "visible": true,
-          "focus": "100% 25%"
+          "focus": "100% 25%",
+          "more": [
+            {
+              "image": "/media/third-lord-1-mxn6g9hd1.webp",
+              "title": "THIRD LORD 1",
+              "visible": true
+            }
+          ]
         },
         {
           "image": "/media/korvo-mxn5nrlwe.webp",
