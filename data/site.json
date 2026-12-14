@@ -15,12 +15,12 @@
       "label": "Design",
       "visible": true
     },
-    "blog": {
-      "label": "Blog",
-      "visible": true
-    },
     "sketches": {
       "label": "Sketches",
+      "visible": true
+    },
+    "blog": {
+      "label": "Blog",
       "visible": true
     },
     "about": {
