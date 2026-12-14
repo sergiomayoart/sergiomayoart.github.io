@@ -27,11 +27,11 @@
       "col": 1
     },
     {
-      "image": "/media/dragonlance-mxivojk83.webp",
+      "image": "/media/dragonlance-mxn0uybl8.webp",
       "title": "DRAGONLANCE",
       "visible": true,
       "col": 1,
-      "focus": "47% 62%"
+      "focus": "66% 38%"
     },
     {
       "image": "/media/horse-rider-rgb-4k-mxivwvdw6.webp",
@@ -48,11 +48,11 @@
       "focus": "34% 44%"
     },
     {
-      "image": "/media/red-moon.webp",
+      "image": "/media/mouse-bloomburrow-firmado-mxn0vfta9.webp",
       "title": "Red Moon",
-      "focus": "50% 45%",
       "visible": true,
-      "col": 1
+      "col": 1,
+      "focus": "51% 41%"
     }
   ]
 }

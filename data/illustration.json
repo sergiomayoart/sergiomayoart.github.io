@@ -1,8 +1,22 @@
 {
   "items": [
     {
+      "image": "/media/marca-del-este.webp",
+      "title": "La Marca del Este",
+      "client": "Cover art",
+      "visible": true,
+      "col": 1
+    },
+    {
+      "image": "/media/dragonlance-mxmz52mv3.webp",
+      "title": "DRAGONLANCE",
+      "client": "",
+      "visible": true,
+      "col": 2
+    },
+    {
       "image": "/media/cover-art-mxhy5xcy1.webp",
-      "title": "COVER ART",
+      "title": "Ordenwen - Armor",
       "client": "",
       "visible": true,
       "col": 1,
@@ -11,20 +25,11 @@
       "shape": 0.722
     },
     {
-      "image": "/media/marca-del-este.webp",
-      "title": "La Marca del Este",
-      "client": "Cover art",
-      "visible": true,
-      "col": 2
-    },
-    {
-      "image": "/media/dragonlance-mxhy21450.webp",
-      "title": "DRAGONLANCE",
+      "image": "/media/cena-de-navidad-a5-rgb-mxmxi17l0.webp",
+      "title": "OFF ROL - MERY CHRISMAS",
       "client": "",
       "visible": true,
-      "col": 2,
-      "focus": "50% 100%",
-      "shape": 1.003
+      "col": 2
     },
     {
       "image": "/media/slime-dungeon.webp",
@@ -43,14 +48,14 @@
       "zoom": 1.04
     },
     {
-      "image": "/media/red-moon.webp",
+      "image": "/media/mouse-bloomburrow-firmado-mxmxr3041.webp",
       "title": "Red Moon",
-      "client": "Bloomburrow fan art",
+      "client": "Arcaniste",
       "visible": true,
       "col": 1
     },
     {
-      "image": "/media/cover-kick-gok-mxioiuga1.webp",
+      "image": "/media/cover-kick-gok-mxn0gu5m6.webp",
       "title": "COVER KICK GOK",
       "client": "",
       "visible": true,
@@ -64,37 +69,11 @@
       "col": 1
     },
     {
-      "image": "/media/mimic-rodeo.webp",
-      "title": "The Mimic Rodeo",
-      "client": "Arcaniste",
-      "visible": true,
-      "col": 2
-    },
-    {
-      "image": "/media/watch-out-for-skiing.webp",
-      "title": "Watch Out for Skiing!",
-      "client": "Arcaniste",
-      "visible": true,
-      "col": 1,
-      "focus": "100% 19.4%",
-      "zoom": 1.13
-    },
-    {
-      "image": "/media/bookwyrm.webp",
+      "image": "/media/bookwyrm-mxn0u2r97.webp",
       "title": "Bookwyrm",
       "client": "Arcaniste",
       "visible": true,
       "col": 2
-    },
-    {
-      "image": "/media/coral-golem.webp",
-      "title": "Coral Golem",
-      "client": "Arcaniste",
-      "visible": true,
-      "col": 1,
-      "focus": "49.2% 20.3%",
-      "zoom": 1.15,
-      "shape": 1.213
     },
     {
       "image": "/media/last-keepers-chamber.webp",
@@ -111,20 +90,42 @@
       "col": 2
     },
     {
-      "image": "/media/dave.webp",
+      "image": "/media/dave-mxn0fs5i5.webp",
       "title": "Dave",
       "client": "Just Survive",
       "visible": true,
-      "col": 1
+      "col": 2
+    },
+    {
+      "image": "/media/coral-golem.webp",
+      "title": "Coral Golem",
+      "client": "Arcaniste",
+      "visible": false,
+      "focus": "49.2% 20.3%",
+      "zoom": 1.15,
+      "shape": 1.213
     },
     {
       "image": "/media/frozen-grasp.webp",
       "title": "Frozen Grasp",
       "client": "Seekers: Shards of Imriel TCG",
-      "visible": true,
-      "col": 2,
+      "visible": false,
       "focus": "60.1% 60.1%",
       "zoom": 1.26
+    },
+    {
+      "image": "/media/watch-out-for-skiing.webp",
+      "title": "Watch Out for Skiing!",
+      "client": "Arcaniste",
+      "visible": false,
+      "focus": "100% 19.4%",
+      "zoom": 1.13
+    },
+    {
+      "image": "/media/mimic-rodeo.webp",
+      "title": "The Mimic Rodeo",
+      "client": "Arcaniste",
+      "visible": false
     },
     {
       "image": "/media/autumn-rest.webp",
