@@ -467,7 +467,7 @@ function tile(it) {
   img.style.aspectRatio = PAGES[page].intro ? '16 / 9' : PAGES[page].cols ? `1 / ${tall(it)}` : '';
   const t = el('div', { className: `tile${it === sel ? ' sel' : ''}`, tabIndex: 0 }, img, el('div', { className: 'name' }, el('span', { textContent: it.title || 'Sin título' }), it.tags?.length ? el('small', { textContent: it.tags.join(', ') + (it.tagHidden ? ' (no sale con ellas)' : '') }) : null),
     it.more?.length || it.video ? el('div', { className: 'stack', textContent: [it.video && 'Vídeo', it.more?.length && `+${it.more.length}`].filter(Boolean).join(' ') }) : null,
-    el('div', { className: 'acts' }, act(PAGES[page].intro ? 'Punto de interés' : 'Editar miniatura', 'M5 1v10h10M1 5h10v10', () => { select(it); (PAGES[page].intro ? focusDialog : frameDialog)(it); }),
+    el('div', { className: 'acts' }, it.more?.length ? act(`Ver lo que hay dentro (${it.more.length})`, 'M5 1h10v10M1 5h10v10H1z', () => { select(it); insideDialog(it); }) : null, act(PAGES[page].intro ? 'Punto de interés' : 'Editar miniatura', 'M5 1v10h10M1 5h10v10', () => { select(it); (PAGES[page].intro ? focusDialog : frameDialog)(it); }),
       isHidden(it) ? act('Mostrar en la página', EYE, () => toggle(it)) : act('Ocultar en la página', EYE + 'M2 14 14 2', () => toggle(it)), act('Borrar', 'M2 4h12M6 4V2h4v2M4 4l1 10h6l1-10', () => remove(it))));
   if (it.shape && PAGES[page].projects) {
     t.style.setProperty('--r', it.shape);
@@ -610,6 +610,51 @@ function tagPanel(it) {
       return b;
     })), form, mine.length ? join : null);
 }
+// Visor de lo que hay dentro de una imagen: verlas grandes, ordenarlas arrastrando y sacarlas con la ×
+function insideDialog(it) {
+  const d = $('#dlg');
+  const home = () => (PAGES[page].projects ? docs[page].projects.find((q) => q.images.includes(it))?.images : docs[page].items);
+  const set = (next) => change(() => { if (next.length) it.more = next; else delete it.more; });
+  let from = -1;
+  const draw = () => {
+    const L = it.more || [];
+    const move = (i, to) => { if (to < 0 || to >= L.length || to === i) return; const n = [...L]; const [x] = n.splice(i, 1); n.splice(to, 0, x); set(n); draw(); };
+    const out = (x) => {
+      change(() => {
+        it.more = L.filter((y) => y !== x); if (!it.more.length) delete it.more;
+        const list = home(); if (list) list.splice(list.indexOf(it) + 1, 0, { ...x, visible: true });
+      });
+      toast(`«${x.title || 'Imagen'}» ya no está dentro: ahora va suelta, justo después.`, 'Deshacer', () => travel(undo, redo));
+      draw();
+    };
+    const cards = L.map((x, i) => {
+      const card = el('li', { className: 'in-card', draggable: true },
+        el('img', { src: src(x.image), alt: '', draggable: false }),
+        el('span', { className: 'in-num', textContent: i + 2 }),
+        el('button', { className: 'in-x', type: 'button', textContent: '×', title: 'Sacar de dentro: vuelve a la página, justo después de esta imagen', ariaLabel: `Sacar «${x.title || 'imagen'}» de dentro`, onclick: () => out(x) }),
+        el('input', { value: x.title || '', placeholder: 'Título', ariaLabel: `Título de la imagen ${i + 2}`, onchange: (e) => change(() => { x.title = e.target.value; }, true) }),
+        el('div', { className: 'in-move' },
+          Object.assign(btn('‹', () => move(i, i - 1)), { disabled: !i, title: 'Mover antes', ariaLabel: 'Mover antes' }),
+          Object.assign(btn('›', () => move(i, i + 1)), { disabled: i === L.length - 1, title: 'Mover después', ariaLabel: 'Mover después' })));
+      card.ondragstart = (e) => { from = i; card.classList.add('drag'); e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', String(i)); };
+      card.ondragend = () => { from = -1; card.classList.remove('drag'); };
+      card.ondragover = (e) => { if (from < 0) return; e.preventDefault(); card.classList.add('over'); };
+      card.ondragleave = () => card.classList.remove('over');
+      card.ondrop = (e) => { e.preventDefault(); card.classList.remove('over'); move(from, i); };
+      return card;
+    });
+    d.className = 'inside-view';
+    d.replaceChildren(
+      el('div', { className: 'in-head' }, el('img', { src: src(it.image), alt: '' }), el('div', {},
+        el('h2', { textContent: `Dentro de «${it.title || 'Sin título'}»` }),
+        el('p', { textContent: L.length ? 'En la web salen debajo de esta imagen, en este orden. Arrastra para reordenar; la × las saca de dentro (no se borran: quedan sueltas en la página, justo después).' : 'No hay imágenes dentro. Añade bocetos o variantes: saldrán siempre debajo de esta.' }))),
+      L.length ? el('ol', { className: 'in-grid' }, ...cards) : null,
+      el('div', { className: 'btns' },
+        btn('Añadir dentro', () => pick(true, (r) => { set([...(it.more || []), ...r.map((x) => ({ image: x.path, title: x.title, visible: true }))]); draw(); })),
+        btn('Cerrar', () => d.close(), 'main')));
+  };
+  draw(); if (!d.open) d.showModal();
+}
 // Imágenes que se abren al entrar en esta portada
 function groupPanel(it) {
   const L = it.more || [];
@@ -630,7 +675,8 @@ function groupPanel(it) {
   };
   return el('section', { className: 'inside' }, el('h2', { textContent: 'Dentro de esta imagen' }),
     el('p', { textContent: L.length ? 'Salen siempre debajo de esta imagen, en este orden.' : 'Añade bocetos u otras imágenes: saldrán siempre debajo de esta.' }),
-    el('ul', {}, ...L.map(row)), btn('Añadir dentro', () => pick(true, (r) => set([...L, ...r.map((x) => ({ image: x.path, title: x.title, visible: true }))]))));
+    el('ul', {}, ...L.map(row)), el('div', { className: 'btns' }, L.length ? btn('Ver y ordenar', () => insideDialog(it), 'main') : null,
+      btn('Añadir dentro', () => pick(true, (r) => set([...L, ...r.map((x) => ({ image: x.path, title: x.title, visible: true }))])))));
 }
 
 /* ---------- Portada ---------- */
