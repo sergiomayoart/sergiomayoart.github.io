@@ -6,70 +6,58 @@
       "visible": true,
       "images": [
         {
-          "image": "/media/ow-third-lord.webp",
-          "title": "The Third Lord",
+          "image": "/media/desanrigado-2-mxn5nqnma.webp",
+          "title": "DESANRIGADO 2",
           "visible": true,
-          "focus": "92% 44.6%",
-          "zoom": 1.89
+          "focus": "91.2% 0%",
+          "zoom": 1.14
         },
         {
-          "image": "/media/ow-void-merchant.webp",
-          "title": "Void Merchant",
+          "image": "/media/explorer-mxn5nr2fc.webp",
+          "title": "Explorer",
           "visible": true,
-          "focus": "57.1% 20.3%",
-          "zoom": 1.52
+          "focus": "47.6% 12.9%",
+          "zoom": 1.19
         },
         {
-          "image": "/media/ow-talen-staff.webp",
-          "title": "Talen, second pose",
-          "visible": true,
-          "focus": "51.5% 9.6%",
-          "zoom": 1.65
-        },
-        {
-          "image": "/media/ow-desnarigado-full.webp",
-          "title": "Desnarigado",
-          "visible": true,
-          "focus": "92% 50%"
-        },
-        {
-          "image": "/media/dp-villain.webp",
-          "title": "Villain",
-          "visible": true,
-          "focus": "60.7% 5.5%",
-          "zoom": 2.2
-        },
-        {
-          "image": "/media/dp-villain-portrait.webp",
-          "title": "Owl 2",
+          "image": "/media/korvo-mxn5nrlwe.webp",
+          "title": "Korvo",
           "visible": true
         },
         {
-          "image": "/media/ow-env-5.webp",
-          "title": "Ruins, Exterior",
-          "focus": "82% 50%",
+          "image": "/media/korvo-2-mxn5nrdid.webp",
+          "title": "Korvo 2",
           "visible": true,
-          "tags": [
-            "ORDENWEN KEYART"
-          ]
+          "focus": "2.7% 24.6%",
+          "zoom": 1.27
         },
         {
-          "image": "/media/ow-env-3.webp",
-          "title": "El Dorado",
-          "focus": "35% 50%",
+          "image": "/media/owlman-mxn5ns25g.webp",
+          "title": "OWLMAN",
           "visible": true,
-          "tags": [
-            "ORDENWEN KEYART"
-          ]
+          "focus": "63% 2.9%",
+          "zoom": 1.15
         },
         {
-          "image": "/media/ow-env-4.webp",
-          "title": "Heartbeat",
-          "focus": "50% 50%",
+          "image": "/media/owlman-2-mxn5nrtpf.webp",
+          "title": "OWLMAN 2",
           "visible": true,
-          "tags": [
-            "ORDENWEN KEYART"
-          ]
+          "focus": "45.8% 0%",
+          "zoom": 1.21
+        },
+        {
+          "image": "/media/third-lord-2jpg-mxn5nsjdi.webp",
+          "title": "THIRD LORD 2jpg",
+          "visible": true,
+          "focus": "100% 0%",
+          "zoom": 1.11
+        },
+        {
+          "image": "/media/tolei-1-mxn5nsqej.webp",
+          "title": "TOLEI 1",
+          "visible": true,
+          "focus": "43.4% 9.4%",
+          "zoom": 1.19
         },
         {
           "image": "/media/lf2-desdemona.webp",
@@ -123,6 +111,72 @@
           "zoom": 1.1,
           "tags": [
             "Loot and Fire - Character Potrait"
+          ]
+        },
+        {
+          "image": "/media/ow-env-4.webp",
+          "title": "Heartbeat",
+          "focus": "50% 50%",
+          "visible": true,
+          "tags": [
+            "ORDENWEN KEYART"
+          ]
+        },
+        {
+          "image": "/media/ow-env-3.webp",
+          "title": "El Dorado",
+          "focus": "35% 50%",
+          "visible": true,
+          "tags": [
+            "ORDENWEN KEYART"
+          ]
+        },
+        {
+          "image": "/media/ow-third-lord.webp",
+          "title": "The Third Lord",
+          "visible": false,
+          "focus": "92% 44.6%",
+          "zoom": 1.89
+        },
+        {
+          "image": "/media/ow-void-merchant.webp",
+          "title": "Void Merchant",
+          "visible": false,
+          "focus": "57.1% 20.3%",
+          "zoom": 1.52
+        },
+        {
+          "image": "/media/ow-talen-staff.webp",
+          "title": "Talen, second pose",
+          "visible": false,
+          "focus": "51.5% 9.6%",
+          "zoom": 1.65
+        },
+        {
+          "image": "/media/ow-desnarigado-full.webp",
+          "title": "Desnarigado",
+          "visible": false,
+          "focus": "92% 50%"
+        },
+        {
+          "image": "/media/dp-villain.webp",
+          "title": "Villain",
+          "visible": false,
+          "focus": "60.7% 5.5%",
+          "zoom": 2.2
+        },
+        {
+          "image": "/media/dp-villain-portrait.webp",
+          "title": "Owl 2",
+          "visible": false
+        },
+        {
+          "image": "/media/ow-env-5.webp",
+          "title": "Ruins, Exterior",
+          "focus": "82% 50%",
+          "visible": false,
+          "tags": [
+            "ORDENWEN KEYART"
           ]
         },
         {
@@ -218,7 +272,7 @@
     {
       "title": "Gods of Khorya",
       "logo": "/media/logo-gods-of-khorya.png",
-      "visible": true,
+      "visible": false,
       "images": [
         {
           "image": "/media/dios-agua-copia-mxiot9zg7.webp",
