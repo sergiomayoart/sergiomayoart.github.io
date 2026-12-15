@@ -57,6 +57,13 @@
           "zoom": 1.21
         },
         {
+          "image": "/media/explorer-mxn5nr2fc.webp",
+          "title": "Explorer",
+          "visible": true,
+          "focus": "47.6% 12.9%",
+          "zoom": 1.19
+        },
+        {
           "image": "/media/tolei-1-mxn5nsqej.webp",
           "title": "TOLEI 1",
           "visible": true,
@@ -64,11 +71,9 @@
           "zoom": 1.19
         },
         {
-          "image": "/media/explorer-mxn5nr2fc.webp",
-          "title": "Explorer",
-          "visible": true,
-          "focus": "47.6% 12.9%",
-          "zoom": 1.19
+          "image": "/media/1000289007-mxp9ydqu0.webp",
+          "title": "1000289007",
+          "visible": true
         },
         {
           "image": "/media/third-lord-3-mxondbwm0.webp",
@@ -277,7 +282,7 @@
         {
           "image": "/media/dt-b04-oni-lord-of-rage-final-concept.jpg",
           "title": "Oni Lord of Rage",
-          "visible": true,
+          "visible": false,
           "more": [
             {
               "image": "/media/dt-b05-oni-lord-of-rage-parts-breakdown.jpg",
@@ -294,17 +299,17 @@
         {
           "image": "/media/dt-b05-oni-lord-of-rage-parts-breakdown.jpg",
           "title": "Oni Lord of Rage, Parts Breakdown",
-          "visible": true
+          "visible": false
         },
         {
           "image": "/media/dt-b06-oni-lord-of-rage-grey-model.jpg",
           "title": "Oni Lord of Rage, Grey Model",
-          "visible": true
+          "visible": false
         },
         {
           "image": "/media/dt-a01-bell-tower-spider.jpg",
           "title": "Bell Tower Spider",
-          "visible": true
+          "visible": false
         },
         {
           "image": "/media/dt-a02-wagon-anglerfish.jpg",
@@ -319,7 +324,7 @@
         {
           "image": "/media/dt-a07-leaf-beetle.jpg",
           "title": "Leaf Beetle",
-          "visible": true
+          "visible": false
         }
       ]
     },

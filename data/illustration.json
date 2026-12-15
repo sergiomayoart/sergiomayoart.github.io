@@ -15,14 +15,11 @@
       "col": 2
     },
     {
-      "image": "/media/cover-art-mxhy5xcy1.webp",
-      "title": "Ordenwen - Armor",
-      "client": "",
+      "image": "/media/slime-dungeon.webp",
+      "title": "The Slime Dungeon",
+      "client": "Arcaniste",
       "visible": true,
-      "col": 1,
-      "focus": "96.5% 59.4%",
-      "zoom": 1.14,
-      "shape": 0.722
+      "col": 1
     },
     {
       "image": "/media/cena-de-navidad-a5-rgb-mxmxi17l0.webp",
@@ -32,9 +29,16 @@
       "col": 2
     },
     {
-      "image": "/media/slime-dungeon.webp",
-      "title": "The Slime Dungeon",
+      "image": "/media/mouse-bloomburrow-firmado-mxmxr3041.webp",
+      "title": "Red Moon",
       "client": "Arcaniste",
+      "visible": true,
+      "col": 1
+    },
+    {
+      "image": "/media/sow-discord.webp",
+      "title": "Sow Discord",
+      "client": "Chronicles of Arcane TCG",
       "visible": true,
       "col": 1
     },
@@ -48,25 +52,11 @@
       "zoom": 1.04
     },
     {
-      "image": "/media/mouse-bloomburrow-firmado-mxmxr3041.webp",
-      "title": "Red Moon",
-      "client": "Arcaniste",
-      "visible": true,
-      "col": 1
-    },
-    {
       "image": "/media/cover-kick-gok-mxn0gu5m6.webp",
       "title": "COVER KICK GOK",
       "client": "",
       "visible": true,
       "col": 2
-    },
-    {
-      "image": "/media/sow-discord.webp",
-      "title": "Sow Discord",
-      "client": "Chronicles of Arcane TCG",
-      "visible": true,
-      "col": 1
     },
     {
       "image": "/media/bookwyrm-mxn0u2r97.webp",
@@ -95,6 +85,15 @@
       "client": "Just Survive",
       "visible": true,
       "col": 2
+    },
+    {
+      "image": "/media/cover-art-mxhy5xcy1.webp",
+      "title": "Ordenwen - Armor",
+      "client": "",
+      "visible": false,
+      "focus": "96.5% 59.4%",
+      "zoom": 1.14,
+      "shape": 0.722
     },
     {
       "image": "/media/coral-golem.webp",

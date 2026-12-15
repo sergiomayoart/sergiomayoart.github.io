@@ -27,9 +27,13 @@
       "col": 2
     },
     {
-      "image": "/media/gemini-generated-image-gi1uphgi1uphgi1u-mxone8ep2.webp",
-      "title": "Hunter",
+      "image": "/media/sk-oni-1.webp",
+      "title": "Oni Mask - Design Sketches",
+      "focus": "50% 30%",
       "visible": true,
+      "tags": [
+        "Oni Mask"
+      ],
       "col": 1
     },
     {
@@ -39,22 +43,20 @@
       "col": 3
     },
     {
-      "image": "/media/sk-oni-1.webp",
-      "title": "Oni Mask - Design Sketches",
-      "focus": "50% 30%",
-      "visible": false,
-      "tags": [
-        "Oni Mask"
-      ]
+      "image": "/media/gemini-generated-image-gi1uphgi1uphgi1u-mxone8ep2.webp",
+      "title": "Hunter",
+      "visible": true,
+      "col": 1
     },
     {
       "image": "/media/oni-mask.webp",
       "title": "Oni Mask",
       "focus": "50% 45%",
-      "visible": false,
+      "visible": true,
       "tags": [
         "Oni Mask"
-      ]
+      ],
+      "col": 2
     },
     {
       "image": "/media/sk-dreamer.webp",
