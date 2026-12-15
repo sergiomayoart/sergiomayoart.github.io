@@ -31,11 +31,6 @@
           ]
         },
         {
-          "image": "/media/third-lord-1-mxn6g9hd1.webp",
-          "title": "THIRD LORD 1",
-          "visible": false
-        },
-        {
           "image": "/media/korvo-mxn5nrlwe.webp",
           "title": "Korvo",
           "visible": true
@@ -74,6 +69,17 @@
           "visible": true,
           "focus": "47.6% 12.9%",
           "zoom": 1.19
+        },
+        {
+          "image": "/media/third-lord-3-mxondbwm0.webp",
+          "title": "THIRD LORD 3",
+          "visible": true
+        },
+        {
+          "image": "/media/third-lord-4-mxondf0d1.webp",
+          "title": "THIRD LORD 4",
+          "visible": true,
+          "focus": "24.7% 25%"
         },
         {
           "image": "/media/lf2-desdemona.webp",
@@ -146,6 +152,11 @@
           "tags": [
             "ORDENWEN KEYART"
           ]
+        },
+        {
+          "image": "/media/third-lord-1-mxn6g9hd1.webp",
+          "title": "THIRD LORD 1",
+          "visible": false
         },
         {
           "image": "/media/ow-third-lord.webp",
