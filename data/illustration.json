@@ -59,23 +59,23 @@
       "col": 2
     },
     {
-      "image": "/media/bookwyrm-mxn0u2r97.webp",
-      "title": "Bookwyrm",
-      "client": "Arcaniste",
-      "visible": true,
-      "col": 2
-    },
-    {
       "image": "/media/last-keepers-chamber.webp",
       "title": "The Last Keeper's Chamber",
       "client": "Arcaniste",
       "visible": true,
-      "col": 2
+      "col": 1
     },
     {
       "image": "/media/nyxurion-army.webp",
       "title": "Nyxurion Army",
       "client": "Chronicles of Arcane TCG",
+      "visible": true,
+      "col": 1
+    },
+    {
+      "image": "/media/bookwyrm-mxn0u2r97.webp",
+      "title": "Bookwyrm",
+      "client": "Arcaniste",
       "visible": true,
       "col": 2
     },
@@ -84,7 +84,7 @@
       "title": "Dave",
       "client": "Just Survive",
       "visible": true,
-      "col": 2
+      "col": 1
     },
     {
       "image": "/media/cover-art-mxhy5xcy1.webp",
