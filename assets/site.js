@@ -123,14 +123,14 @@ const reader = (() => {
 function tile(items, i, { ratio = false, onsize, read, pool = items } = {}) {
   const it = items[i], t = thumbs[it.image];
   // Con etiquetas (tags) se abren en vertical todas las de la página que compartan alguna. Sin ellas, en Design se abre
-  // el proyecto entero. Lo que haya dentro de cada imagen (more) sale siempre justo debajo de ella
+  // solo esa imagen. Lo que haya dentro de cada imagen (more) sale siempre justo debajo de ella
   // Miniatura única de un proyecto (whole): abre todas sus imágenes, cada una con lo que lleve dentro
   const whole = it.whole?.flatMap((x) => [x, ...shown(x.more)]);
   const inside = whole || (read ? shown(it.more) : []), many = whole ? whole.length : inside.length + 1;
   const open = () => {
     if (whole) return reader(whole, 0, it.client);
     // pool incluye las ocultas en la página: ocultar en la página y ocultar en la etiqueta (tagHidden) son independientes
-    const tags = it.tags || [], kin = tags.length ? pool.filter((x) => x === it || (!x.tagHidden && (x.tags || []).some((t) => tags.includes(t)))) : items;
+    const tags = it.tags || [], kin = tags.length ? pool.filter((x) => x === it || (!x.tagHidden && (x.tags || []).some((t) => tags.includes(t)))) : read ? [it] : items;
     if (!read && (!tags.length || kin.length < 2)) return lightbox(items, i);
     const all = kin.flatMap((x) => [x, ...(read ? shown(x.more) : [])]);
     reader(all, all.indexOf(it), it.client);
