@@ -82,60 +82,6 @@
           "focus": "24.7% 25%"
         },
         {
-          "image": "/media/lf2-desdemona.webp",
-          "title": "Desdemona",
-          "visible": true,
-          "focus": "91.2% 44.1%",
-          "zoom": 1.36
-        },
-        {
-          "image": "/media/lf2-sariel.webp",
-          "title": "Sariel",
-          "visible": true,
-          "focus": "52.4% 15.9%",
-          "zoom": 1.43
-        },
-        {
-          "image": "/media/lf2-ranger.webp",
-          "title": "Ranger",
-          "visible": true,
-          "focus": "50% 50%",
-          "zoom": 1.12,
-          "tags": [
-            "Loot and Fire - Character Potrait"
-          ]
-        },
-        {
-          "image": "/media/lf2-sea-elf.webp",
-          "title": "Sea Elf",
-          "visible": true,
-          "focus": "48.7% 0%",
-          "zoom": 1.12,
-          "tags": [
-            "Loot and Fire - Character Potrait"
-          ]
-        },
-        {
-          "image": "/media/lf2-dark-elf.webp",
-          "title": "Dark Elf",
-          "visible": true,
-          "focus": "64.9% 13.4%",
-          "zoom": 1.37,
-          "tags": [
-            "Loot and Fire - Character Potrait"
-          ]
-        },
-        {
-          "image": "/media/lf2-rogue.webp",
-          "title": "Rogue",
-          "visible": true,
-          "focus": "50% 50%",
-          "zoom": 1.1,
-          "tags": [
-            "Loot and Fire - Character Potrait"
-          ]
-        },
-        {
           "image": "/media/ow-env-3.webp",
           "title": "El Dorado",
           "focus": "35% 50%",
@@ -306,61 +252,85 @@
           "title": "Autumn Dragon Mantis",
           "visible": true,
           "more": [
-            { "image": "/media/dt-a13-autumn-dragon-mantis-parts-breakdown.jpg", "title": "Autumn Dragon Mantis, Parts Breakdown", "visible": true },
-            { "image": "/media/dt-a14-autumn-dragon-mantis-grey-model.jpg", "title": "Autumn Dragon Mantis, Grey Model", "visible": true }
+            {
+              "image": "/media/dt-a13-autumn-dragon-mantis-parts-breakdown.jpg",
+              "title": "Autumn Dragon Mantis, Parts Breakdown",
+              "visible": true
+            },
+            {
+              "image": "/media/dt-a14-autumn-dragon-mantis-grey-model.jpg",
+              "title": "Autumn Dragon Mantis, Grey Model",
+              "visible": true
+            }
           ]
         },
-        { "image": "/media/dt-a13-autumn-dragon-mantis-parts-breakdown.jpg", "title": "Autumn Dragon Mantis, Parts Breakdown", "visible": true },
-        { "image": "/media/dt-a14-autumn-dragon-mantis-grey-model.jpg", "title": "Autumn Dragon Mantis, Grey Model", "visible": true },
+        {
+          "image": "/media/dt-a13-autumn-dragon-mantis-parts-breakdown.jpg",
+          "title": "Autumn Dragon Mantis, Parts Breakdown",
+          "visible": true
+        },
+        {
+          "image": "/media/dt-a14-autumn-dragon-mantis-grey-model.jpg",
+          "title": "Autumn Dragon Mantis, Grey Model",
+          "visible": true
+        },
         {
           "image": "/media/dt-b04-oni-lord-of-rage-final-concept.jpg",
           "title": "Oni Lord of Rage",
           "visible": true,
           "more": [
-            { "image": "/media/dt-b05-oni-lord-of-rage-parts-breakdown.jpg", "title": "Oni Lord of Rage, Parts Breakdown", "visible": true },
-            { "image": "/media/dt-b06-oni-lord-of-rage-grey-model.jpg", "title": "Oni Lord of Rage, Grey Model", "visible": true }
+            {
+              "image": "/media/dt-b05-oni-lord-of-rage-parts-breakdown.jpg",
+              "title": "Oni Lord of Rage, Parts Breakdown",
+              "visible": true
+            },
+            {
+              "image": "/media/dt-b06-oni-lord-of-rage-grey-model.jpg",
+              "title": "Oni Lord of Rage, Grey Model",
+              "visible": true
+            }
           ]
         },
-        { "image": "/media/dt-b05-oni-lord-of-rage-parts-breakdown.jpg", "title": "Oni Lord of Rage, Parts Breakdown", "visible": true },
-        { "image": "/media/dt-b06-oni-lord-of-rage-grey-model.jpg", "title": "Oni Lord of Rage, Grey Model", "visible": true },
         {
-          "image": "/media/dt-a08-tree-predator-a.jpg",
-          "title": "Ambush Predator, Exploration",
-          "visible": true,
-          "more": [
-            { "image": "/media/dt-a09-tree-predator-b.jpg", "title": "Tree Predator B", "visible": true },
-            { "image": "/media/dt-a10-tree-predator-c.jpg", "title": "Tree Predator C", "visible": true },
-            { "image": "/media/dt-a01-bell-tower-spider.jpg", "title": "Bell Tower Spider", "visible": true },
-            { "image": "/media/dt-a02-wagon-anglerfish.jpg", "title": "Wagon Anglerfish", "visible": true },
-            { "image": "/media/dt-a03-giant-stingray.jpg", "title": "Giant Stingray", "visible": true },
-            { "image": "/media/dt-a04-lizard-trap.jpg", "title": "Lizard Trap", "visible": true },
-            { "image": "/media/dt-a05-mimic-tomb-a.jpg", "title": "Mimic Tomb A", "visible": true },
-            { "image": "/media/dt-a06-mimic-tomb-b.jpg", "title": "Mimic Tomb B", "visible": true },
-            { "image": "/media/dt-a07-leaf-beetle.jpg", "title": "Leaf Beetle", "visible": true },
-            { "image": "/media/dt-a11-quick-ideas.jpg", "title": "Quick Ideas", "visible": true }
-          ]
+          "image": "/media/dt-b05-oni-lord-of-rage-parts-breakdown.jpg",
+          "title": "Oni Lord of Rage, Parts Breakdown",
+          "visible": true
         },
-        { "image": "/media/dt-a09-tree-predator-b.jpg", "title": "Tree Predator B", "visible": true },
-        { "image": "/media/dt-a10-tree-predator-c.jpg", "title": "Tree Predator C", "visible": true },
-        { "image": "/media/dt-a01-bell-tower-spider.jpg", "title": "Bell Tower Spider", "visible": true },
-        { "image": "/media/dt-a02-wagon-anglerfish.jpg", "title": "Wagon Anglerfish", "visible": true },
-        { "image": "/media/dt-a03-giant-stingray.jpg", "title": "Giant Stingray", "visible": true },
-        { "image": "/media/dt-a04-lizard-trap.jpg", "title": "Lizard Trap", "visible": true },
-        { "image": "/media/dt-a05-mimic-tomb-a.jpg", "title": "Mimic Tomb A", "visible": true },
-        { "image": "/media/dt-a06-mimic-tomb-b.jpg", "title": "Mimic Tomb B", "visible": true },
-        { "image": "/media/dt-a07-leaf-beetle.jpg", "title": "Leaf Beetle", "visible": true },
-        { "image": "/media/dt-a11-quick-ideas.jpg", "title": "Quick Ideas", "visible": true },
         {
-          "image": "/media/dt-b03-oni-lord-of-rage-sketch-c.jpg",
-          "title": "Oni Lord, Exploration",
-          "visible": true,
-          "more": [
-            { "image": "/media/dt-b01-oni-lord-of-rage-sketch-a.jpg", "title": "Oni Lord, Sketch A", "visible": true },
-            { "image": "/media/dt-b02-oni-lord-of-rage-sketch-b.jpg", "title": "Oni Lord, Sketch B", "visible": true }
-          ]
+          "image": "/media/dt-b06-oni-lord-of-rage-grey-model.jpg",
+          "title": "Oni Lord of Rage, Grey Model",
+          "visible": true
         },
-        { "image": "/media/dt-b01-oni-lord-of-rage-sketch-a.jpg", "title": "Oni Lord, Sketch A", "visible": true },
-        { "image": "/media/dt-b02-oni-lord-of-rage-sketch-b.jpg", "title": "Oni Lord, Sketch B", "visible": true }
+        {
+          "image": "/media/dt-a01-bell-tower-spider.jpg",
+          "title": "Bell Tower Spider",
+          "visible": true
+        },
+        {
+          "image": "/media/dt-a02-wagon-anglerfish.jpg",
+          "title": "Wagon Anglerfish",
+          "visible": true
+        },
+        {
+          "image": "/media/dt-a03-giant-stingray.jpg",
+          "title": "Giant Stingray",
+          "visible": true
+        },
+        {
+          "image": "/media/dt-a05-mimic-tomb-a.jpg",
+          "title": "Mimic Tomb A",
+          "visible": true
+        },
+        {
+          "image": "/media/dt-a06-mimic-tomb-b.jpg",
+          "title": "Mimic Tomb B",
+          "visible": true
+        },
+        {
+          "image": "/media/dt-a07-leaf-beetle.jpg",
+          "title": "Leaf Beetle",
+          "visible": true
+        }
       ]
     },
     {
