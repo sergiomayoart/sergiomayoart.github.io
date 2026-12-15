@@ -7,24 +7,24 @@
       "col": 1
     },
     {
+      "image": "/media/gemini-generated-image-v8bw4wv8bw4wv8bw-mxone93m4.webp",
+      "title": "Sarom y Kerom ",
+      "visible": true,
+      "col": 2
+    },
+    {
       "image": "/media/ow-soldier.webp",
       "title": "Soldier",
       "visible": true,
       "focus": "70.8% 28.6%",
       "zoom": 1.01,
+      "col": 3
+    },
+    {
+      "image": "/media/gemini-generated-image-p0x7tbp0x7tbp0x7-1-mxone8pj3.webp",
+      "title": "A doctor",
+      "visible": true,
       "col": 2
-    },
-    {
-      "image": "/media/gemini-generated-image-v8bw4wv8bw4wv8bw-mxone93m4.webp",
-      "title": "Sarom y Kerom ",
-      "visible": true,
-      "col": 3
-    },
-    {
-      "image": "/media/gemini-generated-image-p0x7tbp0x7tbp0x7-mxone9fh5.webp",
-      "title": "Ysdra",
-      "visible": true,
-      "col": 3
     },
     {
       "image": "/media/gemini-generated-image-gi1uphgi1uphgi1u-mxone8ep2.webp",
@@ -33,10 +33,10 @@
       "col": 1
     },
     {
-      "image": "/media/gemini-generated-image-p0x7tbp0x7tbp0x7-1-mxone8pj3.webp",
-      "title": "A doctor",
+      "image": "/media/gemini-generated-image-p0x7tbp0x7tbp0x7-mxone9fh5.webp",
+      "title": "Ysdra",
       "visible": true,
-      "col": 2
+      "col": 3
     },
     {
       "image": "/media/sk-oni-1.webp",
