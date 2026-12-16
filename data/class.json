@@ -12,12 +12,12 @@
     },
     {
       "title": "1-on-1 Mentorship",
-      "image": "/media/reorx.webp",
-      "text": "Describe here what your mentorship includes.",
+      "image": "/media/1000277508-mxqhjibm1.webp",
+      "text": "",
       "info": "Duration: to be decided",
       "button": "Write to me",
       "link": "mailto:sergiomayoart@gmail.com",
-      "visible": false
+      "visible": true
     }
   ]
 }
