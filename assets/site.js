@@ -266,9 +266,6 @@ async function intro(force) {
   show(0);
 }
 
-// Flecha dibujada a mano (gancho + cola larga), para el botón de Thumbnails
-const HAND_ARROW = '<svg class="scrawl" viewBox="78 54 62 238" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M86 74C82 62 93 56 96 66 103 74 110 84 113 98 116 120 119 150 121 182 122 206 123 230 124 253"/><path d="M117 263 131 265 125 286Z" fill="currentColor" stroke="currentColor" stroke-width="2.5"/></svg>';
-
 const pages = {
   async illustration() {
     const d = await load('illustration');
@@ -282,7 +279,7 @@ const pages = {
       extra.length ? masonry(d.thumbnails, 4) : el('p', { className: 'note' }, 'Coming soon.'));
     main.append(sec);
     // Botón flotante que baja hasta los thumbnails y se esconde al llegar
-    const fab = el('a', { className: 'thumbs-fab', href: '#thumbnails', ariaLabel: 'Go to thumbnails', innerHTML: `<span>Thumbnails</span>${HAND_ARROW}` });
+    const fab = el('a', { className: 'thumbs-fab', href: '#thumbnails', ariaLabel: 'Go to thumbnails', innerHTML: '<svg class="thumbs-word" viewBox="0 0 160 52" aria-hidden="true"><defs><path id="tp" d="M8 40Q80 20 152 40"/></defs><text text-anchor="middle"><textPath href="#tp" startOffset="50%">Thumbnails</textPath></text></svg><span class="scrawl" aria-hidden="true"></span>' });
     fab.addEventListener('click', (e) => { e.preventDefault(); sec.scrollIntoView({ behavior: 'smooth' }); });
     document.body.append(fab);
     new IntersectionObserver((es) => { for (const e of es) fab.classList.toggle('gone', e.isIntersecting); }, { threshold: .12 }).observe(sec);
