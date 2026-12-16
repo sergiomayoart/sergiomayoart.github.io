@@ -250,8 +250,7 @@
       ]
     },
     {
-      "title": "The Dragon Trappers Lodge",
-      "logo": "/media/logo-dragon-trappers.png",
+      "title": "Other",
       "visible": true,
       "images": [
         {
@@ -282,9 +281,19 @@
           "visible": true
         },
         {
+          "image": "/media/dt-a02-wagon-anglerfish.jpg",
+          "title": "Wagon Anglerfish",
+          "visible": true
+        },
+        {
+          "image": "/media/dt-a03-giant-stingray.jpg",
+          "title": "Giant Stingray",
+          "visible": true
+        },
+        {
           "image": "/media/dt-b04-oni-lord-of-rage-final-concept.jpg",
           "title": "Oni Lord of Rage",
-          "visible": false,
+          "visible": true,
           "more": [
             {
               "image": "/media/dt-b05-oni-lord-of-rage-parts-breakdown.jpg",
@@ -297,6 +306,43 @@
               "visible": true
             }
           ]
+        },
+        {
+          "image": "/media/lb2-wagon.webp",
+          "title": "Wagon",
+          "visible": true,
+          "focus": "33.3% 25%"
+        },
+        {
+          "image": "/media/gk-bard.webp",
+          "title": "Bard Set",
+          "focus": "65% 50%",
+          "visible": true
+        },
+        {
+          "image": "/media/gk-fire-turnaround.webp",
+          "title": "Fire God Turnaround",
+          "focus": "31% 50%",
+          "visible": true,
+          "more": [
+            {
+              "image": "/media/sk-armors.webp",
+              "title": "Armour Sketches",
+              "visible": true
+            }
+          ]
+        },
+        {
+          "image": "/media/lb2-tree.webp",
+          "title": "Environment",
+          "visible": true,
+          "focus": "71.8% 78.3%",
+          "zoom": 1.11
+        },
+        {
+          "image": "/media/taberna-7-mxioszvy6.webp",
+          "title": "taberna 7",
+          "visible": true
         },
         {
           "image": "/media/dt-b05-oni-lord-of-rage-parts-breakdown.jpg",
@@ -312,16 +358,6 @@
           "image": "/media/dt-a01-bell-tower-spider.jpg",
           "title": "Bell Tower Spider",
           "visible": false
-        },
-        {
-          "image": "/media/dt-a02-wagon-anglerfish.jpg",
-          "title": "Wagon Anglerfish",
-          "visible": true
-        },
-        {
-          "image": "/media/dt-a03-giant-stingray.jpg",
-          "title": "Giant Stingray",
-          "visible": true
         },
         {
           "image": "/media/dt-a07-leaf-beetle.jpg",
@@ -385,33 +421,9 @@
           "zoom": 1.04
         },
         {
-          "image": "/media/gk-fire-turnaround.webp",
-          "title": "Fire God Turnaround",
-          "focus": "31% 50%",
-          "visible": false,
-          "more": [
-            {
-              "image": "/media/sk-armors.webp",
-              "title": "Armour Sketches",
-              "visible": true
-            }
-          ]
-        },
-        {
           "image": "/media/gk-kelsergoth.webp",
           "title": "Kelsergoth Turnaround",
           "focus": "16% 50%",
-          "visible": false
-        },
-        {
-          "image": "/media/gk-bard.webp",
-          "title": "Bard Set",
-          "focus": "65% 50%",
-          "visible": false
-        },
-        {
-          "image": "/media/taberna-7-mxioszvy6.webp",
-          "title": "taberna 7",
           "visible": false
         },
         {
@@ -448,12 +460,6 @@
         {
           "image": "/media/gk-tavern-back.webp",
           "title": "Tavern, back view",
-          "focus": "50% 50%",
-          "visible": false
-        },
-        {
-          "image": "/media/gk-tavern-light.webp",
-          "title": "Tavern Lighting",
           "focus": "50% 50%",
           "visible": false
         },
@@ -560,18 +566,6 @@
           "visible": true,
           "focus": "23% 88%",
           "zoom": 1.75
-        },
-        {
-          "image": "/media/lb2-tree.webp",
-          "title": "Environment",
-          "visible": false,
-          "more": [
-            {
-              "image": "/media/lb2-wagon.webp",
-              "title": "Wagon",
-              "visible": true
-            }
-          ]
         }
       ],
       "cover": "/media/lbb-cover-square.webp"
