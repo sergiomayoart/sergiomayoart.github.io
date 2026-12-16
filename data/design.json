@@ -510,6 +510,11 @@
           "focus": "36.2% 50.0%"
         },
         {
+          "image": "/media/lb2-characters.webp",
+          "title": "Villagers",
+          "visible": true
+        },
+        {
           "image": "/media/lbb-opening.webp",
           "title": "Animatic Art",
           "visible": true,
@@ -555,11 +560,6 @@
           "visible": true,
           "focus": "23% 88%",
           "zoom": 1.75
-        },
-        {
-          "image": "/media/lb2-characters.webp",
-          "title": "Villagers",
-          "visible": false
         },
         {
           "image": "/media/lb2-tree.webp",
