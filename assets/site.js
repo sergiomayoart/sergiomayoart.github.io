@@ -266,8 +266,8 @@ async function intro(force) {
   show(0);
 }
 
-// Flecha dibujada a mano, para la pista de scroll y el botón de Thumbnails
-const HAND_ARROW = '<svg class="scrawl" viewBox="0 0 70 118" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M26 9C10 15 12 36 30 35 45 34 46 17 33 17 22 17 20 33 31 50 41 66 47 86 45 106"/><path d="M31 93C36 99 42 104 45 107 50 101 56 97 60 92"/></svg>';
+// Flecha dibujada a mano (gancho + cola larga), para el botón de Thumbnails
+const HAND_ARROW = '<svg class="scrawl" viewBox="0 0 104 202" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 56C26 54 24 20 46 22 66 24 66 50 48 54 54 76 66 118 74 148 78 164 81 177 82 188"/><path d="M68 168C73 177 79 184 82 189 86 183 92 176 97 169"/></svg>';
 
 const pages = {
   async illustration() {
@@ -286,14 +286,6 @@ const pages = {
     fab.addEventListener('click', (e) => { e.preventDefault(); sec.scrollIntoView({ behavior: 'smooth' }); });
     document.body.append(fab);
     new IntersectionObserver((es) => { for (const e of es) fab.classList.toggle('gone', e.isIntersecting); }, { threshold: .12 }).observe(sec);
-    // Pista "scroll" (solo aquí): invita a bajar y, al pulsarla, lleva a los thumbnails
-    const cue = el('div', { className: 'scrollcue', role: 'button', tabIndex: 0, ariaLabel: 'Scroll to thumbnails', innerHTML: `<span>scroll</span>${HAND_ARROW}` });
-    const toThumbs = () => sec.scrollIntoView({ behavior: 'smooth' });
-    cue.addEventListener('click', toThumbs);
-    cue.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toThumbs(); } });
-    document.body.append(cue);
-    const hideCue = () => cue.classList.toggle('gone', scrollY > 60);
-    addEventListener('scroll', hideCue, { passive: true }); hideCue();
   },
   async sketches() { main.append(masonry((await load('sketches')).items, 3)); },
   async design() { await board('design'); },
