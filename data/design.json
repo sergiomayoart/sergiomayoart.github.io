@@ -323,14 +323,7 @@
           "image": "/media/gk-fire-turnaround.webp",
           "title": "Fire God Turnaround",
           "focus": "31% 50%",
-          "visible": true,
-          "more": [
-            {
-              "image": "/media/sk-armors.webp",
-              "title": "Armour Sketches",
-              "visible": true
-            }
-          ]
+          "visible": true
         },
         {
           "image": "/media/lb2-tree.webp",
@@ -406,6 +399,12 @@
           "zoom": 1.12
         },
         {
+          "image": "/media/lbb-opening.webp",
+          "title": "Animatic Art",
+          "visible": true,
+          "focus": "50% 8%"
+        },
+        {
           "image": "/media/lbb-compositions.webp",
           "title": "Complex Composition 2.5D",
           "visible": true,
@@ -420,13 +419,6 @@
           "zoom": 1.9
         },
         {
-          "image": "/media/mhb-halloween-animated.webp",
-          "title": "Halloween Animation",
-          "visible": true,
-          "video": "/media/mhb-halloween-animated.mp4",
-          "focus": "58.6% 50.0%"
-        },
-        {
           "image": "/media/mhb-select.webp",
           "title": "Level Selector",
           "visible": true,
@@ -439,6 +431,41 @@
           ],
           "focus": "92.1% 30.6%",
           "zoom": 1.12
+        },
+        {
+          "image": "/media/mhb-tutorial.webp",
+          "title": "Loading Screen Tutorial",
+          "visible": true,
+          "focus": "64.9% 100.0%",
+          "zoom": 1.32
+        },
+        {
+          "image": "/media/mhb-cover.webp",
+          "title": "Steam Cover",
+          "visible": true,
+          "focus": "53% 80%",
+          "zoom": 1.75
+        },
+        {
+          "image": "/media/mhb-environment.webp",
+          "title": "Environment and Weapons",
+          "visible": true,
+          "focus": "68% 12%",
+          "zoom": 2.6
+        },
+        {
+          "image": "/media/mhb-props.webp",
+          "title": "Props Design",
+          "visible": true,
+          "focus": "19% 86%",
+          "zoom": 2.1
+        },
+        {
+          "image": "/media/mhb-halloween-animated.webp",
+          "title": "Halloween Animation",
+          "visible": true,
+          "video": "/media/mhb-halloween-animated.mp4",
+          "focus": "58.6% 50.0%"
         },
         {
           "image": "/media/dt-b05-oni-lord-of-rage-parts-breakdown.jpg",
@@ -570,12 +597,6 @@
           "focus": "36.2% 50.0%"
         },
         {
-          "image": "/media/lbb-opening.webp",
-          "title": "Animatic Art",
-          "visible": true,
-          "focus": "50% 8%"
-        },
-        {
           "image": "/media/lbb-storyboard.webp",
           "title": "Animatic Sketch",
           "visible": true,
@@ -597,49 +618,6 @@
         }
       ],
       "cover": "/media/lbb-cover-square.webp"
-    },
-    {
-      "title": "Mouse Haunt",
-      "logo": "/media/logo-mouse-haunt.png",
-      "visible": true,
-      "images": [
-        {
-          "image": "/media/mhb-props.webp",
-          "title": "Props Design",
-          "visible": true,
-          "focus": "19% 86%",
-          "zoom": 2.1
-        },
-        {
-          "image": "/media/mhb-tutorial.webp",
-          "title": "Loading Screen Tutorial",
-          "visible": true,
-          "focus": "64.9% 100.0%",
-          "zoom": 1.32
-        },
-        {
-          "image": "/media/mhb-environment.webp",
-          "title": "Environment and Weapons",
-          "visible": true,
-          "focus": "68% 12%",
-          "zoom": 2.6
-        },
-        {
-          "image": "/media/mhb-cover.webp",
-          "title": "Steam Cover",
-          "visible": true,
-          "focus": "53% 80%",
-          "zoom": 1.75
-        },
-        {
-          "image": "/media/mhb-halloween.webp",
-          "title": "Halloween Media Asset",
-          "visible": true,
-          "focus": "42% 45%",
-          "zoom": 1.2
-        }
-      ],
-      "cover": "/media/mhb-cover-square.webp"
     }
   ]
 }
