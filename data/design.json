@@ -19,6 +19,18 @@
           ]
         },
         {
+          "image": "/media/third-lord-2jpg-mxnajqsa2.webp",
+          "title": "THIRD LORD 2jpg",
+          "visible": true,
+          "more": [
+            {
+              "image": "/media/third-lord-1-mxnak6wu3.webp",
+              "title": "THIRD LORD 1",
+              "visible": true
+            }
+          ]
+        },
+        {
           "image": "/media/korvo-mxn5nrlwe.webp",
           "title": "Korvo",
           "visible": true
@@ -64,18 +76,6 @@
           "visible": true,
           "focus": "47.6% 12.9%",
           "zoom": 1.19
-        },
-        {
-          "image": "/media/third-lord-2jpg-mxnajqsa2.webp",
-          "title": "THIRD LORD 2jpg",
-          "visible": true,
-          "more": [
-            {
-              "image": "/media/third-lord-1-mxnak6wu3.webp",
-              "title": "THIRD LORD 1",
-              "visible": true
-            }
-          ]
         },
         {
           "image": "/media/third-lord-3-mxondbwm0.webp",
