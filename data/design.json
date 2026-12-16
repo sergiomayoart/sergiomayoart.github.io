@@ -345,6 +345,102 @@
           "visible": true
         },
         {
+          "image": "/media/diosa-fuego-mxiota87a.webp",
+          "title": "Diosa fuego",
+          "visible": true,
+          "focus": "12.7% 0%",
+          "zoom": 1.03
+        },
+        {
+          "image": "/media/diosa-viento-maquetado-mxiotah6c.webp",
+          "title": "DIOSA VIENTO MAQUETADO",
+          "visible": true,
+          "focus": "84.6% 0%",
+          "zoom": 1.05
+        },
+        {
+          "image": "/media/dioscaos-copia-mxiotawed.webp",
+          "title": "DiosCAOS copia",
+          "visible": true,
+          "focus": "14.3% 0%",
+          "zoom": 1.04
+        },
+        {
+          "image": "/media/lbb-icons.webp",
+          "title": "Icons",
+          "visible": true,
+          "focus": "3% 8%",
+          "zoom": 1.6
+        },
+        {
+          "image": "/media/lbb-creatures.webp",
+          "title": "Creatures and Wagon",
+          "visible": true,
+          "focus": "23% 88%",
+          "zoom": 1.75
+        },
+        {
+          "image": "/media/lbb-characters.webp",
+          "title": "Characters",
+          "visible": true,
+          "focus": "89% 60%",
+          "zoom": 2
+        },
+        {
+          "image": "/media/lb2-characters.webp",
+          "title": "Villagers",
+          "visible": true
+        },
+        {
+          "image": "/media/lbb-capsules.webp",
+          "title": "Steam Capsules",
+          "visible": true,
+          "focus": "61.5% 70.9%",
+          "zoom": 1.91
+        },
+        {
+          "image": "/media/lbb-key.webp",
+          "title": "Key Art",
+          "visible": true,
+          "focus": "46% 20%",
+          "zoom": 1.12
+        },
+        {
+          "image": "/media/lbb-compositions.webp",
+          "title": "Complex Composition 2.5D",
+          "visible": true,
+          "focus": "93.6% 39.6%",
+          "zoom": 1.4
+        },
+        {
+          "image": "/media/mhb-icons.webp",
+          "title": "In-Game Icons",
+          "visible": true,
+          "focus": "3% 12%",
+          "zoom": 1.9
+        },
+        {
+          "image": "/media/mhb-halloween-animated.webp",
+          "title": "Halloween Animation",
+          "visible": true,
+          "video": "/media/mhb-halloween-animated.mp4",
+          "focus": "58.6% 50.0%"
+        },
+        {
+          "image": "/media/mhb-select.webp",
+          "title": "Level Selector",
+          "visible": true,
+          "more": [
+            {
+              "image": "/media/mhb-levels.webp",
+              "title": "Level Selector Illustrations",
+              "visible": true
+            }
+          ],
+          "focus": "92.1% 30.6%",
+          "zoom": 1.12
+        },
+        {
           "image": "/media/dt-b05-oni-lord-of-rage-parts-breakdown.jpg",
           "title": "Oni Lord of Rage, Parts Breakdown",
           "visible": false
@@ -393,31 +489,10 @@
           "zoom": 1.26
         },
         {
-          "image": "/media/diosa-fuego-mxiota87a.webp",
-          "title": "Diosa fuego",
-          "visible": true,
-          "focus": "12.7% 0%",
-          "zoom": 1.03
-        },
-        {
           "image": "/media/diosa-luz-mxiotaahb.webp",
           "title": "DIOSA luz",
           "visible": true,
           "focus": "91.2% 0%",
-          "zoom": 1.04
-        },
-        {
-          "image": "/media/diosa-viento-maquetado-mxiotah6c.webp",
-          "title": "DIOSA VIENTO MAQUETADO",
-          "visible": true,
-          "focus": "84.6% 0%",
-          "zoom": 1.05
-        },
-        {
-          "image": "/media/dioscaos-copia-mxiotawed.webp",
-          "title": "DiosCAOS copia",
-          "visible": true,
-          "focus": "14.3% 0%",
           "zoom": 1.04
         },
         {
@@ -486,39 +561,13 @@
     {
       "title": "Lo and Behold",
       "logo": "/media/logo-lo-and-behold.png",
-      "visible": true,
+      "visible": false,
       "images": [
-        {
-          "image": "/media/lbb-key.webp",
-          "title": "Key Art",
-          "visible": true,
-          "focus": "46% 20%",
-          "zoom": 1.12
-        },
-        {
-          "image": "/media/lbb-capsules.webp",
-          "title": "Steam Capsules",
-          "visible": true,
-          "focus": "61.5% 70.9%",
-          "zoom": 1.91
-        },
-        {
-          "image": "/media/lbb-icons.webp",
-          "title": "Icons",
-          "visible": true,
-          "focus": "3% 8%",
-          "zoom": 1.6
-        },
         {
           "image": "/media/lbb-artbook.webp",
           "title": "Artbook Cover",
           "visible": true,
           "focus": "36.2% 50.0%"
-        },
-        {
-          "image": "/media/lb2-characters.webp",
-          "title": "Villagers",
-          "visible": true
         },
         {
           "image": "/media/lbb-opening.webp",
@@ -533,13 +582,6 @@
           "focus": "15.5% 50.0%"
         },
         {
-          "image": "/media/lbb-compositions.webp",
-          "title": "Complex Composition 2.5D",
-          "visible": true,
-          "focus": "93.6% 39.6%",
-          "zoom": 1.4
-        },
-        {
           "image": "/media/lbb-stickers.webp",
           "title": "Stickers",
           "visible": true,
@@ -552,20 +594,6 @@
           "visible": true,
           "focus": "50.0% 100.0%",
           "zoom": 1.29
-        },
-        {
-          "image": "/media/lbb-characters.webp",
-          "title": "Characters",
-          "visible": true,
-          "focus": "89% 60%",
-          "zoom": 2
-        },
-        {
-          "image": "/media/lbb-creatures.webp",
-          "title": "Creatures and Wagon",
-          "visible": true,
-          "focus": "23% 88%",
-          "zoom": 1.75
         }
       ],
       "cover": "/media/lbb-cover-square.webp"
@@ -576,32 +604,11 @@
       "visible": true,
       "images": [
         {
-          "image": "/media/mhb-icons.webp",
-          "title": "In-Game Icons",
-          "visible": true,
-          "focus": "3% 12%",
-          "zoom": 1.9
-        },
-        {
           "image": "/media/mhb-props.webp",
           "title": "Props Design",
           "visible": true,
           "focus": "19% 86%",
           "zoom": 2.1
-        },
-        {
-          "image": "/media/mhb-select.webp",
-          "title": "Level Selector",
-          "visible": true,
-          "more": [
-            {
-              "image": "/media/mhb-levels.webp",
-              "title": "Level Selector Illustrations",
-              "visible": true
-            }
-          ],
-          "focus": "92.1% 30.6%",
-          "zoom": 1.12
         },
         {
           "image": "/media/mhb-tutorial.webp",
@@ -630,13 +637,6 @@
           "visible": true,
           "focus": "42% 45%",
           "zoom": 1.2
-        },
-        {
-          "image": "/media/mhb-halloween-animated.webp",
-          "title": "Halloween Animation",
-          "visible": true,
-          "video": "/media/mhb-halloween-animated.mp4",
-          "focus": "58.6% 50.0%"
         }
       ],
       "cover": "/media/mhb-cover-square.webp"
