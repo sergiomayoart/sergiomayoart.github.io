@@ -286,6 +286,14 @@ const pages = {
     fab.addEventListener('click', (e) => { e.preventDefault(); sec.scrollIntoView({ behavior: 'smooth' }); });
     document.body.append(fab);
     new IntersectionObserver((es) => { for (const e of es) fab.classList.toggle('gone', e.isIntersecting); }, { threshold: .12 }).observe(sec);
+    // Pista "scroll" (solo aquí): invita a bajar y, al pulsarla, lleva a los thumbnails
+    const cue = el('div', { className: 'scrollcue', role: 'button', tabIndex: 0, ariaLabel: 'Scroll to thumbnails', innerHTML: `<span>scroll</span>${HAND_ARROW}` });
+    const toThumbs = () => sec.scrollIntoView({ behavior: 'smooth' });
+    cue.addEventListener('click', toThumbs);
+    cue.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toThumbs(); } });
+    document.body.append(cue);
+    const hideCue = () => cue.classList.toggle('gone', scrollY > 60);
+    addEventListener('scroll', hideCue, { passive: true }); hideCue();
   },
   async sketches() { main.append(masonry((await load('sketches')).items, 3)); },
   async design() { await board('design'); },
@@ -421,8 +429,6 @@ function chrome(s) {
     new MutationObserver((ms) => { for (const m of ms) m.addedNodes.forEach(watch); }).observe(main, { childList: true, subtree: true });
     watch(main);
   }
-  const cue = $('.scrollcue');
-  if (cue) { const upd = () => cue.classList.toggle('gone', scrollY > 60); addEventListener('scroll', upd, { passive: true }); upd(); }
 })();
 
 // Estadísticas de visitas (Cloudflare Web Analytics, sin cookies). Solo en la web publicada, no en vistas previas
