@@ -43,6 +43,23 @@ collections:
               - { name: tags, label: "Etiquetas (las que comparten alguna se abren juntas)", label_singular: Etiqueta, widget: list, required: false }
               - { name: tagHidden, label: "No sale con las demás de su etiqueta", widget: boolean, default: false, required: false }
               - { name: visible, label: Mostrar en la web, widget: boolean, default: true, required: false }
+          - { name: thumbnails_title, label: "Thumbnails · título", widget: string, required: false }
+          - { name: thumbnails_note, label: "Thumbnails · subtítulo", widget: string, required: false }
+          - name: thumbnails
+            label: Thumbnails
+            label_singular: Thumbnail
+            hint: Bocetos de miniaturas al final de la página. Si está vacío sale "Coming soon".
+            widget: list
+            collapsed: true
+            add_to_top: true
+            required: false
+            summary: "{{title}}"
+            thumbnail: image
+            fields:
+              - { name: image, label: Imagen, widget: image }
+              - { name: title, label: Título, widget: string, required: false }
+              - { name: client, label: Cliente o proyecto, widget: string, required: false }
+              - { name: visible, label: Mostrar en la web, widget: boolean, default: true, required: false }
 
       - name: design
         label: Design

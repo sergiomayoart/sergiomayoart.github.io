@@ -266,8 +266,27 @@ async function intro(force) {
   show(0);
 }
 
+// Flecha dibujada a mano, para la pista de scroll y el botón de Thumbnails
+const HAND_ARROW = '<svg class="scrawl" viewBox="0 0 70 118" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M26 9C10 15 12 36 30 35 45 34 46 17 33 17 22 17 20 33 31 50 41 66 47 86 45 106"/><path d="M31 93C36 99 42 104 45 107 50 101 56 97 60 92"/></svg>';
+
 const pages = {
-  async illustration() { main.append(masonry((await load('illustration')).items, 2)); },
+  async illustration() {
+    const d = await load('illustration');
+    main.append(masonry(d.items, 2));
+    // Al final: sección Thumbnails (se llena desde el panel; vacía muestra "Coming soon")
+    const extra = shown(d.thumbnails);
+    const sec = el('section', { className: 'thumbs', id: 'thumbnails' },
+      el('header', { className: 'thumbs-head' },
+        el('h2', {}, d.thumbnails_title || 'Thumbnails'),
+        el('p', {}, d.thumbnails_note || 'The ones that made it to the final and the ones that did not')),
+      extra.length ? masonry(d.thumbnails, 4) : el('p', { className: 'note' }, 'Coming soon.'));
+    main.append(sec);
+    // Botón flotante que baja hasta los thumbnails y se esconde al llegar
+    const fab = el('a', { className: 'thumbs-fab', href: '#thumbnails', ariaLabel: 'Go to thumbnails', innerHTML: `<span>Thumbnails</span>${HAND_ARROW}` });
+    fab.addEventListener('click', (e) => { e.preventDefault(); sec.scrollIntoView({ behavior: 'smooth' }); });
+    document.body.append(fab);
+    new IntersectionObserver((es) => { for (const e of es) fab.classList.toggle('gone', e.isIntersecting); }, { threshold: .12 }).observe(sec);
+  },
   async sketches() { main.append(masonry((await load('sketches')).items, 3)); },
   async design() { await board('design'); },
   async blog() {
@@ -389,6 +408,21 @@ function chrome(s) {
   }, { passive: true });
   addEventListener('resize', wake);
   wake();
+})();
+
+/* Aparición de las miniaturas al entrar en pantalla (reveal al hacer scroll) y pista de "scroll" */
+(() => {
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('reveal-on');
+    const io = new IntersectionObserver((es) => {
+      for (const e of es) if (e.isIntersecting) { e.target.classList.add('seen'); io.unobserve(e.target); }
+    }, { rootMargin: '0px 0px -6% 0px', threshold: .06 });
+    const watch = (n) => { if (n.nodeType !== 1) return; if (n.classList.contains('tile')) io.observe(n); n.querySelectorAll('.tile').forEach((t) => io.observe(t)); };
+    new MutationObserver((ms) => { for (const m of ms) m.addedNodes.forEach(watch); }).observe(main, { childList: true, subtree: true });
+    watch(main);
+  }
+  const cue = $('.scrollcue');
+  if (cue) { const upd = () => cue.classList.toggle('gone', scrollY > 60); addEventListener('scroll', upd, { passive: true }); upd(); }
 })();
 
 // Estadísticas de visitas (Cloudflare Web Analytics, sin cookies). Solo en la web publicada, no en vistas previas

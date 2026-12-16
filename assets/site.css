@@ -296,3 +296,30 @@ body[data-page="class"] .dust { display: none; } /* en class manda la textura, n
   60% { transform: translate(-7%, -8%); }
   80% { transform: translate(11%, 5%); } }
 @media (prefers-reduced-motion: reduce) { .grain { animation: none; } }
+
+/* ---- Aparición de las miniaturas al hacer scroll (como esbenlash) ---- */
+.reveal-on main .tile { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .75s cubic-bezier(.22, .61, .36, 1); }
+.reveal-on main .tile.seen { opacity: 1; transform: none; }
+
+/* ---- Sección "Thumbnails" al final de Illustration ---- */
+.thumbs { max-width: 1400px; margin: clamp(70px, 10vw, 130px) auto 0; padding-top: clamp(40px, 6vw, 70px); border-top: 1px solid #4a4a4e; }
+.thumbs-head { text-align: center; margin-bottom: clamp(28px, 4vw, 48px); }
+.thumbs-head h2 { margin: 0; font: 400 clamp(30px, 4vw, 46px)/1.1 var(--serif); }
+.thumbs-head p { margin: 12px 0 0; color: var(--muted); font-size: 17px; font-style: italic; }
+.thumbs .note { padding: 50px 0; }
+
+/* Botón flotante que lleva a los thumbnails */
+.thumbs-fab { position: fixed; right: clamp(16px, 3vw, 40px); bottom: clamp(16px, 3vw, 34px); z-index: 20; display: flex; flex-direction: column; align-items: center; gap: 1px; text-decoration: none; color: var(--text); transition: opacity .4s, transform .4s; }
+.thumbs-fab:hover { color: var(--accent); }
+.thumbs-fab span { font: 700 27px/1 "Caveat", "Segoe Script", cursive; transform: rotate(-4deg); }
+.thumbs-fab .scrawl { width: 32px; height: 54px; animation: cue-bob 2.2s ease-in-out infinite; }
+.thumbs-fab.gone { opacity: 0; transform: translateY(14px); pointer-events: none; }
+
+/* Pista "scroll" dibujada a mano, sobre el fondo de Class */
+.scrollcue { position: fixed; left: 50%; bottom: 24px; z-index: 5; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 2px; color: rgba(233, 231, 227, .82); pointer-events: none; transition: opacity .5s, transform .5s; }
+.scrollcue span { font: 700 31px/1 "Caveat", "Segoe Script", cursive; transform: rotate(-7deg); }
+.scrollcue .scrawl { width: 40px; height: 66px; animation: cue-bob 2.2s ease-in-out infinite; }
+.scrollcue.gone { opacity: 0; transform: translateX(-50%) translateY(16px); }
+@keyframes cue-bob { 50% { transform: translateY(7px); } }
+@media (prefers-reduced-motion: reduce) { .scrollcue .scrawl, .thumbs-fab .scrawl { animation: none; } }
+@media (max-width: 640px) { .thumbs-fab span { font-size: 22px; } .thumbs-fab .scrawl { width: 26px; height: 44px; } }
