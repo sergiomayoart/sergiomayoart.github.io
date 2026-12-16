@@ -267,7 +267,7 @@ async function intro(force) {
 }
 
 // Flecha dibujada a mano (gancho + cola larga), para el botón de Thumbnails
-const HAND_ARROW = '<svg class="scrawl" viewBox="0 0 72 184" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 12C30 46 48 74 42 108 38 132 44 152 45 168"/><path d="M29 148C37 158 43 165 45 172 52 164 59 157 63 150"/></svg>';
+const HAND_ARROW = '<svg class="scrawl" viewBox="78 54 62 238" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M86 74C82 62 93 56 96 66 103 74 110 84 113 98 116 120 119 150 121 182 122 206 123 230 124 253"/><path d="M117 263 131 265 125 286Z" fill="currentColor" stroke="currentColor" stroke-width="2.5"/></svg>';
 
 const pages = {
   async illustration() {
