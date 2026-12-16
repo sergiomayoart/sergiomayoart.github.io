@@ -268,7 +268,19 @@ body[data-page="class"] { background: #121214; }
 body[data-page="class"] .dust { display: none; } /* en class manda la textura, no los cuadrados */
 .classbg { position: fixed; inset: 0; z-index: -3; overflow: hidden; pointer-events: none; }
 .classbg .wall { position: absolute; inset: -4%; display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 1fr; gap: 10px; filter: grayscale(.35) brightness(.34) contrast(1.04); opacity: .55; }
-.classbg .wall img { width: 100%; height: 100%; object-fit: cover; }
+.classbg .wall div { width: 100%; height: 100%; background-size: cover; background-position: center; }
+.classbg .wall div:nth-child(1){ background-image: url(/media/barovia.webp); }
+.classbg .wall div:nth-child(2){ background-image: url(/media/inn-of-the-dead.webp); }
+.classbg .wall div:nth-child(3){ background-image: url(/media/el-apogeo-del-mal.webp); }
+.classbg .wall div:nth-child(4){ background-image: url(/media/harker.webp); }
+.classbg .wall div:nth-child(5){ background-image: url(/media/nyxurion-army.webp); }
+.classbg .wall div:nth-child(6){ background-image: url(/media/blasphemous-rex.webp); }
+.classbg .wall div:nth-child(7){ background-image: url(/media/last-keepers-chamber.webp); }
+.classbg .wall div:nth-child(8){ background-image: url(/media/inferno.webp); }
+.classbg .wall div:nth-child(9){ background-image: url(/media/glorious-death.webp); }
+.classbg .wall div:nth-child(10){ background-image: url(/media/vampire-bats.webp); }
+.classbg .wall div:nth-child(11){ background-image: url(/media/gods-of-khorya-cover.webp); }
+.classbg .wall div:nth-child(12){ background-image: url(/media/scythe.webp); }
 .classbg::after { content: ""; position: absolute; inset: 0;
   background:
     radial-gradient(120% 80% at 50% -10%, rgba(143, 208, 202, .10), transparent 55%),
