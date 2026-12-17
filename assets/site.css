@@ -308,10 +308,10 @@ body[data-page="class"] .dust { display: none; } /* en class manda la textura, n
 .thumbs .note { padding: 50px 0; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 /* Barra de texto en movimiento (marquee) que separa la seccion de Thumbnails: el texto se repite y cruza de derecha a izquierda */
-.marquee { overflow: hidden; border-top: 1px solid #40404a; border-bottom: 1px solid #40404a; padding: clamp(14px, 2vw, 26px) 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+.marquee { overflow: hidden; background: #fff; padding: clamp(14px, 2vw, 26px) 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
 .mq-track { display: flex; width: max-content; will-change: transform; animation: mq var(--dur, 30s) linear infinite; }
 .mq-group { display: flex; flex: none; align-items: center; }
-.mq-item { flex: none; white-space: nowrap; padding: 0 .3em; font: 400 clamp(26px, 4.4vw, 54px)/1 var(--serif); letter-spacing: .01em; color: #b9b7b2; }
+.mq-item { flex: none; white-space: nowrap; padding: 0 .3em; font: 400 clamp(26px, 4.4vw, 54px)/1 var(--serif); letter-spacing: .01em; color: #141414; }
 .mq-sep { flex: none; padding: 0 .12em; color: var(--brand); font-size: clamp(15px, 1.8vw, 24px); transform: translateY(-.1em); }
 @keyframes mq { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 .marquee:hover .mq-track { animation-play-state: paused; }
