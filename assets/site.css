@@ -78,7 +78,6 @@ main { flex: 1; width: 100%; padding: calc(var(--wave) + 20px) var(--edge) 70px;
 .tile:focus-visible::before, .tile:focus-visible .over { opacity: 1; transform: none; }
 @media (hover: hover) {
   .tile:hover::before, .tile:hover .over { opacity: 1; transform: none; }
-  .grid figcaption { display: none; }
   .grid { row-gap: 15px; }
 }
 .stack { position: absolute; right: 8px; bottom: 8px; z-index: 2; display: flex; align-items: center; gap: 5px; padding: 3px 7px; background: rgba(0, 0, 0, .72); color: #fff; font: 500 12px/1.4 var(--sans); }
@@ -87,6 +86,8 @@ main { flex: 1; width: 100%; padding: calc(var(--wave) + 20px) var(--edge) 70px;
 .grid .over { padding: 12px 14px; }
 .grid .over b { font-size: 17px; }
 .shots .over { display: none; }
+/* En Design (grid) el titulo solo sale al pasar el raton (.over) o al abrir la imagen, como en Illustration */
+.grid figcaption { display: none; }
 
 .project { container-type: inline-size; }
 .project + .project { margin-top: 70px; }
@@ -302,11 +303,19 @@ body[data-page="class"] .dust { display: none; } /* en class manda la textura, n
 .reveal-on main .tile.seen { opacity: 1; transform: none; }
 
 /* ---- Sección "Thumbnails" al final de Illustration ---- */
-.thumbs { max-width: 1400px; margin: clamp(70px, 10vw, 130px) auto 0; padding-top: clamp(40px, 6vw, 70px); border-top: 1px solid #4a4a4e; }
-.thumbs-head { text-align: center; margin-bottom: clamp(28px, 4vw, 48px); }
-.thumbs-head h2 { margin: 0; font: 400 clamp(30px, 4vw, 46px)/1.1 var(--serif); }
-.thumbs-head p { margin: 12px 0 0; color: var(--muted); font-size: 17px; font-style: italic; }
+.thumbs { max-width: 1400px; margin: clamp(70px, 10vw, 130px) auto 0; }
+.thumbs-note { text-align: center; margin: clamp(16px, 2.4vw, 28px) auto clamp(30px, 4vw, 50px); color: var(--muted); font-size: 17px; font-style: italic; }
 .thumbs .note { padding: 50px 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+/* Barra de texto en movimiento (marquee) que separa la seccion de Thumbnails: el texto se repite y cruza de derecha a izquierda */
+.marquee { overflow: hidden; border-top: 1px solid #40404a; border-bottom: 1px solid #40404a; padding: clamp(14px, 2vw, 26px) 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+.mq-track { display: flex; width: max-content; will-change: transform; animation: mq var(--dur, 30s) linear infinite; }
+.mq-group { display: flex; flex: none; align-items: center; }
+.mq-item { flex: none; white-space: nowrap; padding: 0 .3em; font: 400 clamp(26px, 4.4vw, 54px)/1 var(--serif); letter-spacing: .01em; color: #b9b7b2; }
+.mq-sep { flex: none; padding: 0 .12em; color: var(--brand); font-size: clamp(15px, 1.8vw, 24px); transform: translateY(-.1em); }
+@keyframes mq { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.marquee:hover .mq-track { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .mq-track { animation: none; justify-content: center; } .marquee { -webkit-mask-image: none; mask-image: none; } }
 
 /* Botón flotante que lleva a los thumbnails */
 .thumbs-fab { position: fixed; right: clamp(14px, 2.5vw, 34px); bottom: clamp(14px, 3vw, 30px); z-index: 20; display: flex; flex-direction: column; align-items: center; gap: 0; text-decoration: none; color: var(--text); transition: opacity .4s, transform .4s, color .2s; }
@@ -315,6 +324,8 @@ body[data-page="class"] .dust { display: none; } /* en class manda la textura, n
 .thumbs-fab .thumbs-word text { font: 700 25px/1 "Caveat", "Segoe Script", cursive; fill: currentColor; }
 .thumbs-fab .scrawl { display: block; width: 36px; height: 90px; background: currentColor; -webkit-mask: url(/media/thumbs-arrow.png) center / contain no-repeat; mask: url(/media/thumbs-arrow.png) center / contain no-repeat; -webkit-mask-mode: alpha; mask-mode: alpha; filter: drop-shadow(0 2px 5px rgba(0, 0, 0, .5)); animation: cue-bob 2.4s ease-in-out infinite; }
 .thumbs-fab.gone { opacity: 0; transform: translateY(14px); pointer-events: none; }
+/* No sale sobre la portada (slideshow de inicio) */
+html.intro-open .thumbs-fab, html.intro-wait .thumbs-fab { opacity: 0; pointer-events: none; }
 
 @keyframes cue-bob { 50% { transform: translateY(7px); } }
 @media (prefers-reduced-motion: reduce) { .thumbs-fab .scrawl { animation: none; } }

@@ -44,6 +44,7 @@ collections:
               - { name: tagHidden, label: "No sale con las demás de su etiqueta", widget: boolean, default: false, required: false }
               - { name: visible, label: Mostrar en la web, widget: boolean, default: true, required: false }
           - { name: thumbnails_title, label: "Thumbnails · título", widget: string, required: false }
+          - { name: thumbnails_marquee, label: "Thumbnails · barra de texto en movimiento", hint: "Texto que cruza como separador de la sección. Vacío = usa el título.", widget: string, required: false }
           - { name: thumbnails_note, label: "Thumbnails · subtítulo", widget: string, required: false }
           - name: thumbnails
             label: Thumbnails

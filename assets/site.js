@@ -183,6 +183,27 @@ const figure = (items, i, opt) => {
   return f;
 };
 
+/* Barra de texto en movimiento (marquee): el texto se repite y cruza la pantalla de derecha a izquierda.
+   Se usa como separador de la sección de Thumbnails; el texto se edita desde el panel. */
+function marquee(text) {
+  const band = el('div', { className: 'marquee', role: 'marquee', ariaLabel: text });
+  const track = el('div', { className: 'mq-track', ariaHidden: 'true' });
+  const group = el('div', { className: 'mq-group' });
+  band.append(track);
+  const unit = () => [el('span', { className: 'mq-item' }, text), el('span', { className: 'mq-sep' }, '✶')];
+  const build = () => {
+    track.replaceChildren(group); group.replaceChildren();
+    let guard = 0;
+    do { group.append(...unit()); } while (group.scrollWidth < band.clientWidth + 120 && ++guard < 60);
+    const w = group.scrollWidth;
+    track.append(group.cloneNode(true)); // segunda copia idéntica para un bucle sin saltos
+    band.style.setProperty('--dur', `${Math.max(16, Math.round(w / 55))}s`); // velocidad ~constante
+  };
+  let t; requestAnimationFrame(build);
+  addEventListener('resize', () => { clearTimeout(t); t = setTimeout(build, 150); });
+  return band;
+}
+
 // Páginas por proyectos (Design y las ventanas nuevas de ese tipo).
 // La línea de cada proyecto lleva su logo o, si no tiene, el título: izquierda, derecha, centro y vuelta a empezar
 async function board(name) {
@@ -273,9 +294,9 @@ const pages = {
     // Al final: sección Thumbnails (se llena desde el panel; vacía muestra "Coming soon")
     const extra = shown(d.thumbnails);
     const sec = el('section', { className: 'thumbs', id: 'thumbnails' },
-      el('header', { className: 'thumbs-head' },
-        el('h2', {}, d.thumbnails_title || 'Thumbnails'),
-        el('p', {}, d.thumbnails_note || 'The ones that made it to the final and the ones that did not')),
+      marquee(d.thumbnails_marquee || d.thumbnails_title || 'Thumbnails'),
+      el('h2', { className: 'sr-only' }, d.thumbnails_title || 'Thumbnails'),
+      el('p', { className: 'thumbs-note' }, d.thumbnails_note || 'The ones that made it to the final and the ones that did not'),
       extra.length ? masonry(d.thumbnails, 4) : el('p', { className: 'note' }, 'Coming soon.'));
     main.append(sec);
     // Botón flotante que baja hasta los thumbnails y se esconde al llegar
